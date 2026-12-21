@@ -2,11 +2,14 @@
 
 V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO layout and optional cosmetic parts retain the V5.5 geometry. See the [hardware list](HARDWARE.md) for the two mounting options.
 
-**Printable manual:** [Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf). See [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md) for exact bonding surfaces, including the eye and badge.
+**Printable manual:** [Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf). See [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md) for exact bonding surfaces, including the eye and badge.
 
 **Watch before assembly:** [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4), [Pi-only video](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [M.2 HAT+ video](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) and [360° printed-part overview](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4).
 
 ## Preparation
+
+Check the [MakerWorld purchase BOM](MAKERWORLD_BOM.md) for Bambu product codes and exact quantities. Use V5.6-calibrated insert dimensions; the larger catalog AB011 and AB012 inserts require an alternate chassis and fit check. Use the current white, black, orange and gray single-color project.
+
 
 The latest production chassis has twelve Ø4.0 mm M3 heat-set insert pilots. The user confirmed this size fits the M3 insert on the coupon. All four Pi posts use Ø3.3 mm M2.5 pilots, confirmed by the user on the [compact three-post coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf). Verify retention and screw engagement after cooling.
 

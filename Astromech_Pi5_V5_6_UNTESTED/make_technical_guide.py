@@ -55,7 +55,7 @@ c.setTitle('Astromech Pi 5 V5.6 Assembly and Validation Guide')
 c.setAuthor('Astromech Pi 5 Open Hardware Project')
 c.setSubject('Technical assembly, fastener and adhesive placement guide - untested prototype')
 c.setKeywords('Raspberry Pi 5, V5.6, M.2 HAT+, 3D printing, assembly, heat-set inserts')
-TOTAL=21
+TOTAL=23
 y=0
 page=0
 section_name=''
@@ -179,7 +179,7 @@ page=1;c.bookmarkPage('p1');c.addOutlineEntry('01  Cover','p1',0,False)
 c.setFillColor(NAVY);c.rect(0,0,W,H,fill=1,stroke=0)
 c.setFillColor(ORANGE);c.rect(M,H-82,5,49,fill=1,stroke=0)
 c.setFillColor(WHITE);c.setFont(B,16);c.drawString(M+15,H-53,'ASTROMECH / PI 5')
-c.setFont(F,11);c.drawRightString(W-M,H-53,'V5.6  |  GUIDE REV 1.1')
+c.setFont(F,11);c.drawRightString(W-M,H-53,'V5.6  |  GUIDE REV 1.2')
 para('Assembly &amp;<br/>validation manual',M,H-108,CW,'cover')
 para('An illustrated technical guide for the Raspberry Pi 5 upright enclosure',M,H-204,CW,'white')
 image(gal('V5_6_Single_Color_Assembly_Front_UNTESTED.png'),M,H-248,CW,343,NAVY)
@@ -188,7 +188,7 @@ para('Two independent mounting options<br/><b>Pi-only / official M.2 HAT+ Standa
 para('Complete fastener inventory, coupon calibration, assembly order, optional accessory bonding, I/O access, and validation checks.',M,155,CW,'white_small')
 c.setStrokeColor(colors.HexColor('#597280'));c.line(M,53,W-M,53)
 c.setFont(F,9);c.setFillColor(WHITE);c.drawString(M,34,'Open-source case project  |  All dimensions in mm unless stated')
-c.setFont(B,9);c.drawRightString(W-M,34,'01 / 21');c.showPage()
+c.setFont(B,9);c.drawRightString(W-M,34,'01 / 23');c.showPage()
 
 # 02 quick route + contents
 begin('Start here','Quick reference','Use this sequence as a printable build checklist. Options A and B merge at the stand and shell assembly.')
@@ -204,7 +204,7 @@ for text in [
  'Check I/O, cable stability, airflow and run staged physical tests (pages 18–20).',
 ]:bullet(text,True)
 heading('Contents / jump to section')
-index=[(3,'Printed parts & orientation'),(4,'Print setup'),(5,'Hardware BOM'),(6,'Coupon calibration'),(7,'Heat-set inserts'),(8,'Pi & cooler'),(9,'Option A — Pi only'),(10,'Option B — M.2 HAT+'),(11,'SSD & ribbon'),(12,'Stand & hatch'),(13,'Dome & crown'),(14,'Glue method / core face'),(15,'Antennas & front stripe'),(16,'Side utility panels'),(17,'Knee caps & treads'),(18,'I/O and airflow'),(19,'Inspection / startup'),(20,'Technical checks'),(21,'Sources & downloads')]
+index=[(3,'Printed parts & orientation'),(4,'Print setup'),(5,'Hardware BOM'),(6,'Coupon calibration'),(7,'Heat-set inserts'),(8,'Pi & cooler'),(9,'Option A — Pi only'),(10,'Option B — M.2 HAT+'),(11,'SSD & ribbon'),(12,'Stand & hatch'),(13,'Dome & crown'),(14,'Glue method / core face'),(15,'Antennas & front stripe'),(16,'Side utility panels'),(17,'Knee caps & treads'),(18,'I/O and airflow'),(19,'Inspection / startup'),(20,'Technical checks'),(21,'Sources & downloads'),(22,'Maker’s Supply BOM'),(23,'Tools & purchase exceptions')]
 col=(CW-12)/2
 for i,(n,text) in enumerate(index):
  row=i//2;colid=i%2;xx=M+colid*(col+12);yy=y-row*19
@@ -232,7 +232,7 @@ end()
 
 #04
 begin('Print and prepare the parts','Print setup','Use the current V5.6 files. The complete H2C project contains all 17 parts on four single-color plates, with no mid-print filament color changes.')
-figure(img('Single_Color_Plates.png'),'Single-color plates: white dome, black stand and vents, orange accents, gray lower enclosure and antennas. Coupon separate.',185)
+figure(img('Single_Color_Plates.png'),'Single-color plates: white dome, black stand and vents, orange accents, gray lower enclosure and antennas. Coupon separate.',165)
 table(['Saved project','Prediction','Material / support'],[
  ['Coupon only','34m 22s / 11.56 g','Light PLA, no support generated'],
  ['Plate 1 / White','2h 53m / 68.96 g','Dome; tree auto supports'],
@@ -243,7 +243,7 @@ table(['Saved project','Prediction','Material / support'],[
 step('1','Confirm insert fit','Selected pilots passed the user’s coupon fit. New builders should use the same material, nozzle and layer settings to test their inserts. The four-plate project excludes the coupon.')
 step('2','Check the slicing preview','H2C preset uses 0.4 mm nozzles and 0.20 mm layers. Chassis and stand require normal supports, dome tree supports. Verify supports are removable from ports, bosses, driver guides and mechanical leg recesses.')
 step('3','Dry fit and finish','Once cool, remove brims, strings and support remnants. Check for undersized openings, loose walls, raised seams, straight seating surfaces and clear screw holes. Deburr carefully; do not enlarge an insert hole blindly.')
-callout('FILAMENT / HEAT','The saved slices use PLA presets. Actual spool availability, material strength, warping and operating temperature must be tested. Total 8h 11m, approximately 212 g PLA excluding the coupon.')
+callout('FILAMENT / HEAT','Total 8h 11m, about 212 g PLA plus coupon. See page 22 for purchases. Test actual material strength, warping and operating temperature.')
 end()
 
 #05
@@ -251,20 +251,20 @@ begin('Hardware and tools','Hardware BOM','Screw lengths are measured from under
 table(['Qty','Fastener / spec','Placement'],[
  ['4','M2.5 x 4 mm heat-set insert; assumed Ø3.6 mm OD','Four Pi posts, Ø3.3 mm pilot (coupon fit)'],
  ['12','M3 x 5 mm heat-set insert; kit Ø4.2 mm OD','4 top, 4 underside, 4 front; Ø4.0 mm pilot (coupon fit)'],
- ['4','M3 x 12 mm socket-cap screw','Stand / underside counterbores'],
- ['4','M3 x 8 mm socket-cap screw','Front vent hatch'],
- ['4','M3 x 10 mm socket-cap screw','Dome and collar through guides'],
+ ['4','M3 x 12 mm SHCS (Bambu AA038)','Stand / underside counterbores'],
+ ['4','M3 x 8 mm SHCS (Bambu AA037)','Front vent hatch'],
+ ['4','M3 x 10 mm SHCS (Bambu AA159)','Dome and collar through guides'],
  ['4 opt.','Adhesive rubber feet','Underside dock outside intake'],
  ],[39,246,CW-285])
 p('<b>M3 screw head envelope:</b> at most Ø6 x 3.2 mm. All twelve enclosure M3 screws use brass inserts. The four M2.5 board inserts bring total installed brass inserts to sixteen.')
 heading('Select configuration A or B')
 table(['A / Pi-only or cooler','B / official M.2 HAT+ Standard'],[
- ['4 x M2.5 x 6 mm machine screws, max head Ø4.5 x 2.5 mm.','4 x M2.5 male-to-female spacers, 16 mm body, 6 mm stud, max Ø5 mm across corners.'],
+ ['4 x M2.5 x 6 mm SHCS (Bambu AA029), max head Ø4.5 x 2.5 mm.','4 x M2.5 male-to-female spacers, 16 mm body, 6 mm stud, max Ø5 mm across corners.'],
  ['1 x Pi 5; official Active Cooler optional.','1 x Pi 5, Active Cooler, original stacking header, supplied PCIe ribbon and compatible short upper HAT screws (4); M-key 2230/2242 SSD and supplied drive screw.'],
  ],[CW/2,CW/2])
 heading('Tools and supplies')
 p('Calipers; temperature-controlled insert tool with matching tips and a heat-safe stand; hand drivers matching M2.5/M3 screw heads; long dome driver with shaft ≤Ø6.4 mm; suitable slim tool for replacement spacers; flush cutters/deburring tools. Use thin removable double-sided tape, compatible cosmetic adhesive if desired, and removable tape shims.')
-callout('CHECK BEFORE BUYING','M2.5 insert OD/length and standoff male/female thread specs vary. The supplied official HAT kit uses separate screw-and-spacer hardware; select compatible replacement male-to-female spacers for V5.6. Verify upper screw thread depth and stud length before assembly.','warn')
+callout('CHECK BEFORE BUYING','The Bambu AB011 and AB012 inserts differ from the calibrated V5.6 insert bodies. See pages 22–23 for purchase codes, dimensional exceptions and suppliers. Verify replacement spacer stud and female thread depth before assembly.','warn')
 end()
 
 #06
@@ -473,6 +473,55 @@ h=para(f'<b><link href="{project}" color="#007D70">Project repository / latest V
 y-=max(86,h)+11
 callout('SERVICE AND MAINTENANCE','Power off and disconnect leads. Remove the crown and four dome screws for service. The front hatch is removable. Remove either the four direct Pi screws or unmount the HAT and replacement standoffs before removing the Pi. Do not pull against a latched ribbon connector. Keep all ventilation openings clear.')
 p('Original enclosure and documentation are released under the project MIT license. Raspberry Pi vendor CAD retains vendor license notices. The credited cooler render reference and illustrative SSD/ribbon/fasteners are used for technical visualization. The project is untested pending the physical procedures in this manual.','small')
+end()
+
+
+#22
+begin('Maker’s Supply purchasing BOM','Shopping list','Use the following product IDs for the current white/black/orange/gray V5.6 design. Installed quantities are for one build; packs include spares.')
+def linked(label,url):
+    return f'<link href="{escape(url)}" color="#007D70">{escape(label)}</link>'
+pla='https://bambulab-us.myshopify.com/products/pla-basic-filament'
+m3='https://bambu-lab-global.myshopify.com/en-hk/products/m3-socket-head-cap-machine-screws-shcs-1'
+m25='https://www.innoaddi.com/products/m2-5-socket-head-cap-machine-screws-shcs'
+heading('Bambu PLA Basic / 1.75 mm')
+table(['Plate / Bambu color ID','Used incl. supports','Purchase allowance'],[
+ ['1 / '+linked('Jade White 10100',pla),'68.96 g','85 g'],
+ ['2 / '+linked('Black 10101',pla),'56.65 g','70 g'],
+ ['3 / '+linked('Pumpkin Orange 10301',pla),'8.16 g','15 g'],
+ ['4 / '+linked('Gray 10103',pla),'78.37 g','100 g'],
+ ['Total','212.14 g','270 g'],
+ ],[CW*.49,CW*.27,CW*.24])
+p('One spool or refill of each color is sufficient when enough filament remains. Allow additional material for coupons. White and gray are approximate visual matches to the current Generic PLA presets; reslice with the actual filament selected. PLA operating temperature still requires testing.','small')
+heading('Maker’s Supply hardware')
+table(['Product ID / selection','Installed','Retail pack'],[
+ [linked('AA037 / M3 × 8 SHCS',m3),'4 hatch','20 pcs'],
+ [linked('AA159 / M3 × 10 SHCS',m3),'4 dome','20 pcs'],
+ [linked('AA038 / M3 × 12 SHCS',m3),'4 stand','20 pcs'],
+ [linked('AA029 / M2.5 × 6 SHCS',m25),'4 Pi-only','20 pcs'],
+ ],[CW*.53,CW*.24,CW*.23])
+p('Bambu M3 head Ø5.4 × 2.8 mm, H2.5 driver. M2.5 head Ø4.3 × 2.35 mm, H2 driver. Both are within the modeled screw-head envelopes. Measure actual parts and test engagement.','small')
+callout('INSERT DIMENSIONS DIFFER','Bambu AB011: M2.5 with Ø4 × 4 mm body; AB012: M3 with Ø5 × 4 mm body. They require a separate coupon and socket/engagement review. Use V5.6 insert dimensions: M2.5 approx. Ø3.6 × 4 mm; M3 Ø4.2 × 5 mm. Do not force Bambu inserts into the current print.','warn')
+p('Download the full '+linked('MakerWorld purchasing BOM and CSV worksheet','https://github.com/samerfarida/astromech-pi5-case/blob/main/Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md')+' for catalog sources and tool options.','small')
+end()
+
+#23
+begin('Tools and externally sourced parts','Shopping list','Reusable workshop tools and the parts requiring separate sourcing are listed here. Select exact dimensions and validate any replacement on the coupon.')
+heading('Current V5.6 insert and HAT hardware')
+table(['Required part / source','Quantity and fit notes'],[
+ [linked('M2.5 inserts — Partsbuilt 3D','https://partsbuilt.com/m2-5-heat-set-thread-insert-4mm-long-4-pack/'),'4 installed, 8 purchase; Ø3.55 × 4 mm near-match candidate. Calibrate.'],
+ [linked('M3 inserts — Spool3D','https://spool3d.ca/m3-knurled-brass-threaded-insert/'),'12 installed, 15+ purchase; choose Ø4.2 × 5 mm.'],
+ [linked('M2.5 spacers — Adafruit #2337','https://www.adafruit.com/product/2337'),'B only, 4 pcs (2 packs). 16 mm body, 6 mm stud; confirm ≤5 mm body and female depth.'],
+ [linked('Official Raspberry Pi products','https://www.raspberrypi.com/products/'),'1 Pi 5, 27 W PSU; Active Cooler, SD, M.2 HAT+ Standard and SSD as selected.'],
+ ],[CW*.43,CW*.57])
+heading('Tools and consumables')
+table(['Tool / material','Use'],[
+ [linked('Bambu USB-C insert iron kit','https://www.innoaddi.com/products/usb-c-soldering-iron-kit-for-heat-set-inserts'),'Temperature controlled; M2.5 and M3 tips. Check power kit and safe rest.'],
+ [linked('Bambu screwdriver kit / H2.0','https://www.3dpexperts.com/shop/bambu-lab-maker-s-supply-screwdriver-kit')+' and '+linked('H2.5 QA006','https://www.3dpexperts.com/shop/bambu-lab-l-type-hex-wrench'),'Use a long straight H2.5 driver with shaft ≤6.4 mm and reach >37 mm as needed.'],
+ [linked('Bambu needle files','https://www.3dpexperts.com/shop/bambu-lab-4-piece-needle-file-set')+'; flush cutter, pliers','Remove supports; clean openings without enlarging pilots.'],
+ ['Calipers, heat-safe stand/mat, glasses, scissors, slim spacer tool','Ordinary workshop tools; exact Bambu SKUs not verified.'],
+ [linked('Bambu NB001 foam tape','https://bambu-lab-global.myshopify.com/products/square-double-sided-foam-tape')+' or '+linked('3M thin removable tape','https://www.3m.com/3M/en_XW/p/d/v000090367/'),'NB001 1.1 mm strong foam for flat accents only. Use thin removable tape for tight details and crown. Test adhesive.'],
+ ],[CW*.45,CW*.55])
+p('The Bambu catalog insert candidates are documented on page 22. They are excluded from the compatible V5.6 MakerWorld listing. The original insert pilots passed coupon fit with the owner’s own hardware. Full assembly and thermal testing remain pending.','small')
 end()
 
 assert page==TOTAL, (page,TOTAL)

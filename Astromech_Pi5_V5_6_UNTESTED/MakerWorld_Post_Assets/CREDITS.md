@@ -2,7 +2,9 @@
 
 ## Illustrated assembly manual
 
-- [21-page printable PDF](../V5_6_Assembly_Technical_Guide_UNTESTED.pdf)
+[MakerWorld / Bambu purchasing BOM](../MAKERWORLD_BOM.md) and [CSV worksheet](../MAKERWORLD_BOM.csv) link manufacturer listings and identify hardware that needs a new socket check.
+
+- [23-page printable PDF](../V5_6_Assembly_Technical_Guide_UNTESTED.pdf)
 - [Optional accessory bonding instructions](../OPTIONAL_ACCESSORIES.md) and [guide illustrations](Guide_Illustrations/). Green CAD overlays show intended adhesive contact zones; they are illustrative markers. The guide includes stills from the current assembly animations.
 
 ## Latest four-color assembly views
@@ -12,7 +14,7 @@
 - [Rear I/O](V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
 - [Four single-color print plates](V5_6_Single_Color_Print_Plates.png)
 
-The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. The four animation guides and the PDF guide (revision 1.1) use the current color scheme, including the four single-color plate layout.
+The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. The four animation guides and the PDF guide (revision 1.2) use the current color scheme, including the four single-color plate layout.
 
 ## Assembly animations
 

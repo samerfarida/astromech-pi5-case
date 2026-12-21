@@ -8,13 +8,19 @@ V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four 
 
 [Left I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
 
+## MakerWorld purchasing BOM
+
+**[Purchase-ready BOM with manufacturer links](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md)** · [CSV shopping worksheet](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.csv)
+
+Bambu Maker’s Supply screws and PLA Basic colors are identified by product ID. Catalog AB011 and AB012 inserts differ from the calibrated V5.6 dimensions and require a separate geometry revision and coupon checks before use. The BOM includes current-dimension alternatives, tools and electronics.
+
 ## Printable assembly manual
 
-**[Download the 21-page illustrated V5.6 assembly and validation manual (PDF)](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
+**[Download the 23-page illustrated V5.6 assembly and validation manual (PDF)](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
 
 [Illustrated adhesive placement for all nine optional accessories](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md) covers antenna shoes, face stripe, side utility panels, knee inserts and toe treads, as well as the core eye and badge.
 
-The manual (revision 1.1) and four illustrated animations now use the current white/gray/black/orange scheme. Each video ends with the single-color plate layout. Assembly and hardware are unchanged.
+The manual (revision 1.2) and four illustrated animations now use the current white/gray/black/orange scheme. Each video ends with the single-color plate layout. The revised manual includes the sourced buying list, filament quantities, tools and insert compatibility notes.
 
 ## Assembly videos
 
