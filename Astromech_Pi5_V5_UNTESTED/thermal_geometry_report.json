@@ -1,0 +1,228 @@
+{
+  "stock": {
+    "cooler_to_case_v4": {
+      "chassis": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.4143
+      },
+      "hatch": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 27.4754
+      },
+      "collar": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 31.8848
+      },
+      "dome": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 34.499
+      },
+      "crown": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 78.9001
+      },
+      "stand": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 16.926
+      },
+      "badge": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 47.4481
+      },
+      "eye": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 44.43
+      }
+    },
+    "cooler_to_chassis_v5": {
+      "gap_mm": 1.5127,
+      "overlap_mm3": 0.0
+    },
+    "cooler_to_stand_v5": {
+      "gap_mm": 18.926,
+      "overlap_mm3": 0.0
+    },
+    "cooler_to_hat": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.4562
+    },
+    "cooler_to_spacers": [
+      {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.3139
+      },
+      {
+        "overlap_mm3": 0.0,
+        "gap_mm": 2.5436
+      },
+      {
+        "overlap_mm3": 0.0,
+        "gap_mm": 11.4113
+      },
+      {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.3866
+      }
+    ],
+    "hat_to_chassis_v5": {
+      "minimum_bound_mm": 1.3789,
+      "basis": "V4 exact clearance; chassis changes subtract material only"
+    },
+    "ribbon_to_chassis_v5": {
+      "minimum_bound_mm": 12.65,
+      "basis": "V4 exact clearance; chassis changes subtract material only"
+    },
+    "ssd_to_chassis_v5": {
+      "minimum_bound_mm": 18.8,
+      "basis": "V4 exact clearance; chassis changes subtract material only"
+    },
+    "cooler_to_ribbon": {
+      "gap_mm": 4.541,
+      "overlap_mm3": 0
+    }
+  },
+  "plugs": {
+    "Plug_1_USB_C_power": {
+      "chassis": {
+        "gap_mm": 0.45,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 19.45,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_2_micro_HDMI_0": {
+      "chassis": {
+        "gap_mm": 0.33,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 19.33,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_3_micro_HDMI_1": {
+      "chassis": {
+        "gap_mm": 0.33,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 14.6979,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_4_Ethernet": {
+      "chassis": {
+        "gap_mm": 0.8,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 18.45,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_5_USB_A_stack_A_lower": {
+      "chassis": {
+        "gap_mm": 0.85,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 19.3,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_6_USB_A_stack_A_upper": {
+      "chassis": {
+        "gap_mm": 0.85,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 20.4806,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_7_USB_A_stack_B_lower": {
+      "chassis": {
+        "gap_mm": 0.85,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 2.3741,
+        "overlap_mm3": 0.0
+      }
+    },
+    "Plug_8_USB_A_stack_B_upper": {
+      "chassis": {
+        "gap_mm": 0.85,
+        "overlap_mm3": 0.0
+      },
+      "stand": {
+        "gap_mm": 2.4822,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "optional_18mm_stack": {
+    "requires": "compatible 18 mm GPIO stacking header and 18 mm metal standoffs with 4 mm OD; connector engagement, cable length and hardware availability unverified",
+    "cooler_to_hat": {
+      "gap_mm": 2.4562,
+      "overlap_mm3": 0.0
+    },
+    "cooler_to_spacers": [
+      {
+        "gap_mm": 0.9139,
+        "overlap_mm3": 0.0
+      },
+      {
+        "gap_mm": 3.1436,
+        "overlap_mm3": 0.0
+      },
+      {
+        "gap_mm": 12.0113,
+        "overlap_mm3": 0.0
+      },
+      {
+        "gap_mm": 0.9866,
+        "overlap_mm3": 0.0
+      }
+    ],
+    "hat_to_chassis": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    "ssd_to_chassis": {
+      "gap_mm": 18.8,
+      "overlap_mm3": 0.0
+    },
+    "ribbon_to_cooler": {
+      "gap_mm": 4.541,
+      "overlap_mm3": 0.0
+    },
+    "ribbon_to_hat": {
+      "gap_mm": 0.1,
+      "overlap_mm3": 0.0
+    },
+    "ribbon_to_pi": {
+      "gap_mm": 0.144,
+      "overlap_mm3": 0.0
+    },
+    "ribbon_to_chassis": {
+      "gap_mm": 12.65,
+      "overlap_mm3": 0.0
+    },
+    "ribbon_exposed_length_mm": 18.873
+  },
+  "airflow_geometry": {
+    "manufacturer_blower_max_free_air_CFM": 1.09,
+    "method": "CAD section area and geometric access only; no CFD, pressure-flow curve, temperatures or actual flow measured",
+    "nominal_fan_cover_top_mm": 29.276,
+    "hat_min_z_mm": 30.100000023842,
+    "illustrative_curtain_area_formula": "pi * 30 mm * height; ideal unobstructed perimeter, not actual flow area",
+    "idealized_30mm_fan_perimeter_curtain_mm2": {
+      "stock": 77.7,
+      "raised": 266.2
+    },
+    "section_report": "boss_airflow_report.json"
+  }
+}
