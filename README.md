@@ -15,7 +15,7 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 - [Optional accessory STLs](Astromech_Pi5_V5_5_UNTESTED/optional_accessory_STLs/) and [separate nine-piece H2C plate](Astromech_Pi5_V5_5_UNTESTED/Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Validation notes](Astromech_Pi5_V5_5_UNTESTED/README.md), [static stability report](Astromech_Pi5_V5_5_UNTESTED/stability_report.json), [exact cable and dock fit](Astromech_Pi5_V5_5_UNTESTED/leg_fit_report.json)
 - [Current preview gallery](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets)
-- [Exploded enclosure 360° video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Assembly_360_UNTESTED.mp4) and [hardware installation video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Hardware_Installation_UNTESTED.mp4), with [CAD source credits](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/VIDEO_CREDITS.md).
+- [Exploded enclosure 360° video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Assembly_360_UNTESTED.mp4), [hardware installation video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Hardware_Installation_UNTESTED.mp4) and [fastener assembly video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Fastener_Assembly_UNTESTED.mp4), with [CAD source credits](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/VIDEO_CREDITS.md).
 
 ![Four continuous screw guides](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Four_Screw_Guides_UNTESTED.png)
 

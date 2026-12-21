@@ -2,6 +2,8 @@
 
 ![Exploded case and fastening locations](MakerWorld_Post_Assets/V5_5_Exploded_Print_Parts_UNTESTED.png)
 
+[Watch the exploded fastener installation video](MakerWorld_Post_Assets/V5_5_Exploded_Fastener_Assembly_UNTESTED.mp4) for all insert and screw locations, sizes and installation directions. The hardware shapes and motion are illustrative.
+
 ## Hardware shopping list
 
 [Standalone shopping checklist with electronics, tools and filament quantities](HARDWARE.md).
