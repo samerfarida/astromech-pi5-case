@@ -1,5 +1,5 @@
 import zipfile, pathlib, re, struct, xml.etree.ElementTree as E
-root=pathlib.Path('Astromech_Pi5_V5_6_UNTESTED');src=pathlib.Path('Astromech_Pi5_V5_5_UNTESTED/Astromech_Pi5_V5_5_H2C_PREP_UNTESTED.3mf');dst=root/'Astromech_Pi5_V5_6_H2C_PREP_UNTESTED.3mf'
+root=pathlib.Path(__file__).resolve().parent;src=root/'Astromech_Pi5_V5_6_H2C_PREP_UNTESTED.3mf';dst=src.with_suffix('.tmp')
 def meta(obj): return {m.get('key'):m for m in obj.findall('metadata') if m.get('key')}
 def fmt(v):return format(v,'.9g')
 def mesh_stl(path):
@@ -19,7 +19,7 @@ def mesh_stl(path):
 with zipfile.ZipFile(src) as z:
  cfg=E.fromstring(z.read('Metadata/model_settings.config'));main=z.read('3D/3dmodel.model').decode();r=E.fromstring(main);ns={'m':r.tag.split('}')[0][1:]};pns='http://schemas.microsoft.com/3dmanufacturing/production/2015/06';models={x.get('id'):x for x in r.findall('m:resources/m:object',ns)};updates={};zs={}
  for o in cfg.findall('object'):
-  props=meta(o);stem=props['name'].get('value').removesuffix('_V5_5_UNTESTED.stl');path=root/'study_STLs'/f'{stem}_V5_6_UNTESTED.stl';vs,ts,n,cent,zhalf=mesh_stl(path);oid=o.get('id');part=o.find('part');comp=models[oid].find('m:components/m:component',ns);meshname=comp.get('{'+pns+'}path').lstrip('/');xml=z.read(meshname).decode();xml,nv=re.subn(r'<vertices>.*?</vertices>',lambda _:vs,xml,flags=re.S);assert nv==1;xml,nt=re.subn(r'<triangles>.*?</triangles>',lambda _:ts,xml,flags=re.S);assert nt==1
+  props=meta(o);stem=props['name'].get('value').removesuffix('_V5_6_UNTESTED.stl');path=root/'study_STLs'/f'{stem}_V5_6_UNTESTED.stl';vs,ts,n,cent,zhalf=mesh_stl(path);oid=o.get('id');part=o.find('part');comp=models[oid].find('m:components/m:component',ns);meshname=comp.get('{'+pns+'}path').lstrip('/');xml=z.read(meshname).decode();xml,nv=re.subn(r'<vertices>.*?</vertices>',lambda _:vs,xml,flags=re.S);assert nv==1;xml,nt=re.subn(r'<triangles>.*?</triangles>',lambda _:ts,xml,flags=re.S);assert nt==1
   updates[meshname]=xml.encode();zs[oid]=zhalf;props['name'].set('value',path.name);pm=meta(part)
   if stem=='Stand':
    for k,v in {'enable_support':'1','support_type':'normal(auto)','support_on_build_plate_only':'0','support_critical_regions_only':'0'}.items():
@@ -38,4 +38,5 @@ with zipfile.ZipFile(src) as z:
  main=re.sub(r'<item\b[^>]*?/>',item,main);updates['3D/3dmodel.model']=main.encode();updates['Metadata/model_settings.config']=E.tostring(cfg,encoding='utf-8',xml_declaration=True)
  with zipfile.ZipFile(dst,'w') as out:
   for entry in z.infolist():out.writestr(entry,updates.get(entry.filename,z.read(entry.filename)))
- print('prepared',dst)
+dst.replace(src)
+print('prepared',src)

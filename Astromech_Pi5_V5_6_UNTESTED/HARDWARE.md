@@ -1,6 +1,6 @@
 # V5.6 hardware list — untested prototype
 
-The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose screws for a bare Pi (with or without the Active Cooler), or compatible male-to-female spacers for a HAT+ build. Both use the same four mounting posts and 58 × 49 mm mounting pattern.
+The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose screws for a bare Pi (with or without the Active Cooler), or compatible male-to-female spacers for a HAT+ build. Both use the same four mounting posts and 58 × 49 mm mounting pattern. Watch the [Pi-only installation](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [HAT installation](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4), and [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) for the mounting locations and installation directions.
 
 ## Hardware for both configurations
 
@@ -35,7 +35,7 @@ Reuse existing 6 mm lower HAT screws only if measured thread, head size and enga
 | 1 | Official M.2 HAT+ Standard kit, including supplied 16 mm GPIO stacking header, PCIe ribbon, SSD drive screw |
 | 1 | 2230 or 2242 NVMe M-key SSD |
 
-The official kit provides threaded spacers with separate mounting screws. V5.6 uses male-to-female replacements with studs long enough to pass through the Pi PCB into the brass inserts. A 16 mm body matches the nominal official board spacing. Verify actual part body size, male stud length, thread pitch, upper female depth, tool access and GPIO header seating. The exact reference model has a tight HAT/cooler gap with the vendor PCB thickness, so measure real parts before use. See [official HAT installation](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html).
+The official kit provides threaded spacers with separate mounting screws. V5.6 uses male-to-female replacements with studs long enough to pass through the Pi PCB into the brass inserts. A 16 mm body matches the nominal official board spacing. The refined CAD solid-pair audit measured 0.132–0.456 mm cooler-to-HAT clearance at two PCB thickness datums. The optional 0.5 mm shim study is sensitivity only; verify actual header mating and screw depth before considering any shim. Verify actual part body size, male stud length, thread pitch, upper female depth, tool access and GPIO header seating. The exact reference model has a tight HAT/cooler gap with the vendor PCB thickness, so measure real parts before use. See [official HAT installation](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html).
 
 ## Test coupon and tools
 

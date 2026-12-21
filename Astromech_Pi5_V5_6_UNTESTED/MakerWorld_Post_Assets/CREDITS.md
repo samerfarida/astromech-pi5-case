@@ -1,6 +1,19 @@
-# Preview CAD credits — V5.6 untested
+# V5.6 MakerWorld media — untested prototype
 
-- Pi 5 and M.2 HAT+ Standard: Raspberry Pi Ltd vendor STEP RP-010083-CA-1 and RP-010916-CA-1, under vendor MIT licenses. [Pi 5 documentation](https://pip.raspberrypi.com/categories/892-raspberry-pi-5) and [HAT documentation](https://pip.raspberrypi.com/categories/1000-raspberry-pi-m-2-m-key-hat).
-- Detailed Active Cooler: Ruiz Brothers / Adafruit [Raspberry Pi 5 3D Printed Case CAD source](https://learn.adafruit.com/pi-5-case/cad-files). It is a third-party reference aligned with the vendor Pi model; size/datum differences from the [official drawing](https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf) remain. Original third-party geometry is retained locally; preview images credit the model.
-- Brass insert, cap screw and replacement male-to-female standoff geometry is illustrative and assumes the envelopes in the hardware list. The coupon and enclosure are the current Text-to-CAD geometry.
-- All V5.5 media remain available at the [V5.5 GitHub revision](https://github.com/samerfarida/astromech-pi5-case/tree/75c9e415e5949ef0ab43b223fb82df869fdf6bbc/Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets). The prior fastener animation illustrates the previous Pi mount.
+## Assembly animations
+
+- [Exploded enclosure 360°](V5_6_Exploded_Assembly_360_UNTESTED.mp4) — 14 seconds, all 17 core and optional printable pieces.
+- [Exploded Pi-only installation](V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) — 22 seconds, four new M2.5 blind-socket inserts, optional Active Cooler and four top-entry M2.5 × 6 mm mounting screws.
+- [Exploded M.2 HAT+ Standard installation](V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) — 32.5 seconds, same inserts, 16 mm male-to-female standoffs with 6 mm studs, actual vendor HAT CAD, supplied upper HAT screws, illustrative SSD and PCIe ribbon routing.
+- [Exploded complete fastener guide](V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) — 41.5 seconds, twelve M3 and four M2.5 brass inserts, both board mounting options, four M3 × 12 stand screws, four M3 × 8 hatch screws and four M3 × 10 dome screws. Upper HAT and SSD screw meshes are illustrative; check and use the appropriate supplied hardware.
+
+All four are silent H.264 MP4 videos at 1440 × 1080 with labeled stages. Each has a matching poster image. [Complete exploded Pi-only overview](V5_6_Pi_Only_Complete_Exploded_UNTESTED.png) and [complete exploded HAT overview](V5_6_HAT_Complete_Exploded_UNTESTED.png) are the current case-and-hardware gallery images. Other current gallery pictures include [all 16 insert locations](V5_6_All_16_Insert_Locations_UNTESTED.png), [screw directions](V5_6_Screw_Locations_UNTESTED.png), [eight modeled plug heads with the HAT inside](V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png), and [assembled rear/left IO](V5_6_Complete_Rear_IO_UNTESTED.png).
+
+## CAD credits and assumptions
+
+- Case, coupon and option-specific mounting envelopes are from the current V5.6 Text-to-CAD build and [exact fastener audit](../pi_mount_clearance_report.json).
+- Raspberry Pi Ltd — [Pi 5 vendor STEP (RP-010083-CA-1)](https://pip.raspberrypi.com/categories/892-raspberry-pi-5) and [M.2 HAT+ Standard vendor STEP (RP-010916-CA-1)](https://pip.raspberrypi.com/categories/1000-raspberry-pi-m-2-m-key-hat), under their supplied MIT licenses.
+- Ruiz Brothers / Adafruit — [Raspberry Pi 5 3D Printed Case CAD source](https://learn.adafruit.com/pi-5-case/cad-files), detailed third-party Active Cooler CAD reference aligned to the vendor Pi. Its dimensions differ from the [official Active Cooler drawing](https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf). The original third-party geometry and local display meshes are retained locally; original project materials use the project's MIT license.
+- Cable heads use the unchanged narrow modeled plug envelopes from the leg/cable fit audit. Curved cable tails are illustrative. Brass, screw and standoff shapes are nominal illustrative envelopes. The HAT is depicted on the actual vendor PCB thickness datum with a 16 mm spacer body. The adjusted ribbon and SSD allowance are illustrative; the separate supplied GPIO stacking header and contact insertion are simplified in the animation.
+
+The staged movement illustrates intended installation directions. The visualizations and static CAD checks do not establish actual assembly motion, insert strength, fastener engagement, header mating depth, physical fit or thermal performance. Check the coupon, [hardware list](../HARDWARE.md), [assembly guide](../ASSEMBLY.md), and manufacturer's [HAT instructions](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html).

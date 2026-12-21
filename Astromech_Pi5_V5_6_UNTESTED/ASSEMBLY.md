@@ -2,6 +2,8 @@
 
 V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO layout and optional cosmetic parts retain the V5.5 geometry. See the [hardware list](HARDWARE.md) for the two mounting options.
 
+**Watch before assembly:** [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4), [Pi-only video](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [M.2 HAT+ video](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) and [360° printed-part overview](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4).
+
 ## Preparation
 
 1. Print the [dual-insert calibration coupon](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) in the intended material and settings. Try all labeled pilots with sacrificial M2.5 and M3 inserts. Choose snug fit without cracking or distorting the posts. Verify four board holes, two cooler pin reliefs, screw depth, and standoff fit using actual hardware. Modify the parameters if the coupon calls for a different pilot.
@@ -10,9 +12,13 @@ V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO la
 
 ![Dual thread calibration coupon](MakerWorld_Post_Assets/V5_6_M2_5_M3_Coupon_UNTESTED.png)
 
+![All sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations_UNTESTED.png)
+
 ## Option A — Pi-only or Pi + Active Cooler
 
-![Bare Pi mounting visualization](MakerWorld_Post_Assets/V5_6_Bare_Pi_Mount_Exploded_UNTESTED.png)
+![V5.6 complete bare Pi assembly](MakerWorld_Post_Assets/V5_6_Pi_Only_Complete_Exploded_UNTESTED.png)
+
+[Close-up of the four screw positions](MakerWorld_Post_Assets/V5_6_Bare_Pi_Mount_Exploded_UNTESTED.png).
 
 1. Fit the official Active Cooler if desired, according to Raspberry Pi's instructions, including removal of thermal pad films and connecting the fan lead. Its own two pins locate the cooler; the notches under two board posts preserve pin clearance.
 2. Lower the board into the open chassis. USB-C and micro-HDMI face the rear, USB/Ethernet left, microSD and power button right.
@@ -22,7 +28,9 @@ V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO la
 
 ## Option B — Pi + Active Cooler + M.2 HAT+ Standard
 
-![HAT replacement spacer mounting visualization](MakerWorld_Post_Assets/V5_6_HAT_Mount_Exploded_UNTESTED.png)
+![V5.6 complete HAT assembly](MakerWorld_Post_Assets/V5_6_HAT_Complete_Exploded_UNTESTED.png)
+
+[Close-up of the four replacement standoffs](MakerWorld_Post_Assets/V5_6_HAT_Mount_Exploded_UNTESTED.png).
 
 1. With the Pi powered off, fit the cooler and connect its fan. Fit the supplied GPIO stacking header and ribbon to the Pi as directed in [Raspberry Pi's HAT+ instructions](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html).
 2. Lower the Pi onto the four insert posts. Fit four M2.5 male-to-female standoffs from above; nominal 16 mm body, 6 mm male stud, maximum Ø5 mm body envelope. The studs clamp the Pi PCB into the inserts. Verify actual thread, length, clearance, usable female thread depth and tip clearance. The stock kit's female-threaded spacers require compatible replacement hardware for this mounting scheme.
@@ -37,6 +45,10 @@ V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO la
 4. Confirm Pi and HAT (if used) are secure, no metal contacts exposed circuitry, all connectors are fully seated, and the enclosure stands steadily on a level non-slip surface.
 5. Test actual cable access, SSD detection, fan response, and sustained Pi/SSD temperatures before ordinary use. Compare open-bench and enclosed temperature performance.
 
-The [V5.5 enclosure 360° video](https://github.com/samerfarida/astromech-pi5-case/blob/75c9e415e5949ef0ab43b223fb82df869fdf6bbc/Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Assembly_360_UNTESTED.mp4) shows the unchanged exterior parts. Its accompanying V5.5 hardware and screw videos are archived with that revision and depict the previous underside Pi fasteners. Follow this V5.6 mounting guide for the new posts.
+The [current V5.6 360° video](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) shows every printed part. The [fastener video](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) shows each of the twelve enclosure M3 insert locations and four top-entry M2.5 sockets, the direct-screw option, the replacement-standoff option, and the M3 stand/hatch/dome screw paths.
+
+![Screw locations and installation directions](MakerWorld_Post_Assets/V5_6_Screw_Locations_UNTESTED.png)
+
+![Eight modeled plug heads with the electronics inside](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png)
 
 All hardware studies and renders are illustrative CAD studies. The model has not been physically fitted or thermally validated.

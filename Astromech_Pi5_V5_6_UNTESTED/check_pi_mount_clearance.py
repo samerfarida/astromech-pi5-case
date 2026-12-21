@@ -1,7 +1,7 @@
 """Exact local B-rep audit of V5.6 mounting changes with vendor Pi/HAT and aligned cooler CAD.
 Run with installed FreeCAD Python. Third-party Cooler STEP is obtained separately; no GUI document changes.
 """
-import json, math, sys
+import json, math, sys, subprocess, tempfile
 from pathlib import Path
 sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
 import FreeCAD as App, Part
@@ -9,13 +9,26 @@ V=App.Vector
 root=Path(__file__).resolve().parent
 project=root.parent
 old=project/'Astromech_Pi5_V5_5_UNTESTED'
+repo=project/'open_source_repo'
+if not (repo/'.git').exists():repo=project
+baseline_commit='75c9e415e5949ef0ab43b223fb82df869fdf6bbc'
+def read_baseline(name):
+    # Recover the historical comparison shape from local Git history after the old project is removed.
+    existing=old/name
+    if existing.exists():return Part.read(str(existing))
+    with tempfile.TemporaryDirectory(prefix='pi5-mount-baseline-') as folder:
+        target=Path(folder)/name
+        with target.open('wb') as file:
+            subprocess.run(['git','-C',str(repo),'show',f'{baseline_commit}:Astromech_Pi5_V5_5_UNTESTED/{name}'],stdout=file,check=True)
+        return Part.read(str(target))
+
 vendor=project/'open_source_repo'/'vendor'/'rpi-5b_no_graphics.step'
 if not vendor.exists():
     vendor=project/'vendor'/'rpi-5b_no_graphics.step'
 reference=project/'Hardware_References_LOCAL'/'Adafruit_Cooler_aligned_LOCAL_REFERENCE.step'
 chassis=Part.read(str(root/'Chassis_V5_6_UNTESTED.step'))
 coupon=Part.read(str(root/'Mounting_coupon_V5_6_UNTESTED.step'))
-previous=Part.read(str(old/'Chassis_V5_5_UNTESTED.step'))
+previous=read_baseline('Chassis_V5_5_UNTESTED.step')
 parts=Part.read(str(root/'Astromech_Assembly_V5_6_UNTESTED.step')).Solids
 hat=Part.read(str(root/'vendor_hat'/'rpi_m2-m-key-hat.step'))
 hat.translate(V(-42.5,-28,31.6));hat.rotate(V(0,0,0),V(0,0,1),180)
@@ -89,6 +102,6 @@ for name,hatz in [('vendor_pcb_plus_16mm',board_top+16),('nominal_1_6mm_pcb_plus
     report[name]={'hat_PCB_bottom_mm':hatz,'hat_vs_cooler':compare(shifted,cool_solids),
        'hat_vs_chassis':compare(shifted,[chassis]),'hat_vs_pi':compare(shifted,pi_solids),
        'hat_vs_dome':compare(shifted,[parts[3]])}
-report['stand_and_shell_geometry_unchanged']=all(round(volume(a.cut(b))+volume(b.cut(a)),5)==0 for a,b in zip(parts[1:],Part.read(str(old/'Astromech_Assembly_V5_5_UNTESTED.step')).Solids[1:]))
+report['stand_and_shell_geometry_unchanged']=all(round(volume(a.cut(b))+volume(b.cut(a)),5)==0 for a,b in zip(parts[1:],read_baseline('Astromech_Assembly_V5_5_UNTESTED.step').Solids[1:]))
 (root/'pi_mount_clearance_report.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='posts'},indent=2),flush=True)

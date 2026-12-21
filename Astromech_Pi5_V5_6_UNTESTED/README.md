@@ -10,7 +10,18 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 - [Core assembly STEP](Astromech_Assembly_V5_6_UNTESTED.step), [decorated assembly STEP](Optional_Explorer_Assembly_V5_6_UNTESTED.step), [STLs](study_STLs/), [optional accessory STLs](optional_accessory_STLs/)
 - [Two-plate H2C sliced project](Astromech_Pi5_V5_6_H2C_SLICED_UNTESTED.3mf) and [optional detail plate](Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Exact Pi mount audit](pi_mount_clearance_report.json), [HAT and ribbon sensitivity report](hat_stack_sensitivity_report.json), [core part checks](geometry_checks.json), [FDM reports](DFM/), [static stability](stability_report.json), [accessory fit](accessory_fit_report.json)
-- [Current previews and CAD credits](MakerWorld_Post_Assets/)
+- [Current previews, assembly animations and CAD credits](MakerWorld_Post_Assets/)
+
+## Assembly videos
+
+| Video | Content |
+|---|---|
+| [Exploded enclosure 360° (14 s)](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) | All 17 printable parts, including optional adhesive details |
+| [Pi-only installation (22 s)](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) | Four M2.5 inserts and four M2.5 × 6 mm screws with optional Active Cooler |
+| [M.2 HAT+ installation (32.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) | Four M2.5 inserts, replacement 16 mm male-to-female spacers, actual Pi and HAT CAD, illustrative SSD/ribbon |
+| [Complete fastener guide (41.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) | All 16 brass inserts, both board mounting options and all twelve M3 external fasteners |
+
+The animations are staged visualizations using the V5.6 CAD geometry and simplified fastener envelopes. Follow the written assembly guide and calibrate the coupon before installing electronics. The gallery also includes [all sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations_UNTESTED.png), [screw locations](MakerWorld_Post_Assets/V5_6_Screw_Locations_UNTESTED.png), and [the current eight-cable view](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png).
 
 ## V5.6 mounting parameters and exact model checks
 
@@ -53,7 +64,7 @@ Bambu Studio H2C 0.4 mm, 0.20 mm layers, preserved prior settings/colors, suppor
 
 ## Reproduce and sources
 
-This revision is regenerated with installed Text-to-CAD using `cad run astromech_v5_6.py` and `cad run astromech_accessories.py`. The Bambu preparation script uses the previous saved template, available from [V5.5 history](https://github.com/samerfarida/astromech-pi5-case/tree/75c9e415e5949ef0ab43b223fb82df869fdf6bbc). Finished projects require no legacy template to open. The local B-rep audit script uses the V5.5 STEP, official vendor STEP and the separately retained detailed cooler reference. No external CAD downloads were needed for V5.6.
+This revision is regenerated with installed Text-to-CAD using `cad run astromech_v5_6.py` and `cad run astromech_accessories.py`. The Bambu preparation script now uses the V5.6 prep project as its own template. Finished projects open directly in Bambu Studio. The local B-rep audit script resolves the previous baseline STEP from local Git history when the older project folder has been removed, and uses the official vendor STEP and separately retained detailed cooler reference. No external CAD downloads were needed for V5.6. [Media regeneration scripts](media_tools/) produce the rendered previews and MP4s with the local hardware references and installed rendering tools.
 
 - [Official Pi 5 product documentation and mechanical CAD](https://pip.raspberrypi.com/categories/892-raspberry-pi-5)
 - [Official M.2 HAT+ Standard CAD (SC1166) and documents](https://pip.raspberrypi.com/categories/1000-raspberry-pi-m-2-m-key-hat)
@@ -61,4 +72,4 @@ This revision is regenerated with installed Text-to-CAD using `cad run astromech
 - [Official Active Cooler drawing](https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf)
 - [Ruiz Brothers / Adafruit Pi 5 case source](https://learn.adafruit.com/pi-5-case/cad-files)
 
-All historical V5.5 videos remain at [the previous revision's media gallery](https://github.com/samerfarida/astromech-pi5-case/tree/75c9e415e5949ef0ab43b223fb82df869fdf6bbc/Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets). The V5.5 hardware installation and fastener videos depict the earlier underside mounting and should be read as historical media. Follow the current V5.6 assembly guide.
+Prior revisions and their historical media remain accessible through [Git history](https://github.com/samerfarida/astromech-pi5-case/commits/main/). All media linked above illustrate the current V5.6 mounting geometry.
