@@ -1,0 +1,44 @@
+"""Measure V5 fastener seating and access with nominal screw/insert envelopes.
+Run with installed FreeCAD Python. No document is opened in the GUI.
+"""
+import json,sys
+from pathlib import Path
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as App, Part
+V=App.Vector
+root=Path(__file__).resolve().parent
+assembly=Part.read(str(root/'Astromech_Assembly_V5_4_UNTESTED.step'))
+ch,hatch,collar,dome,crown,stand,badge,eye=assembly.Solids
+z=V(0,0,1); y=V(0,1,0)
+def cylinder(r,h,base,axis=z):return Part.makeCylinder(r,h,V(*base),axis)
+def overlap(a,b):return round(a.common(b).Volume,6)
+def ring(r0,r1,h,base,axis=z):
+    return cylinder(r1,h,base,axis).cut(cylinder(r0,h,base,axis))
+def fraction(material,shape):
+    return round(material.common(shape).Volume/shape.Volume,4)
+pcb_centres=[(39,24.5),(39,-24.5),(-19,24.5),(-19,-24.5)]
+seam_centres=[(28,-43),(-28,-43),(-40,34),(40,34)]
+result={'assumptions':{'pi_screw':'M2.5x16 candidate, 5.0 mm diameter x 1.7 mm head envelope; actual supplied spacer thread/depth must be measured','m3_head':'6.0 mm diameter x 2.5 mm head envelope; select compatible actual screw','insert_support':'nominal radius 3 mm annulus around 2.1 mm pilot; full-ring fraction tests local support, not pullout strength'},'pcb':[],'dome':[],'dock':[],'hatch':[]}
+for x0,y0 in pcb_centres:
+    stem=cylinder(1.25,16,(x0,y0,2.1))
+    head=cylinder(2.5,1.7,(x0,y0,.4))
+    result['pcb'].append({'xy':[x0,y0],'shaft_chassis_overlap_mm3':overlap(stem,ch),'head_chassis_overlap_mm3':overlap(head,ch),'driver_chassis_overlap_mm3':overlap(cylinder(3.2,16,(x0,y0,-14)),ch),'screw_protrusion_above_14mm_boss_and_1_6mm_board_mm':2.5})
+for x0,y0 in seam_centres:
+    # Dome stack grip 6 mm, head rests on pad z63; M3x10 enters top pilot 4 mm.
+    stem=cylinder(1.5,10,(x0,y0,53));head=cylinder(3,2.5,(x0,y0,63))
+    result['dome'].append({'xy':[x0,y0],'stem_overlap_mm3':overlap(stem,Part.makeCompound([ch,collar,dome])),'head_overlap_mm3':overlap(head,dome),'driver_overlap_mm3':overlap(cylinder(3.2,52,(x0,y0,63)),dome),'support_ring_fraction':fraction(ch,ring(2.1,3,5,(x0,y0,52))),
+        'full_37mm_guide_annulus_fraction':fraction(dome,ring(3.5,5.5,37,(x0,y0,63))),
+        'screw_head_swept_path_overlap_mm3':overlap(cylinder(3,40,(x0,y0,63)),dome),
+        'screw_shank_swept_path_overlap_mm3':overlap(cylinder(1.5,48,(x0,y0,53)),Part.makeCompound([ch,collar,dome])),
+        'head_seating_shoulder_fraction':fraction(dome,ring(1.7,3,2.8,(x0,y0,60.1)))})
+    # Dock underside has 2.9 mm modeled counterbore depth, remaining grip 9.1 mm.
+    stem=cylinder(1.5,14,(x0,y0,-9.1));head=cylinder(3,2.5,(x0,y0,-11.6))
+    result['dock'].append({'xy':[x0,y0],'stem_overlap_mm3':overlap(stem,Part.makeCompound([ch,stand])),'head_overlap_mm3':overlap(head,stand),'support_ring_fraction':fraction(ch,ring(2.1,3,5,(x0,y0,0)))})
+for x0 in (-27,27):
+    for zz in (19,46):
+        stem=cylinder(1.5,8,(x0,-51.6,zz),y)
+        head=cylinder(3,2.5,(x0,-54.1,zz),y)
+        support=[fraction(ch,ring(2.1,3,.9,(x0,-49+depth,zz),y)) for depth in (0,1,2,3,4,5)]
+        result['hatch'].append({'xz':[x0,zz],'stem_overlap_mm3':overlap(stem,Part.makeCompound([ch,hatch])),'head_overlap_mm3':overlap(head,hatch),'support_ring_fraction_at_0_to_5mm_depth':support,'comment':'Less than 1.0 indicates interrupted support around insert envelope; no strength verification.'})
+(root/'fastener_geometry_report.json').write_text(json.dumps(result,indent=2)+'\n')
+print(json.dumps(result,indent=2))
