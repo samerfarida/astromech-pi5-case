@@ -170,7 +170,7 @@ def section_diagram():
     c.setFillColor(colors.HexColor('#778B9B'));c.rect(cx-5,floor+40,10,70,stroke=0,fill=1);c.rect(cx-15,floor+110,30,10,stroke=0,fill=1)
     c.setStrokeColor(INK);c.setLineWidth(.75);c.line(cx+15,floor+116,M+176,floor+116);c.line(cx+16,floor+79,M+176,floor+79);c.line(cx+13,floor+35,M+176,floor+35)
     para('<b>M2.5 x 6 mm screw</b><br/>0.876 mm modeled tip clearance with vendor PCB',M+181,floor+124,CW-190,'small')
-    para('<b>4 mm brass insert</b><br/>Flush top; default Ø3.3 mm pilot',M+181,floor+85,CW-190,'small')
+    para('<b>4 mm brass insert</b><br/>Flush top; Ø3.3 mm calibrated pilot',M+181,floor+85,CW-190,'small')
     para('<b>5.6 mm total blind depth</b><br/>Ø2.8 mm lower tip relief',M+181,floor+41,CW-190,'small')
     y-=h+6;y-=para('Section schematic, not to scale. Nominal 1.6 mm PCB yields 1.2 mm tip clearance; modeled 1.276 mm PCB yields 0.876 mm.',M,y,CW,'caption')+8
 
@@ -248,7 +248,7 @@ end()
 #05
 begin('Hardware and tools','Hardware BOM','Screw lengths are measured from under the head to the tip. Compare the actual components to the nominal envelopes below; buy extra inserts for the coupon.')
 table(['Qty','Fastener / spec','Placement'],[
- ['4','M2.5 x 4 mm heat-set insert; assumed Ø3.6 mm OD','Four Pi posts, candidate Ø3.3 mm pilot'],
+ ['4','M2.5 x 4 mm heat-set insert; assumed Ø3.6 mm OD','Four Pi posts, Ø3.3 mm pilot (coupon fit)'],
  ['12','M3 x 5 mm heat-set insert; kit Ø4.2 mm OD','4 top, 4 underside, 4 front; Ø4.0 mm pilot (coupon fit)'],
  ['4','M3 x 12 mm socket-cap screw','Stand / underside counterbores'],
  ['4','M3 x 8 mm socket-cap screw','Front vent hatch'],
@@ -268,7 +268,7 @@ end()
 
 #06
 begin('Calibrate the mounting coupon','Fit calibration','The coupon has four representative tall Pi posts, two cooler-pin reliefs and six labeled test sockets.')
-figure(gal('V5_6_M2_5_M3_Coupon_UNTESTED.png'),'Read the raised labels directly. M3 row: 3.8 / 3.9 / 4.0 mm. M2.5 row: 3.2 / 3.3 / 3.4 mm. Four tall posts use the default M2.5 pilot.',205)
+figure(gal('V5_6_M2_5_M3_Coupon_UNTESTED.png'),'Read the raised labels directly. M3 row: 3.8 / 3.9 / 4.0 mm. M2.5 row: 3.2 / 3.3 / 3.4 mm. User coupon fit: M3 Ø4.0 mm and M2.5 Ø3.3 mm; repeat with your own hardware.',205)
 step('1','Measure the actual brass inserts','Confirm body diameter, length, thread size and supplier-recommended entry. Try a spare insert in each test diameter using the same print material and procedure.')
 step('2','Select and record the snug pilot','After the plastic cools, check insert flushness and alignment, screw starts by hand, no spinning, cracks or distortion. Confirm that the screw reaches through the expected PCB thickness without bottoming. Change the source pilot parameter and reslice if required.')
 section_diagram()
@@ -435,7 +435,7 @@ table(['CAD measurement / region','Result (mm)'],[
  ['HAT to chassis, both heights','2.014'],
  ['Narrow assumed plug envelope to stand','2.510 minimum'],
  ],[CW*.66,CW*.34])
-p('Zero positive-volume overlap was found for the studied mounting hardware against the vendor Pi model and aligned third-party cooler model. The original compound-distance check returned zero at the thinner vendor-board datum; refined per-solid checks resolved the distance to 0.132 mm. The source cooler is a third-party reference with alignment residual ~0.162 mm per pin. These small margins require real measurements.')
+p('User coupon fit confirmed M2.5 Ø3.3 mm and M3 Ø4.0 mm. Fresh Text-to-CAD checks passed for every production socket. Zero positive-volume overlap was found for the studied mounting hardware against the vendor Pi model and aligned third-party cooler model. The original compound-distance check returned zero at the thinner vendor-board datum; refined per-solid checks resolved the distance to 0.132 mm. The source cooler is a third-party reference with alignment residual ~0.162 mm per pin. These small margins require real measurements.')
 heading('Print-and-fit record')
 table(['Physical test','Result / notes (fill in)'],[
  ['Material / printer / layer height','________________________________'],

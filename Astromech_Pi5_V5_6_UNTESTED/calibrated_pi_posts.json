@@ -1,0 +1,90 @@
+{
+  "valid_single_solid": true,
+  "export_matches_parametric_model": true,
+  "posts": [
+    {
+      "center_xy_mm": [
+        39.0,
+        24.5
+      ],
+      "pilot_diameter_mm": 3.3,
+      "pilot_depth_mm": 4.0,
+      "pilot_obstruction_mm3": 0.0,
+      "relief_obstruction_mm3": 0.0,
+      "insert_support_fraction": 1.0,
+      "blind_floor_support_fraction": 1.0,
+      "screw_shank_to_chassis_mm": 0.15,
+      "post_to_detailed_cooler_mm": 1.512729,
+      "screw_head_to_detailed_cooler_mm": 2.164311,
+      "driver_to_detailed_cooler_mm": 0.663871,
+      "spacer_to_detailed_cooler_mm": 0.413871,
+      "screw_tip_to_blind_floor_mm": 0.876
+    },
+    {
+      "center_xy_mm": [
+        39.0,
+        -24.5
+      ],
+      "pilot_diameter_mm": 3.3,
+      "pilot_depth_mm": 4.0,
+      "pilot_obstruction_mm3": 0.0,
+      "relief_obstruction_mm3": 0.0,
+      "insert_support_fraction": 1.0,
+      "blind_floor_support_fraction": 1.0,
+      "screw_shank_to_chassis_mm": 0.15,
+      "post_to_detailed_cooler_mm": 6.37935,
+      "screw_head_to_detailed_cooler_mm": 3.824028,
+      "driver_to_detailed_cooler_mm": 2.893646,
+      "spacer_to_detailed_cooler_mm": 2.643646,
+      "screw_tip_to_blind_floor_mm": 0.876
+    },
+    {
+      "center_xy_mm": [
+        -19.0,
+        24.5
+      ],
+      "pilot_diameter_mm": 3.3,
+      "pilot_depth_mm": 4.0,
+      "pilot_obstruction_mm3": 0.0,
+      "relief_obstruction_mm3": 0.0,
+      "insert_support_fraction": 1.0,
+      "blind_floor_support_fraction": 1.0,
+      "screw_shank_to_chassis_mm": 0.15,
+      "post_to_detailed_cooler_mm": 11.815858,
+      "screw_head_to_detailed_cooler_mm": 12.024076,
+      "driver_to_detailed_cooler_mm": 11.761309,
+      "spacer_to_detailed_cooler_mm": 11.511309,
+      "screw_tip_to_blind_floor_mm": 0.876
+    },
+    {
+      "center_xy_mm": [
+        -19.0,
+        -24.5
+      ],
+      "pilot_diameter_mm": 3.3,
+      "pilot_depth_mm": 4.0,
+      "pilot_obstruction_mm3": 0.0,
+      "relief_obstruction_mm3": 0.0,
+      "insert_support_fraction": 1.0,
+      "blind_floor_support_fraction": 1.0,
+      "screw_shank_to_chassis_mm": 0.15,
+      "post_to_detailed_cooler_mm": 1.512729,
+      "screw_head_to_detailed_cooler_mm": 2.164311,
+      "driver_to_detailed_cooler_mm": 0.736569,
+      "spacer_to_detailed_cooler_mm": 0.486569,
+      "screw_tip_to_blind_floor_mm": 0.876
+    }
+  ],
+  "cooler_reference": "Aligned third-party detailed Active Cooler STEP; physical cooler fit remains pending",
+  "coupon_evidence": {
+    "m2_5_pilot_mm": 3.3,
+    "m3_pilot_mm": 4.0,
+    "status": "User confirmed insert fit on respective printed coupons; retention and torque not quantified."
+  },
+  "unchanged_geometry": true,
+  "prior_hardware_studies": {
+    "basis": "The selected M2.5 pilot was already the V5.6 default. Current chassis/assembly STEP and STL files match the previous revision byte-for-byte. Previous Pi/HAT/ribbon results therefore remain applicable.",
+    "pi_mount": "pi_mount_clearance_report.json",
+    "hat_ribbon": "hat_stack_sensitivity_report.json"
+  }
+}

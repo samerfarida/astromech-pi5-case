@@ -16,6 +16,7 @@ DOME_HEIGHT = model.param('dome_height', 52.0, min=40, max=54, unit='mm')
 FOOT_HEIGHT = 12.0
 # Hardware from the photographed Fgruh socket-head and FFVRVSS insert kits.
 INSERT_PILOT = model.param('m3_insert_pilot_diameter', 4.0, min=3.8, max=4.1, unit='mm')
+# User coupon fit confirmed Ø3.3 mm M2.5 and Ø4.0 mm M3 production pilots.
 PCB_INSERT_PILOT = model.param('m2_5_insert_pilot_diameter', 3.3, min=3.1, max=3.5, unit='mm')
 PCB_INSERT_LENGTH = model.param('m2_5_insert_length', 4.0, min=3.5, max=5.0, unit='mm')
 PCB_SCREW_RELIEF_DEPTH = model.param('m2_5_screw_relief_depth', 5.6, min=5.3, max=6.8, unit='mm')

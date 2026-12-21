@@ -4,7 +4,7 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 
 ![V5.6 enclosure](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Complete_Case_UNTESTED.png)
 
-V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. All twelve M3 heat-set insert pilots are Ø4.0 mm after the user’s coupon fit. The [compact M2.5-only coupon](Astromech_Pi5_V5_6_UNTESTED/M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) tests 3.2/3.3/3.4 mm; the final M2.5 diameter is pending.
+V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. All twelve M3 heat-set insert pilots are Ø4.0 mm after the user’s coupon fit. The [compact M2.5-only coupon](Astromech_Pi5_V5_6_UNTESTED/M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) tests 3.2/3.3/3.4 mm; the user confirmed Ø3.3 mm, now the selected pilot for all four Pi posts.
 
 ## Printable assembly manual
 
@@ -37,7 +37,7 @@ V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four 
 
 The changed chassis and coupon passed Text-to-CAD general PLA FDM checks with warnings. Exact CAD found zero positive-volume interference for the new posts, M2.5 inserts, direct screw and replacement spacer envelopes with the Raspberry Pi vendor geometry and aligned detailed cooler reference. Refined HAT clearance is 0.132 mm at the thinner vendor-board datum and 0.456 mm at the nominal 1.6 mm PCB datum. The modeled ribbon clears the detailed cooler by at least 4.337 mm. Confirm actual component dimensions, header/ribbon engagement, fastener retention, plug fit, stability and thermals before full use.
 
-The two core plates and standalone coupon were sliced in Bambu Studio. This media update uses the existing V5.6 design and slice. No print was started.
+The V5.6 two core plates were freshly resliced in Bambu Studio after both insert coupon fits were reported. See the [calibrated M2.5 socket audit](Astromech_Pi5_V5_6_UNTESTED/calibrated_pi_posts.json) and [M3 socket audit](Astromech_Pi5_V5_6_UNTESTED/m3_pilot_check.json). The standalone coupons remain available. No print was started.
 
 ## Licensing and project history
 

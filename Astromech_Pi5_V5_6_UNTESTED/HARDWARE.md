@@ -4,13 +4,13 @@ The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose scr
 
 [Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf) includes the installation sequence, tool list and calibration record.
 
-The twelve M3 enclosure insert pilots are now Ø4.0 mm based on the user’s coupon fit. The M2.5 pilot remains a candidate Ø3.3 mm pending the [three-post calibration coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf).
+The twelve M3 enclosure insert pilots are now Ø4.0 mm based on the user’s coupon fit. All four M2.5 Pi-post pilots are Ø3.3 mm based on the user’s [three-post calibration coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) fit. Confirm personal insert retention and thread depth after cooling.
 
 ## Hardware for both configurations
 
 | Qty | Specification | Location |
 |---:|---|---|
-| 4 | M2.5 × 4 mm-long brass heat-set inserts, assumed Ø3.6 mm body, candidate Ø3.3 mm pilot | Four tall Pi mounting posts. Buy spares to calibrate. Measure the particular insert before printing. |
+| 4 | M2.5 × 4 mm-long brass heat-set inserts, assumed Ø3.6 mm body, Ø3.3 mm pilot (user coupon fit) | Four tall Pi mounting posts. Buy spares to calibrate. Measure the particular insert before printing. |
 | 12 | M3 × 5 mm-long brass heat-set inserts, kit Ø4.2 mm OD, Ø4.0 mm pilot (user coupon fit) | Four top, four dock and four front chassis sockets |
 | 4 | M3 × 10 mm socket-cap machine screws, head ≤Ø6 mm × 3.2 mm | Dome and orange collar, dropped through the four 37 mm screw guides |
 | 4 | M3 × 12 mm socket-cap machine screws, same head envelope | Stand, from underside |
@@ -18,7 +18,7 @@ The twelve M3 enclosure insert pilots are now Ø4.0 mm based on the user’s cou
 | As needed | Thin removable double-sided adhesive/tape shims | Vent crown, eye, badge, optional antennas, utility panels, knee details and treads |
 | 4 optional | Thin adhesive rubber feet | Under dock, clear of intake |
 
-**Total enclosure inserts: 16** (12 M3 and 4 M2.5). Purchase additional sacrificial inserts to test each candidate diameter. The previously photographed M3 screw assortment and M3 insert kit cover the enclosure hardware. The M2.5 inserts are new hardware and were not established as on hand.
+**Total enclosure inserts: 16** (12 M3 and 4 M2.5). Purchase additional sacrificial inserts to test each candidate diameter. The previously photographed M3 screw assortment and M3 insert kit cover the enclosure hardware. The user has physically tested M2.5 inserts in the compact calibration coupon.
 
 ## Option A — Raspberry Pi 5 only or Pi 5 + Active Cooler
 
@@ -43,7 +43,7 @@ The official kit provides threaded spacers with separate mounting screws. V5.6 u
 
 ## Test coupon and tools
 
-Print the [coupon-only sliced Bambu project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf), 34 min 22 s and 11.56 g predicted. Its four tall posts replicate the mounting sockets, including the two reliefs. The front M3 row has 4.0, 3.9 and 3.8 mm pilots. The rear M2.5 row has 3.4, 3.3 and 3.2 mm pilots. Read the raised labels directly. Install inserts only when electronics are removed. Let the plastic cool and clean out debris before fitting the Pi. Test actual screw/insert engagement and standoff alignment in the coupon. The four tall posts use the default Ø3.3 mm M2.5 pilot; change the parametric diameter if the test calls for it.
+Print the [coupon-only sliced Bambu project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf), 34 min 22 s and 11.56 g predicted. Its four tall posts replicate the mounting sockets, including the two reliefs. The front M3 row has 4.0, 3.9 and 3.8 mm pilots. The rear M2.5 row has 3.4, 3.3 and 3.2 mm pilots. Read the raised labels directly. Install inserts only when electronics are removed. Let the plastic cool and clean out debris before fitting the Pi. Test actual screw/insert engagement and standoff alignment in the coupon. The four tall posts use the user-confirmed Ø3.3 mm M2.5 pilot. Builders should calibrate for their own printer and insert kit.
 
 Tools: calipers, temperature-controlled heat-set insert tool and correctly sized tip; matching M2.5/M3 hand drivers, a long dome driver shaft ≤Ø6.4 mm, and compatible slim tool for standoffs. Avoid forcing fasteners that bottom out or distort the PCB. V5.6 uses no separate moving hinge hardware.
 

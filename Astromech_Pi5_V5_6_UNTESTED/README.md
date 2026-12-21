@@ -27,11 +27,13 @@ The animations are staged visualizations using the V5.6 CAD geometry and simplif
 
 ## V5.6 mounting parameters and exact model checks
 
+**Coupon calibration:** The user reported successful physical insert fit at Ø3.3 mm M2.5 and Ø4.0 mm M3. The selected M2.5 diameter already matches all four production posts. The [fresh Text-to-CAD audit](calibrated_pi_posts.json) verified all four blind sockets, supporting walls, screw-tip clearance and detailed cooler separation. The exported chassis and assemblies are byte-identical to the previous revision; earlier Pi/HAT/ribbon clearance studies still apply. Full assembly, retention and thermal testing remain pending.
+
 | Parameter | Default / assumption |
 |---|---|
 | PCB underside / mount pattern | 14.0 mm / 58 × 49 mm |
 | Brass insert candidate | M2.5 × 4 mm long, assumed Ø3.6 mm OD |
-| M2.5 pilot | Ø3.3 mm nominal, calibrate with 3.2/3.3/3.4 mm coupon |
+| M2.5 pilot | Ø3.3 mm (user coupon fit), all four posts; calibration coupon 3.2/3.3/3.4 mm |
 | Screw tip recess | 5.6 mm depth, Ø2.8 mm below insert |
 | M3 pilot and insert | Ø4.0 mm pilot (user coupon fit), Ø4.2 × 5 mm kit insert; coupon 3.8/3.9/4.0 mm |
 | Direct mounting screw | M2.5 × 6 mm, modeled head max Ø4.5 × 2.5 mm |

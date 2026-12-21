@@ -8,7 +8,7 @@ V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO la
 
 ## Preparation
 
-The latest production chassis has twelve Ø4.0 mm M3 heat-set insert pilots. The user confirmed this size fits the M3 insert on the coupon. Verify retention after cooling; M2.5 selection is pending the [compact three-post coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf).
+The latest production chassis has twelve Ø4.0 mm M3 heat-set insert pilots. The user confirmed this size fits the M3 insert on the coupon. All four Pi posts use Ø3.3 mm M2.5 pilots, confirmed by the user on the [compact three-post coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf). Verify retention and screw engagement after cooling.
 
 1. Print the [dual-insert calibration coupon](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) in the intended material and settings. Try all labeled pilots with sacrificial M2.5 and M3 inserts. Choose snug fit without cracking or distorting the posts. Verify four board holes, two cooler pin reliefs, screw depth, and standoff fit using actual hardware. Modify the parameters if the coupon calls for a different pilot.
 2. Remove all supports from chassis, dome, stand and screw guides. Dry-fit the stand, dome and other plastic parts.
