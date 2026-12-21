@@ -10,9 +10,16 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 - [Coupon-only H2C sliced project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) and [coupon STEP](Mounting_coupon_V5_6_UNTESTED.step)
 - [Parametric Text-to-CAD core source](astromech_v5_6.py) and [accessories](astromech_accessories.py)
 - [Core assembly STEP](Astromech_Assembly_V5_6_UNTESTED.step), [decorated assembly STEP](Optional_Explorer_Assembly_V5_6_UNTESTED.step), [STLs](study_STLs/), [optional accessory STLs](optional_accessory_STLs/)
+- **[Complete four-color H2C project, all 17 parts and no coupon](Astromech_Pi5_V5_6_H2C_COMPLETE_4COLOR_SLICED_UNTESTED.3mf)**
 - [Two-plate H2C sliced project](Astromech_Pi5_V5_6_H2C_SLICED_UNTESTED.3mf) and [optional detail plate](Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Exact Pi mount audit](pi_mount_clearance_report.json), [HAT and ribbon sensitivity report](hat_stack_sensitivity_report.json), [core part checks](geometry_checks.json), [FDM reports](DFM/), [static stability](stability_report.json), [accessory fit](accessory_fit_report.json)
 - [Current previews, assembly animations and CAD credits](MakerWorld_Post_Assets/)
+
+## Complete four-color print layout
+
+![Four current print plates](MakerWorld_Post_Assets/V5_6_Complete_4Color_Print_Plates.png)
+
+The complete H2C project includes 17 objects on four plates: white chassis and dome, black stand/hatch/crown and orange core details, six orange optional details, and gray antennas/maintenance stripe. All four plates sliced successfully with no geometry warnings. Estimated total 8 h 22 min, 213.52 g of PLA. This layout excludes the already-tested coupon. The old core and optional projects remain available for separately printing the parts. The final user-specific printer mapping was synchronized and separately resliced locally; the public project uses portable color assignments.
 
 ## Assembly videos
 

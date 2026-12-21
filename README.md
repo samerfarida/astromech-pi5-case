@@ -29,6 +29,12 @@ V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four 
 
 ## Current files
 
+**[Complete four-color print project (H2C, all 17 parts)](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_COMPLETE_4COLOR_SLICED_UNTESTED.3mf)** — four verified plates, coupon excluded. White shell, black stand/hatch/crown, orange accents and gray antennas/stripe. Approximately 8 h 22 min, 213.52 g.
+
+![Four-color print layout](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Complete_4Color_Print_Plates.png)
+
+[Case-only print project](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_CASE_ONLY_SLICED_UNTESTED.3mf) is also available.
+
 - [Hardware shopping list](Astromech_Pi5_V5_6_UNTESTED/HARDWARE.md) and [assembly guide](Astromech_Pi5_V5_6_UNTESTED/ASSEMBLY.md)
 - [Coupon-only sliced H2C project](Astromech_Pi5_V5_6_UNTESTED/Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) (34 min 22 s, 11.56 g)
 - [Text-to-CAD source](Astromech_Pi5_V5_6_UNTESTED/astromech_v5_6.py), [accessory source](Astromech_Pi5_V5_6_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_6_UNTESTED/Astromech_Assembly_V5_6_UNTESTED.step), [core STLs](Astromech_Pi5_V5_6_UNTESTED/study_STLs/)

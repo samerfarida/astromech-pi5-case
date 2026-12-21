@@ -231,18 +231,19 @@ callout('DIMENSIONAL ENVELOPE','Core assembly nominal envelope 145 x 97.1 x 126.
 end()
 
 #04
-begin('Print and prepare the parts','Print setup','Use the current V5.6 files. The supplied H2C projects are sliced with the previous light, black and orange color mapping.')
-pair((gal('V5_6_Core_Plate_1_UNTESTED.png'),'Core plate 1: light shell parts and fit coupon.'),(gal('V5_6_Core_Plate_2_UNTESTED.png'),'Core plate 2: stand, hatch, crown and orange accents.'),148)
+begin('Print and prepare the parts','Print setup','Use the current V5.6 files. The complete H2C project contains all 17 parts in white, black, orange and gray.')
+figure(gal('V5_6_Complete_4Color_Print_Plates.png'),'Four-color project: all 17 enclosure pieces, arranged on four plates. Coupon available separately.',185)
 table(['Saved project','Prediction','Material / support'],[
  ['Coupon only','34m 22s / 11.56 g','Light PLA, no support generated'],
- ['Core plate 1','6h 22m / 157.75 g','Chassis normal auto, dome tree auto'],
- ['Core plate 2','2h 05m / 63.70 g','Stand normal auto; other parts unsupported'],
- ['Optional details','22m 12s / 4.62 g','Black/orange, no support in existing slice'],
+ ['Plate 1 / White','5h 54m / 146.22 g','Chassis normal auto, dome tree auto'],
+ ['Plate 2 / Black + orange','2h 05m / 63.70 g','Stand normal auto; other parts unsupported'],
+ ['Plate 3 / Orange','12m / 2.55 g','Six cosmetic parts, no supports'],
+ ['Plate 4 / Gray','12m / 1.05 g','Antennas and face stripe, no supports'],
  ],[155,145,CW-300])
-step('1','Print coupon first','Use the same intended material, nozzle, layer settings and orientations as the full build. The saved core project includes the coupon; remove the duplicate and reslice deliberately if you do not need a second one.')
+step('1','Print coupon first','Use the same intended material, nozzle, layer settings and orientations as the full build. The complete four-color project excludes the coupon; separate coupon projects are supplied.')
 step('2','Check the slicing preview','H2C preset uses 0.4 mm nozzles and 0.20 mm layers. Chassis and stand require normal supports, dome tree supports. Verify supports are removable from ports, bosses, driver guides and mechanical leg recesses.')
 step('3','Dry fit and finish','Once cool, remove brims, strings and support remnants. Check for undersized openings, loose walls, raised seams, straight seating surfaces and clear screw holes. Deburr carefully; do not enlarge an insert hole blindly.')
-callout('FILAMENT / HEAT','The saved slices use PLA presets. Actual spool availability, material strength, warping and operating temperature must be tested. Core estimate 221.45 g including coupon; optional details 4.62 g.')
+callout('FILAMENT / HEAT','The saved slices use PLA presets. Actual spool availability, material strength, warping and operating temperature must be tested. Complete four-color estimate 213.52 g excluding the coupon.')
 end()
 
 #05
@@ -345,7 +346,7 @@ end()
 
 #14
 begin('Bond the cosmetic pieces','Adhesive guide','Green highlight indicates the intended adhesive contact zone on the case. Apply adhesive on the accessory’s matching flat back or underside. The green zones are visualization markers, not additional pieces.')
-figure(img('Front_Face_Bonding.png'),'Core orange eye and badge, plus optional black upper stripe, attach to separate flat patches on the front dome. Patterned surfaces face outward.',221)
+figure(img('Front_Face_Bonding.png'),'Core orange eye and badge, plus optional gray or black upper stripe, attach to separate flat patches on the front dome. Patterned surfaces face outward.',221)
 step('1','Dry-fit off the electronics','Remove burrs and residue; ensure each piece sits flat. Mark the position with a removable reference if needed. Work on the detached dome, stand or crown, with Pi, HAT and fan outside.')
 step('2','Choose a compatible adhesive','Thin removable double-sided tape is preferred for color changes and service. Cut it smaller than the bonding surface. If you prefer permanent exterior bonds, test compatible plastic adhesive or tiny dots of gel CA on scrap of the same filament; follow its manufacturer instructions and ventilation guidance [4].')
 step('3','Attach the core eye and badge','Circular eye on the case left (nominal X −8, Z 74; Ø22 mm). Rectangular badge on the case right (X +17, Z 74; 22 x 12 mm). Apply tape or sparing glue to their backs. Face recesses and markings outward; maintain the flat front and clear guide tubes.')
@@ -358,7 +359,7 @@ begin('Optional 1–3 / antennas and stripe','Adhesive guide','Attach both anten
 figure(img('Antenna_Locations.png'),'Two green footprints on the solid crown rim. Long antenna is case right; short antenna is case left. Shoes sit outside all crown vent slots.',214)
 step('1','Attach the long antenna on the right','Dry-fit its 6 x 11 mm flat shoe at nominal X +30 mm, Y 0 on the solid crown top. Orient shaft outward. Use a trimmed piece of tape or sparing compatible adhesive under the shoe; keep it entirely off the radial vent slots.')
 step('2','Attach the short antenna on the left','Place the second shoe at X −30 mm, Y 0 and orient the shaft outward. Both are adhered separately, leaving the crown free to lift from the dome. Align and allow the bond to set with the crown removed from the case.')
-pair((img('Crown_Underside.png'),'Underside view. Apply tiny removable shims to the solid friction lip only if the crown is loose.'),(img('Front_Face_Bonding.png'),'The optional black maintenance stripe attaches above the core eye and badge.'),126)
+pair((img('Crown_Underside.png'),'Underside view. Apply tiny removable shims to the solid friction lip only if the crown is loose.'),(img('Front_Face_Bonding.png'),'The optional gray or black maintenance stripe attaches above the core eye and badge.'),126)
 step('3','Attach the upper face accent','Locate the 20 x 5 mm strip centered above the orange eye/badge on the front flat (X 0, Z 90 mm). Tape/adhere its flat back; orient the three recessed squares outward. Keep it horizontal.')
 end()
 

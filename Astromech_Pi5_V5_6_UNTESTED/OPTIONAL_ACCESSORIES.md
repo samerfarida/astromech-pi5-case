@@ -6,7 +6,7 @@ The green surfaces in these V5.6 illustrations mark suggested bonding zones insi
 
 ## Prepare all pieces
 
-- Print the optional detail plate (nine objects, approximately 22 minutes, 4.62 g predicted). Remove any brim, strings and surface burrs; dry-fit all details before adhesive.
+- Print the [complete four-color project](Astromech_Pi5_V5_6_H2C_COMPLETE_4COLOR_SLICED_UNTESTED.3mf), which includes six orange accessories on Plate 3 and three gray accessories on Plate 4 (about 24 minutes and 3.60 g combined). The older separate optional detail plate is also available. Remove any brim, strings and surface burrs; dry-fit all details before adhesive.
 - Work on the detached, cooled dome, crown and stand with the Pi, HAT and fan outside the enclosure. Keep solvent and adhesive out of electronics, ventilation slots, screw bores, port openings, intake, SD access and power button.
 - Thin removable double-sided adhesive is preferred for color swaps and service. Cut it slightly smaller than the contact patch, align the part, peel the backing and press per the tape manufacturer's instructions.
 - For permanent cosmetic bonds, a compatible plastic adhesive or a very small dot of compatible gel CA may be used after testing it on scrap of the same filament. Follow its own application and cure instructions, use a ventilated work area and wait for complete curing before reintroducing electronics. Keep crown and hatch removable. Do not rely on decorative bonds to support the Pi or stand weight.
@@ -21,7 +21,7 @@ Attach one antenna shoe to each marked solid crown rim position. The case is ori
 
 ![Upper front and base face details](MakerWorld_Post_Assets/Guide_Illustrations/Front_Face_Bonding.png)
 
-The optional black maintenance strip is 20 × 5 mm with three recessed squares; it is centered above the orange eye and badge on the flat front face (nominal X = 0, Z = 90 mm). Apply adhesive on the flat reverse and place the strip horizontally with its patterned side outward. The orange core eye and badge attach using their flat backs, with eye on case left and badge on case right. Keep the crown and dome screw guide mouths clear.
+The optional gray or black maintenance strip is 20 × 5 mm with three recessed squares; it is centered above the orange eye and badge on the flat front face (nominal X = 0, Z = 90 mm). Apply adhesive on the flat reverse and place the strip horizontally with its patterned side outward. The orange core eye and badge attach using their flat backs, with eye on case left and badge on case right. Keep the crown and dome screw guide mouths clear.
 
 ## 4–5. Left and right utility panels
 
