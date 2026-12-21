@@ -9,6 +9,7 @@ import hashlib,shutil
 root=Path(__file__).resolve().parent
 for prefix,preview_dir,num in [
  ('Astromech_Pi5_V5_5_H2C','preview_core',2),
+ ('Fastener_Test_Coupon_H2C','preview_coupon',1),
 ]:
     for stage in ['PREP','SLICED']:
         p=root/f'{prefix}_{stage}_UNTESTED.3mf'
@@ -30,4 +31,5 @@ for prefix,preview_dir,num in [
 for source,dest in [
  ('preview_core/plate_1_0.png','V5_5_Core_Plate_1_UNTESTED.png'),
  ('preview_core/plate_2_0.png','V5_5_Core_Plate_2_UNTESTED.png'),
+ ('preview_coupon/plate_1_0.png','V5_5_Coupon_Only_Bambu_Plate_UNTESTED.png'),
 ]:shutil.copy2(root/source,root/'MakerWorld_Post_Assets'/dest)

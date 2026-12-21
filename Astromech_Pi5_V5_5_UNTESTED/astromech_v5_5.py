@@ -353,7 +353,24 @@ def mounting_coupon():
     for x,diameter in [(-22,3.8),(-10,3.9),(2,4.0)]:
         s=s+cylinder(4.2,9,x,24.5,0)
         s=s-cylinder(diameter/2,6,x,24.5,3)
-    return labeled(io_turn(s),'Pi 5 stock screw and M3 insert calibration coupon | UNTESTED','#8C9696')
+    # The labels face the operator from the front once the coupon is rotated.
+    # A shallow integral shelf places each marking directly in front of its pilot.
+    s=io_turn(s)+box(36,7,WALL,10,-33,0)
+    # Block numerals use 1 mm strokes and a 1 mm decimal point for a 0.4 mm nozzle.
+    # Each stroke is bonded to the shelf and digit gaps remain open.
+    digit_segments={'0':'abcdef','3':'abcdg','4':'bcfg','8':'abcdefg','9':'abcdfg'}
+    segment_geometry={
+        'a':(0,2,3,1), 'g':(0,0,3,1), 'd':(0,-2,3,1),
+        'f':(-1,1,1,2.2), 'b':(1,1,1,2.2),
+        'e':(-1,-1,1,2.2), 'c':(1,-1,1,2.2),
+    }
+    for x,decimal in [(22,'38'),(10,'39'),(-2,'40')]:
+        for offset,digit in [(-2.8,decimal[0]),(2.8,decimal[1])]:
+            for segment in digit_segments[digit]:
+                dx,dy,width,height=segment_geometry[segment]
+                s=s+box(width,height,.9,x+offset+dx,-33.25+dy,WALL-.1)
+        s=s+box(1,1,.9,x,-35.25,WALL-.1)
+    return labeled(s,'Pi 5 labeled 3.8, 3.9 and 4.0 mm insert calibration coupon | UNTESTED','#8C9696')
 
 if __name__=='__main__':
     chassis();stand();assembled();fit_study();cable_study();clearance_report()

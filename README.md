@@ -8,7 +8,7 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 
 ## Current files
 
-- **[Coupon-only H2C project](Astromech_Pi5_V5_5_UNTESTED/Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf)** (28 minutes, 8.13 g) for initial fastener fit testing.
+- **[Coupon-only H2C project](Astromech_Pi5_V5_5_UNTESTED/Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf)** (29 minutes, 8.71 g) for initial fastener fit testing.
 - **[Hardware shopping list](Astromech_Pi5_V5_5_UNTESTED/HARDWARE.md)** and [illustrated assembly guide](Astromech_Pi5_V5_5_UNTESTED/ASSEMBLY.md)
 - [Parametric Text-to-CAD core](Astromech_Pi5_V5_5_UNTESTED/astromech_v5_5.py), [accessory and stability source](Astromech_Pi5_V5_5_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_5_UNTESTED/Astromech_Assembly_V5_5_UNTESTED.step) and [fastener geometry report](Astromech_Pi5_V5_5_UNTESTED/fastener_geometry_report.json)
 - [Core STLs](Astromech_Pi5_V5_5_UNTESTED/study_STLs/) and [resliced two-plate H2C project](Astromech_Pi5_V5_5_UNTESTED/Astromech_Pi5_V5_5_H2C_SLICED_UNTESTED.3mf)
@@ -20,7 +20,7 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 
 The 145 × 91 mm rectangular support polygon and 2,116 mm² dock intake section remain. In 32 assumed mass/distribution scenarios the minimum projected center-of-mass edge margin is 32.45 mm. Eight modeled plug heads clear the stand with minimum 2.51 mm; the lower USB head close to the leg gains clearance from 2.37 to 6.81 mm. These CAD calculations do not establish physical stability, material strength, actual plug fit or thermal performance.
 
-The modified chassis, stand and coupon passed Text-to-CAD geometry checks with warnings for bridges, overhangs and knife edges. The new pilot and stock-screw seat require physical calibration. FreeCAD verified complete 37 mm guide walls and zero overlap for nominal screw and driver paths. The stand has normal supports at the mechanical housings; the optional details slice without support. Both core plates successfully resliced (8 h 20 min, 217.90 g); the unchanged optional plate retains its prior slice. No print started.
+The modified chassis, stand and coupon passed Text-to-CAD geometry checks with warnings for bridges, overhangs and knife edges. The new pilot and stock-screw seat require physical calibration. FreeCAD verified complete 37 mm guide walls and zero overlap for nominal screw and driver paths. The stand has normal supports at the mechanical housings; the optional details slice without support. Both core plates successfully resliced (8 h 21 min, 218.39 g); the unchanged optional plate retains its prior slice. No print started.
 
 ## Licensing
 
