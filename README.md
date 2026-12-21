@@ -15,6 +15,7 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 - [Optional accessory STLs](Astromech_Pi5_V5_5_UNTESTED/optional_accessory_STLs/) and [separate nine-piece H2C plate](Astromech_Pi5_V5_5_UNTESTED/Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Validation notes](Astromech_Pi5_V5_5_UNTESTED/README.md), [static stability report](Astromech_Pi5_V5_5_UNTESTED/stability_report.json), [exact cable and dock fit](Astromech_Pi5_V5_5_UNTESTED/leg_fit_report.json)
 - [Current preview gallery](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets)
+- [Exploded enclosure 360° video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Assembly_360_UNTESTED.mp4) and [hardware installation video](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Exploded_Hardware_Installation_UNTESTED.mp4), with [CAD source credits](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/VIDEO_CREDITS.md).
 
 ![Four continuous screw guides](Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets/V5_5_Four_Screw_Guides_UNTESTED.png)
 
@@ -24,4 +25,4 @@ The modified chassis, stand and coupon passed Text-to-CAD geometry checks with w
 
 ## Licensing
 
-Original materials under [MIT](LICENSE). Raspberry Pi vendor files include their original [Pi 5](vendor/LICENSE.txt) and [M.2 HAT+](Astromech_Pi5_V5_5_UNTESTED/vendor_hat/LICENSE.txt) licensing notices. The public cooler illustration is drawn independently; detailed third-party CAD geometry is kept local. [V5.4 baseline](https://github.com/samerfarida/astromech-pi5-case/tree/cdbffd790d397bd50b146690166064e4722a5e25) and older versions remain available through Git history.
+Original materials under [MIT](LICENSE). Raspberry Pi vendor files include their original [Pi 5](vendor/LICENSE.txt) and [M.2 HAT+](Astromech_Pi5_V5_5_UNTESTED/vendor_hat/LICENSE.txt) licensing notices. The public static cooler illustration is drawn independently. The hardware installation video credits the aligned Ruiz Brothers / Adafruit cooler reference; the underlying third-party CAD geometry is kept local. [V5.4 baseline](https://github.com/samerfarida/astromech-pi5-case/tree/cdbffd790d397bd50b146690166064e4722a5e25) and older versions remain available through Git history.
