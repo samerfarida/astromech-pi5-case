@@ -2,6 +2,8 @@
 
 The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose screws for a bare Pi (with or without the Active Cooler), or compatible male-to-female spacers for a HAT+ build. Both use the same four mounting posts and 58 × 49 mm mounting pattern. Watch the [Pi-only installation](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [HAT installation](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4), and [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) for the mounting locations and installation directions.
 
+[Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf) includes the installation sequence, tool list and calibration record.
+
 ## Hardware for both configurations
 
 | Qty | Specification | Location |

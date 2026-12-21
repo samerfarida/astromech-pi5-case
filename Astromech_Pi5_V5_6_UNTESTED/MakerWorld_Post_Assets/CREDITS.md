@@ -1,5 +1,10 @@
 # V5.6 MakerWorld media — untested prototype
 
+## Illustrated assembly manual
+
+- [21-page printable PDF](../V5_6_Assembly_Technical_Guide_UNTESTED.pdf)
+- [Optional accessory bonding instructions](../OPTIONAL_ACCESSORIES.md) and [guide illustrations](Guide_Illustrations/). Green CAD overlays show intended adhesive contact zones; they are illustrative markers. The guide includes stills from the current assembly animations.
+
 ## Assembly animations
 
 - [Exploded enclosure 360°](V5_6_Exploded_Assembly_360_UNTESTED.mp4) — 14 seconds, all 17 core and optional printable pieces.

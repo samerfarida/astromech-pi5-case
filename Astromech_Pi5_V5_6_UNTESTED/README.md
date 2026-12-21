@@ -4,6 +4,8 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 
 ![V5.6 enclosure](MakerWorld_Post_Assets/V5_6_Complete_Case_UNTESTED.png)
 
+- **[Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
+- [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md)
 - [Hardware shopping list](HARDWARE.md) and [assembly instructions for both mounting options](ASSEMBLY.md)
 - [Coupon-only H2C sliced project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) and [coupon STEP](Mounting_coupon_V5_6_UNTESTED.step)
 - [Parametric Text-to-CAD core source](astromech_v5_6.py) and [accessories](astromech_accessories.py)

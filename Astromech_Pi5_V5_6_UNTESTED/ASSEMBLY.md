@@ -2,6 +2,8 @@
 
 V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO layout and optional cosmetic parts retain the V5.5 geometry. See the [hardware list](HARDWARE.md) for the two mounting options.
 
+**Printable manual:** [Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf). See [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md) for exact bonding surfaces, including the eye and badge.
+
 **Watch before assembly:** [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4), [Pi-only video](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [M.2 HAT+ video](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) and [360° printed-part overview](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4).
 
 ## Preparation

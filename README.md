@@ -6,6 +6,12 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 
 V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. Calibrate the insert fit using the test coupon before assembling.
 
+## Printable assembly manual
+
+**[Download the 21-page illustrated V5.6 assembly and validation manual (PDF)](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
+
+[Illustrated adhesive placement for all nine optional accessories](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md) covers antenna shoes, face stripe, side utility panels, knee inserts and toe treads, as well as the core eye and badge.
+
 ## Assembly videos
 
 | Video | Length | What it shows |

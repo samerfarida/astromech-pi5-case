@@ -7,4 +7,7 @@ The installed Blender and FreeCAD Python executables were used with the Text-to-
 3. Run `python3 media_tools/encode.py` with installed ffmpeg and Arial fonts to encode videos and covers from the frames.
 4. Run `python3 media_tools/gallery.py` to build the fastener montages and IO pictures from the local files.
 
+5. Run `Blender -b -P media_tools/render_accessories.py` after the export step to regenerate the highlighted bonding-placement CAD views.
+6. Run `python3 make_technical_guide.py` from the project folder with ReportLab and Pillow installed to regenerate the PDF from the supplied guide images and stage stills. The generator selects its fonts from the local installed fonts.
+
 The underlying third-party geometry and render meshes remain local, and the video output is a visual study. Source credits are in the MakerWorld media gallery. Render motion, illustrative fastener envelopes, cables and SSD/ribbon allowances require physical validation.
