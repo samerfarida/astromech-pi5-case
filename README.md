@@ -8,8 +8,8 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 
 ## Current files
 
-- [Hardware list and assembly guide](Astromech_Pi5_V5_4_UNTESTED/ASSEMBLY.md)
-- [Parametric Text-to-CAD core](Astromech_Pi5_V5_4_UNTESTED/astromech_v5_4.py), [accessory and stability source](Astromech_Pi5_V5_4_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_4_UNTESTED/Astromech_Assembly_V5_4_UNTESTED.step) and [FreeCAD hardware review](Astromech_Pi5_V5_4_UNTESTED/Actual_Pi5_HAT_HardwareReview_V5_4_UNTESTED.FCStd)
+- **[Hardware shopping list](Astromech_Pi5_V5_4_UNTESTED/HARDWARE.md)** and [illustrated assembly guide](Astromech_Pi5_V5_4_UNTESTED/ASSEMBLY.md)
+- [Parametric Text-to-CAD core](Astromech_Pi5_V5_4_UNTESTED/astromech_v5_4.py), [accessory and stability source](Astromech_Pi5_V5_4_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_4_UNTESTED/Astromech_Assembly_V5_4_UNTESTED.step) and [fastener geometry report](Astromech_Pi5_V5_4_UNTESTED/fastener_geometry_report.json)
 - [Core STLs](Astromech_Pi5_V5_4_UNTESTED/study_STLs/) and [resliced two-plate H2C project](Astromech_Pi5_V5_4_UNTESTED/Astromech_Pi5_V5_4_H2C_SLICED_UNTESTED.3mf)
 - [Optional accessory STLs](Astromech_Pi5_V5_4_UNTESTED/optional_accessory_STLs/) and [separate nine-piece H2C plate](Astromech_Pi5_V5_4_UNTESTED/Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Validation notes](Astromech_Pi5_V5_4_UNTESTED/README.md), [static stability report](Astromech_Pi5_V5_4_UNTESTED/stability_report.json), [exact cable and dock fit](Astromech_Pi5_V5_4_UNTESTED/leg_fit_report.json)

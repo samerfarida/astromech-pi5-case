@@ -4,6 +4,8 @@
 
 ## Hardware shopping list
 
+[Standalone shopping checklist with electronics, tools and filament quantities](HARDWARE.md).
+
 Dimensions below are proposed purchase specifications checked against nominal model envelopes. Measure the actual official spacers and insert supplier's pilot specification before purchasing quantities. Screw lengths are measured under the head.
 
 | Qty | Item | Location / purpose |
@@ -96,9 +98,9 @@ The four closed front wing openings and five primary vent sections are unchanged
 - The historical V5.3 fastener audit: rear post exact shape checks and noninterference bounds for the new front insert sockets.
 - `geometry_checks.json`: eight valid single-solid printed assembly parts, zero mutual positive-volume intersections, zero modeled port access interference.
 - The changed dome was rechecked (watertight single solid, no error, five warnings for overhang, narrow gap and knife edge). The unchanged stand and knee insert STLs retained earlier checks and were rechecked using Text-to-CAD PLA FDM geometry rules; unchanged parts retain prior V5.2 results. Dome and chassis retain supports; the new angled stand has automatic normal supports for the knee and shoulder overhangs. The current two core plates resliced with no Bambu geometry warnings (approximately 8 h 24 min, 218.16 g). H2C CLI still reports stock T-command analyzer notices (T1001, T65535, T65279), firmware execution remains unverified. Physical test fitting, assembly retention and thermal performance are outstanding.
-- Source `astromech_v5_4.py`, accessory source `astromech_accessories.py`, and independent public FreeCAD study `Actual_Pi5_HAT_HardwareReview_V5_4_UNTESTED.FCStd`. See `leg_fit_report.json` and `stability_report.json` for the new dock clearance and static support checks. The detailed local cooler reference remains private because redistribution terms are unclear.
+- Source `astromech_v5_4.py`, accessory source `astromech_accessories.py`, and the [hardware clearance report](leg_fit_report.json). See `leg_fit_report.json` and `stability_report.json` for the new dock clearance and static support checks. The detailed local cooler reference remains private because redistribution terms are unclear.
 - [V5 thermal baseline and earlier clearance results](https://github.com/samerfarida/astromech-pi5-case/tree/79d2e89365af28192cf619b007a9d0cfd5c1e4d5). The V5.2 CAD remeasurement preserves the selected V5 sections (1,435 mm² floor, 576 and 638 mm² left/right bands, 924.5 mm² front hatch and 739.635 mm² crown). The antenna shoes are outside the crown slots. Actual airflow and thermal behavior remain unmeasured.
 
 ## V5.4 screw guide verification
 
-The four guide tubes are included in the new dome STEP and STL. The electronics-only FreeCAD cutaway and exact stand/cable report are carried forward from V5.3 because the lower chassis, stand and hardware placement are identical. The previous public cable cutaway is explicitly labeled V5.3. The upper guide changes have zero modeled assembly overlap. All four 37 mm guides and shoulders have complete modeled material rings, and the nominal screw and driver paths have zero overlap. Actual insertion and support removal require a print test.
+The four guide tubes are included in the new dome STEP and STL. The electronics cutaway preview and exact stand/cable report are carried forward from V5.3 because the lower chassis, stand and hardware placement are identical. The previous public cable cutaway is explicitly labeled V5.3. The upper guide changes have zero modeled assembly overlap. All four 37 mm guides and shoulders have complete modeled material rings, and the nominal screw and driver paths have zero overlap. Actual insertion and support removal require a print test.
