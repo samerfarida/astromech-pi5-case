@@ -179,7 +179,7 @@ page=1;c.bookmarkPage('p1');c.addOutlineEntry('01  Cover','p1',0,False)
 c.setFillColor(NAVY);c.rect(0,0,W,H,fill=1,stroke=0)
 c.setFillColor(ORANGE);c.rect(M,H-82,5,49,fill=1,stroke=0)
 c.setFillColor(WHITE);c.setFont(B,16);c.drawString(M+15,H-53,'ASTROMECH / PI 5')
-c.setFont(F,11);c.drawRightString(W-M,H-53,'V5.6  |  GUIDE REV 1.2')
+c.setFont(F,11);c.drawRightString(W-M,H-53,'V5.6  |  GUIDE REV 1.3')
 para('Assembly &amp;<br/>validation manual',M,H-108,CW,'cover')
 para('An illustrated technical guide for the Raspberry Pi 5 upright enclosure',M,H-204,CW,'white')
 image(gal('V5_6_Single_Color_Assembly_Front_UNTESTED.png'),M,H-248,CW,343,NAVY)
@@ -477,12 +477,12 @@ end()
 
 
 #22
-begin('Maker’s Supply purchasing BOM','Shopping list','Use the following product IDs for the current white/black/orange/gray V5.6 design. Installed quantities are for one build; packs include spares.')
+begin('Maker’s Supply purchasing BOM','Shopping list','Purchasing links are exclusively from the official Bambu Lab US store. Use these product IDs for the V5.6 design. Installed quantities are for one build; packs include spares.')
 def linked(label,url):
     return f'<link href="{escape(url)}" color="#007D70">{escape(label)}</link>'
-pla='https://bambulab-us.myshopify.com/products/pla-basic-filament'
-m3='https://bambu-lab-global.myshopify.com/en-hk/products/m3-socket-head-cap-machine-screws-shcs-1'
-m25='https://www.innoaddi.com/products/m2-5-socket-head-cap-machine-screws-shcs'
+pla='https://us.store.bambulab.com/products/pla-basic-filament'
+m3='https://us.store.bambulab.com/products/m3-socket-head-cap-machine-screws-shcs-1'
+m25='https://us.store.bambulab.com/products/m2-5-socket-head-cap-machine-screws-shcs'
 heading('Bambu PLA Basic / 1.75 mm')
 table(['Plate / Bambu color ID','Used incl. supports','Purchase allowance'],[
  ['1 / '+linked('Jade White 10100',pla),'68.96 g','85 g'],
@@ -500,26 +500,26 @@ table(['Product ID / selection','Installed','Retail pack'],[
  [linked('AA029 / M2.5 × 6 SHCS',m25),'4 Pi-only','20 pcs'],
  ],[CW*.53,CW*.24,CW*.23])
 p('Bambu M3 head Ø5.4 × 2.8 mm, H2.5 driver. M2.5 head Ø4.3 × 2.35 mm, H2 driver. Both are within the modeled screw-head envelopes. Measure actual parts and test engagement.','small')
-callout('INSERT DIMENSIONS DIFFER','Bambu AB011: M2.5 with Ø4 × 4 mm body; AB012: M3 with Ø5 × 4 mm body. They require a separate coupon and socket/engagement review. Use V5.6 insert dimensions: M2.5 approx. Ø3.6 × 4 mm; M3 Ø4.2 × 5 mm. Do not force Bambu inserts into the current print.','warn')
+callout('INSERT DIMENSIONS DIFFER','Bambu US AB011: M2.5 with Ø4 × 4 mm body; AB012: M3 with Ø5 × 4 mm body. They require a separate coupon and socket/engagement review. Use V5.6 insert dimensions: M2.5 approx. Ø3.6 × 4 mm; M3 Ø4.2 × 5 mm. Do not force Bambu inserts into the current print.','warn')
 p('Download the full '+linked('MakerWorld purchasing BOM and CSV worksheet','https://github.com/samerfarida/astromech-pi5-case/blob/main/Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md')+' for catalog sources and tool options.','small')
 end()
 
 #23
-begin('Tools and externally sourced parts','Shopping list','Reusable workshop tools and the parts requiring separate sourcing are listed here. Select exact dimensions and validate any replacement on the coupon.')
+begin('US store tools and required equipment','Shopping list','Purchase links use Bambu Lab US only. Equipment with no matching catalog SKU is listed as an unresolved requirement or existing equipment.')
 heading('Current V5.6 insert and HAT hardware')
 table(['Required part / source','Quantity and fit notes'],[
- [linked('M2.5 inserts — Partsbuilt 3D','https://partsbuilt.com/m2-5-heat-set-thread-insert-4mm-long-4-pack/'),'4 installed, 8 purchase; Ø3.55 × 4 mm near-match candidate. Calibrate.'],
- [linked('M3 inserts — Spool3D','https://spool3d.ca/m3-knurled-brass-threaded-insert/'),'12 installed, 15+ purchase; choose Ø4.2 × 5 mm.'],
- [linked('M2.5 spacers — Adafruit #2337','https://www.adafruit.com/product/2337'),'B only, 4 pcs (2 packs). 16 mm body, 6 mm stud; confirm ≤5 mm body and female depth.'],
- [linked('Official Raspberry Pi products','https://www.raspberrypi.com/products/'),'1 Pi 5, 27 W PSU; Active Cooler, SD, M.2 HAT+ Standard and SSD as selected.'],
+ ['M2.5 inserts — calibrated size','4 installed; approx. Ø3.6 × 4 mm. No matching US SKU.'],
+ ['M3 inserts — calibrated size','12 installed; Ø4.2 × 5 mm. No matching US SKU.'],
+ ['M2.5 spacers — HAT option','4 pcs; 16 mm body, 6 mm stud; confirm ≤5 mm body and female depth. No verified US SKU.'],
+ ['Existing Raspberry Pi electronics','1 Pi 5, 27 W PSU; Active Cooler, SD, M.2 HAT+ Standard and SSD as selected. No verified US SKU.'],
  ],[CW*.43,CW*.57])
 heading('Tools and consumables')
 table(['Tool / material','Use'],[
- [linked('Bambu USB-C insert iron kit','https://www.innoaddi.com/products/usb-c-soldering-iron-kit-for-heat-set-inserts'),'Temperature controlled; M2.5 and M3 tips. Check power kit and safe rest.'],
- [linked('Bambu screwdriver kit / H2.0','https://www.3dpexperts.com/shop/bambu-lab-maker-s-supply-screwdriver-kit')+' and '+linked('H2.5 QA006','https://www.3dpexperts.com/shop/bambu-lab-l-type-hex-wrench'),'Use a long straight H2.5 driver with shaft ≤6.4 mm and reach >37 mm as needed.'],
- [linked('Bambu needle files','https://www.3dpexperts.com/shop/bambu-lab-4-piece-needle-file-set')+'; flush cutter, pliers','Remove supports; clean openings without enlarging pilots.'],
+ [linked('Bambu USB-C insert iron kit','https://us.store.bambulab.com/products/usb%E2%80%91c-soldering-iron-kit-for-heat-set-inserts'),'Temperature controlled; M2.5 and M3 tips. Check power kit and safe rest.'],
+ [linked('Bambu screwdriver kit / H2.0','https://us.store.bambulab.com/products/maker-s-supply-screwdriver-kit')+' and '+linked('H2.5 QA006','https://us.store.bambulab.com/products/l-type-hex-wrench'),'Use a long straight H2.5 driver with shaft ≤6.4 mm and reach >37 mm as needed.'],
+ [linked('Bambu Print Finishing Kit','https://us.store.bambulab.com/products/print-finishing-kit'),'Remove supports; clean openings without enlarging pilots.'],
  ['Calipers, heat-safe stand/mat, glasses, scissors, slim spacer tool','Ordinary workshop tools; exact Bambu SKUs not verified.'],
- [linked('Bambu NB001 foam tape','https://bambu-lab-global.myshopify.com/products/square-double-sided-foam-tape')+' or '+linked('3M thin removable tape','https://www.3m.com/3M/en_XW/p/d/v000090367/'),'NB001 1.1 mm strong foam for flat accents only. Use thin removable tape for tight details and crown. Test adhesive.'],
+ [linked('Bambu NB001 foam tape','https://us.store.bambulab.com/products/square-double-sided-foam-tape'),'NB001 1.1 mm strong foam for flat accents only. Thin removable adhesive needs a validated US match. Leave tight details unbonded pending fit.'],
  ],[CW*.45,CW*.55])
 p('The Bambu catalog insert candidates are documented on page 22. They are excluded from the compatible V5.6 MakerWorld listing. The original insert pilots passed coupon fit with the owner’s own hardware. Full assembly and thermal testing remain pending.','small')
 end()

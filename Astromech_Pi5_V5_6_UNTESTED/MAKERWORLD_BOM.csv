@@ -1,31 +1,31 @@
 category,configuration,product_id,item,required_quantity,purchase_quantity,status,source_url
-Filament,Both,10100,PLA Basic Jade White,68.96 g,1 spool/refill if needed,Catalog match; reslice with actual preset,https://bambulab-us.myshopify.com/products/pla-basic-filament
-Filament,Both,10101,PLA Basic Black,56.65 g,1 spool/refill if needed,Catalog match,https://bambulab-us.myshopify.com/products/pla-basic-filament
-Filament,Both,10301,PLA Basic Pumpkin Orange,8.16 g,1 spool/refill if needed,Catalog match,https://bambulab-us.myshopify.com/products/pla-basic-filament
-Filament,Both,10103,PLA Basic Gray,78.37 g,1 spool/refill if needed,Catalog match; reslice with actual preset,https://bambulab-us.myshopify.com/products/pla-basic-filament
-Kits & Parts,Both,AA037,M3 x 8 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://bambu-lab-global.myshopify.com/en-hk/products/m3-socket-head-cap-machine-screws-shcs-1
-Kits & Parts,Both,AA159,M3 x 10 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://bambu-lab-global.myshopify.com/en-hk/products/m3-socket-head-cap-machine-screws-shcs-1
-Kits & Parts,Both,AA038,M3 x 12 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://bambu-lab-global.myshopify.com/en-hk/products/m3-socket-head-cap-machine-screws-shcs-1
-Kits & Parts,A only,AA029,M2.5 x 6 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://www.innoaddi.com/products/m2-5-socket-head-cap-machine-screws-shcs
-Other parts,Both,PBX-TI-M25-4L35W-4PK,M2.5 x Ø3.55 x 4 insert,4 pcs,2 packs of 4 incl trials,External; calibrate,https://partsbuilt.com/m2-5-heat-set-thread-insert-4mm-long-4-pack/
-Other parts,Both,M3-KNURL,M3 x Ø4.2 x 5 insert,12 pcs,15+ incl trials,External; calibrate,https://spool3d.ca/m3-knurled-brass-threaded-insert/
-Deferred variant,Both,AB011,M2.5 x Ø4 x 4 insert,4 pcs,1 pack (20),DO NOT add to current V5.6 compatible BOM,https://bambu-lab-global.myshopify.com/products/round-threaded-brass-heat-insert-nut
-Deferred variant,Both,AB012,M3 x Ø5 x 4 insert,12 pcs,1 pack (20),DO NOT add to current V5.6 compatible BOM,https://bambu-lab-global.myshopify.com/products/round-threaded-brass-heat-insert-nut
-Electronics,Both,,Pi 5,1,1,External Raspberry Pi,https://www.raspberrypi.com/products/raspberry-pi-5/
-Electronics,Both,,Official 27 W USB-C PSU,1,1,External Raspberry Pi,https://www.raspberrypi.com/products/27w-power-supply/
-Electronics,Both,,Official Active Cooler,1,1,Optional A; modeled B,https://www.raspberrypi.com/products/active-cooler/
-Electronics,Optional,,microSD card,1,1,External Raspberry Pi,https://www.raspberrypi.com/products/sd-cards/
-Electronics,B only,,Official M.2 HAT+ Standard,1,1,Includes ribbon/header/SSD retaining screw,https://www.raspberrypi.com/products/m2-hat-plus/
-Electronics,B only,,M-key 2230/2242 NVMe SSD,1,1,Official 2230 example,https://www.raspberrypi.com/products/ssd/
-Other parts,B only,2337,M2.5 male-female 16 mm body 6 mm stud,4 pcs,2 packs of 2,External; verify body and female depth,https://www.adafruit.com/product/2337
-Other parts,B only,,Compatible HAT short upper M2.5 screws,4 pcs,Reuse kit if matched,Check female depth/head,https://www.raspberrypi.com/products/m2-hat-plus/
-Tools,Both,,USB-C soldering iron kit for heat-set inserts,1,1 kit if needed,Bambu product,https://ca.store.bambulab.com/products/usb%E2%80%91c-soldering-iron-kit-for-heat-set-inserts
-Tools,Alternate,,Heat-Stake Nut Tool Tip Set,1,1 set,Check iron compatibility,https://www.3dpexperts.com/shop/bambu-lab-heat-stake-nut-tool-tip-set-1pcs
-Tools,Both,QA023,H2.0 driver bit / screwdriver kit,1,1 kit if needed,Bambu product,https://www.3dpexperts.com/shop/bambu-lab-maker-s-supply-screwdriver-kit
-Tools,Both,QA006,H2.5 hex wrench,1,1 pack (2),Verify reach; long straight driver may be needed,https://www.3dpexperts.com/shop/bambu-lab-l-type-hex-wrench
-Tools,Both,,Flush cutter / needle files / long nose pliers,1 each,1 each,Bambu catalog names,https://physicswv.com/bambu-catalog
+Filament,Both,10100,PLA Basic Jade White,68.96 g,1 spool/refill if needed,Catalog match; reslice with actual preset,https://us.store.bambulab.com/products/pla-basic-filament
+Filament,Both,10101,PLA Basic Black,56.65 g,1 spool/refill if needed,Catalog match,https://us.store.bambulab.com/products/pla-basic-filament
+Filament,Both,10301,PLA Basic Pumpkin Orange,8.16 g,1 spool/refill if needed,Catalog match,https://us.store.bambulab.com/products/pla-basic-filament
+Filament,Both,10103,PLA Basic Gray,78.37 g,1 spool/refill if needed,Catalog match; reslice with actual preset,https://us.store.bambulab.com/products/pla-basic-filament
+Kits & Parts,Both,AA037,M3 x 8 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://us.store.bambulab.com/products/m3-socket-head-cap-machine-screws-shcs-1
+Kits & Parts,Both,AA159,M3 x 10 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://us.store.bambulab.com/products/m3-socket-head-cap-machine-screws-shcs-1
+Kits & Parts,Both,AA038,M3 x 12 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://us.store.bambulab.com/products/m3-socket-head-cap-machine-screws-shcs-1
+Kits & Parts,A only,AA029,M2.5 x 6 SHCS,4 pcs,1 pack (20),Dimensionally matched candidate,https://us.store.bambulab.com/products/m2-5-socket-head-cap-machine-screws-shcs
+Other parts,Both,,M2.5 x Ø3.6 x 4 insert,4 pcs,Unresolved,Required calibrated fit; no matched Bambu US SKU,
+Other parts,Both,,M3 x Ø4.2 x 5 insert,12 pcs,Unresolved,Required calibrated fit; no matched Bambu US SKU,
+Deferred variant,Both,AB011,M2.5 x Ø4 x 4 insert,4 pcs,1 pack (20),DO NOT add to current V5.6 compatible BOM,https://us.store.bambulab.com/products/round-threaded-brass-heat-insert-nut
+Deferred variant,Both,AB012,M3 x Ø5 x 4 insert,12 pcs,1 pack (20),DO NOT add to current V5.6 compatible BOM,https://us.store.bambulab.com/products/round-threaded-brass-heat-insert-nut
+Electronics,Both,,Pi 5,1,Existing equipment,Required equipment; no matched Bambu US SKU,
+Electronics,Both,,Official 27 W USB-C PSU,1,Existing equipment,Required equipment; no matched Bambu US SKU,
+Electronics,Both,,Official Active Cooler,1,Existing equipment,Required equipment; no matched Bambu US SKU,
+Electronics,Optional,,microSD card,1,Existing equipment,Required equipment; no matched Bambu US SKU,
+Electronics,B only,,Official M.2 HAT+ Standard,1,Existing equipment,Required equipment; no matched Bambu US SKU,
+Electronics,B only,,M-key 2230/2242 NVMe SSD,1,Existing equipment,Required equipment; no matched Bambu US SKU,
+Other parts,B only,,M2.5 male-female 16 mm body 6 mm stud,4 pcs,Unresolved,No matched Bambu US SKU; verify body and female depth,
+Other parts,B only,,Compatible HAT short upper M2.5 screws,4 pcs,Reuse kit if matched,Check female depth/head,
+Tools,Both,,USB-C soldering iron kit for heat-set inserts,1,1 kit if needed,Bambu product,https://us.store.bambulab.com/products/usb%E2%80%91c-soldering-iron-kit-for-heat-set-inserts
+Tools,Alternate,,Heat-Stake Nut Tool Tip Set,1,1 set,Check iron compatibility,https://us.store.bambulab.com/products/heat-stake-nut-tool-tip-set-1pcs
+Tools,Both,QA023,H2.0 driver bit / screwdriver kit,1,1 kit if needed,Bambu product,https://us.store.bambulab.com/products/maker-s-supply-screwdriver-kit
+Tools,Both,QA006,H2.5 hex wrench,1,1 pack (2),Verify reach; long straight driver may be needed,https://us.store.bambulab.com/products/l-type-hex-wrench
+Tools,Both,,"Print Finishing Kit (flush cutter, 4-piece files, scraper and deburring kit)",1 kit,1 kit if needed,Select matching kit contents,https://us.store.bambulab.com/products/print-finishing-kit
 Tools,Both,,Calipers / heat-safe rest/mat / safety glasses / slim wrench / scissors,1 each,1 each,Standard tools; Bambu SKU not verified,
-Material,Optional,NB001,"Rectangular double sided foam tape 20x20, 1.1mm",As needed,1 pack (10),"Flat accents only; strong adhesive, confirm protrusion",https://bambu-lab-global.myshopify.com/products/square-double-sided-foam-tape
-Material,Both,9415PC,Thin removable tape or compatible thin adhesive,As needed,1 roll,External; test bond and cure,https://www.3m.com/3M/en_XW/p/d/v000090367/
+Material,Optional,NB001,"Rectangular double sided foam tape 20x20, 1.1mm",As needed,1 pack (10),"Flat accents only; strong adhesive, confirm protrusion",https://us.store.bambulab.com/products/square-double-sided-foam-tape
+Material,Both,,Thin removable tape,As needed,Unresolved,No matched Bambu US SKU; test bond,
 Material,Optional,,Thin non-slip rubber feet,4,4,Keep intake clear; no verified Bambu SKU,
 Cables,Both,,"Narrow straight micro-HDMI, USB-A, Ethernet",As needed,"Up to 2 HDMI, 4 USB, 1 Ethernet",Check plug and latch access,

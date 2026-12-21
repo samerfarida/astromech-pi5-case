@@ -6,7 +6,7 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 
 - **[Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
 - [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md)
-- **[MakerWorld / Bambu purchasing BOM](MAKERWORLD_BOM.md)** and [CSV worksheet](MAKERWORLD_BOM.csv) — exact screw and filament IDs, tools, external items and insert compatibility exceptions.
+- **[US Bambu Maker’s Supply purchasing BOM](MAKERWORLD_BOM.md)** and [CSV worksheet](MAKERWORLD_BOM.csv) — exact screw and filament IDs, tools, unresolved requirements and insert compatibility exceptions.
 - [Hardware shopping list](HARDWARE.md) and [assembly instructions for both mounting options](ASSEMBLY.md)
 - [Coupon-only H2C sliced project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) and [coupon STEP](Mounting_coupon_V5_6_UNTESTED.step)
 - [Parametric Text-to-CAD core source](astromech_v5_6.py) and [accessories](astromech_accessories.py)
@@ -22,7 +22,7 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 
 The complete H2C project includes all 17 objects arranged on four single-color plates. White dome (2 h 53 min), black stand/hatch/crown (1 h 46 min), orange collar and accents (23 min 37 s), gray lower enclosure, antennas and face stripe (3 h 9 min). Slicing passed for all four plates without geometry warnings and with zero mid-print filament changes. Estimated total 8 h 11 min and approximately 212 g PLA, including supports. The coupon is excluded. Check your own printer and filament assignments when opening the file.
 
-[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png). These are CAD previews. The assembly manual (revision 1.2) and all four animation guides use the current print colors. Each video ends with the four-plate print layout; the physical assembly procedure is unchanged.
+[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png). These are CAD previews. The assembly manual (revision 1.3) and all four animation guides use the current print colors. Each video ends with the four-plate print layout; the physical assembly procedure is unchanged.
 
 ## Assembly videos
 

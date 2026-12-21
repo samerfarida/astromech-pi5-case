@@ -8,7 +8,7 @@ The twelve M3 enclosure insert pilots are now Ø4.0 mm based on the user’s cou
 
 ## Purchasing sources
 
-Use the [MakerWorld and Bambu Maker’s Supply purchasing BOM](MAKERWORLD_BOM.md) and [30-line shopping worksheet](MAKERWORLD_BOM.csv) for exact screw SKUs, filament colors, tools, external hardware and quantities. The Bambu AB011/AB012 heat-set insert sizes differ from the V5.6 calibrated insert bodies. They require a separate socket design and coupon check before use. For this chassis source the matching dimensions shown below.
+Use the [MakerWorld and Bambu Maker’s Supply purchasing BOM](MAKERWORLD_BOM.md) and [shopping worksheet](MAKERWORLD_BOM.csv) for exact screw SKUs, filament colors, tools, required equipment and quantities. The Bambu AB011/AB012 heat-set insert sizes differ from the V5.6 calibrated insert bodies. They require a separate socket design and coupon check before use. For the current chassis use existing matching hardware. No compatible US catalog insert was found.
 
 ## Hardware for both configurations
 

@@ -14,7 +14,7 @@
 - [Rear I/O](V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
 - [Four single-color print plates](V5_6_Single_Color_Print_Plates.png)
 
-The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. The four animation guides and the PDF guide (revision 1.2) use the current color scheme, including the four single-color plate layout.
+The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. The four animation guides and the PDF guide (revision 1.3) use the current color scheme, including the four single-color plate layout.
 
 ## Assembly animations
 

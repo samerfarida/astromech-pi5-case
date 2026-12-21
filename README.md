@@ -8,11 +8,11 @@ V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four 
 
 [Left I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
 
-## MakerWorld purchasing BOM
+## US Maker’s Supply purchasing BOM
 
-**[Purchase-ready BOM with manufacturer links](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md)** · [CSV shopping worksheet](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.csv)
+**[US Bambu purchasing BOM with official catalog links](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md)** · [CSV shopping worksheet](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.csv)
 
-Bambu Maker’s Supply screws and PLA Basic colors are identified by product ID. Catalog AB011 and AB012 inserts differ from the calibrated V5.6 dimensions and require a separate geometry revision and coupon checks before use. The BOM includes current-dimension alternatives, tools and electronics.
+Bambu Maker’s Supply screws and PLA Basic colors are identified by product ID. Catalog AB011 and AB012 inserts differ from the calibrated V5.6 dimensions and require a separate geometry revision and coupon checks before use. The linked purchasing BOM uses the official US Bambu storefront exclusively. Equipment without a confirmed compatible SKU is documented without purchase links.
 
 ## Printable assembly manual
 
@@ -20,7 +20,7 @@ Bambu Maker’s Supply screws and PLA Basic colors are identified by product ID.
 
 [Illustrated adhesive placement for all nine optional accessories](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md) covers antenna shoes, face stripe, side utility panels, knee inserts and toe treads, as well as the core eye and badge.
 
-The manual (revision 1.2) and four illustrated animations now use the current white/gray/black/orange scheme. Each video ends with the single-color plate layout. The revised manual includes the sourced buying list, filament quantities, tools and insert compatibility notes.
+The manual (revision 1.3) and four illustrated animations now use the current white/gray/black/orange scheme. Each video ends with the single-color plate layout. The revised manual includes the sourced buying list, filament quantities, tools and insert compatibility notes.
 
 ## Assembly videos
 
