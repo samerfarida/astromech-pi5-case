@@ -1,0 +1,231 @@
+{
+  "assumptions": {
+    "pi_screw": "Stock HAT M2.5 screw, user-measured 6 mm under-head length and 5.0 mm diameter x 2.5 mm head envelope; measure actual stock screw and usable spacer depth",
+    "m3_head": "Conservative 6.0 mm diameter x 3.2 mm height for the photographed M3 cap screws; actual dimensions require measurement",
+    "insert_support": "M3 insert OD 4.2 mm, pilot 3.9 mm candidate, 5 mm length. Pilot interference is intentional for heat-setting. Check the coupon physically."
+  },
+  "pcb": [
+    {
+      "xy": [
+        39,
+        24.5
+      ],
+      "shaft_chassis_overlap_mm3": 0.0,
+      "head_chassis_overlap_mm3": 0.0,
+      "driver_chassis_overlap_mm3": 0.0,
+      "seat_material_fraction": 1.0,
+      "nominal_screw_protrusion_beyond_1mm_seat_and_1_6mm_board_mm": 3.4,
+      "stock_screw_length_user_measured_mm": 6
+    },
+    {
+      "xy": [
+        39,
+        -24.5
+      ],
+      "shaft_chassis_overlap_mm3": 0.0,
+      "head_chassis_overlap_mm3": 0.0,
+      "driver_chassis_overlap_mm3": 0.0,
+      "seat_material_fraction": 1.0,
+      "nominal_screw_protrusion_beyond_1mm_seat_and_1_6mm_board_mm": 3.4,
+      "stock_screw_length_user_measured_mm": 6
+    },
+    {
+      "xy": [
+        -19,
+        24.5
+      ],
+      "shaft_chassis_overlap_mm3": 0.0,
+      "head_chassis_overlap_mm3": 0.0,
+      "driver_chassis_overlap_mm3": 0.0,
+      "seat_material_fraction": 1.0,
+      "nominal_screw_protrusion_beyond_1mm_seat_and_1_6mm_board_mm": 3.4,
+      "stock_screw_length_user_measured_mm": 6
+    },
+    {
+      "xy": [
+        -19,
+        -24.5
+      ],
+      "shaft_chassis_overlap_mm3": 0.0,
+      "head_chassis_overlap_mm3": 0.0,
+      "driver_chassis_overlap_mm3": 0.0,
+      "seat_material_fraction": 1.0,
+      "nominal_screw_protrusion_beyond_1mm_seat_and_1_6mm_board_mm": 3.4,
+      "stock_screw_length_user_measured_mm": 6
+    }
+  ],
+  "dome": [
+    {
+      "xy": [
+        28,
+        -43
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "support_ring_fraction": 1.0,
+      "full_37mm_guide_annulus_fraction": 1.0,
+      "screw_head_swept_path_overlap_mm3": 0.0,
+      "screw_shank_swept_path_overlap_mm3": 0.0,
+      "head_seating_shoulder_fraction": 1.0
+    },
+    {
+      "xy": [
+        -28,
+        -43
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "support_ring_fraction": 1.0,
+      "full_37mm_guide_annulus_fraction": 1.0,
+      "screw_head_swept_path_overlap_mm3": 0.0,
+      "screw_shank_swept_path_overlap_mm3": 0.0,
+      "head_seating_shoulder_fraction": 1.0
+    },
+    {
+      "xy": [
+        -40,
+        34
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "support_ring_fraction": 1.0,
+      "full_37mm_guide_annulus_fraction": 1.0,
+      "screw_head_swept_path_overlap_mm3": 0.0,
+      "screw_shank_swept_path_overlap_mm3": 0.0,
+      "head_seating_shoulder_fraction": 1.0
+    },
+    {
+      "xy": [
+        40,
+        34
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "support_ring_fraction": 1.0,
+      "full_37mm_guide_annulus_fraction": 1.0,
+      "screw_head_swept_path_overlap_mm3": 0.0,
+      "screw_shank_swept_path_overlap_mm3": 0.0,
+      "head_seating_shoulder_fraction": 1.0
+    }
+  ],
+  "dock": [
+    {
+      "xy": [
+        28,
+        -43
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "insert_entry_mm": 4.9,
+      "support_ring_fraction": 1.0
+    },
+    {
+      "xy": [
+        -28,
+        -43
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "insert_entry_mm": 4.9,
+      "support_ring_fraction": 1.0
+    },
+    {
+      "xy": [
+        -40,
+        34
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "insert_entry_mm": 4.9,
+      "support_ring_fraction": 1.0
+    },
+    {
+      "xy": [
+        40,
+        34
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0,
+      "insert_entry_mm": 4.9,
+      "support_ring_fraction": 1.0
+    }
+  ],
+  "hatch": [
+    {
+      "xz": [
+        -27,
+        19
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "support_ring_fraction_at_0_to_5mm_depth": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comment": "Less than 1.0 indicates interrupted support around insert envelope; no strength verification."
+    },
+    {
+      "xz": [
+        -27,
+        46
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "support_ring_fraction_at_0_to_5mm_depth": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comment": "Less than 1.0 indicates interrupted support around insert envelope; no strength verification."
+    },
+    {
+      "xz": [
+        27,
+        19
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "support_ring_fraction_at_0_to_5mm_depth": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comment": "Less than 1.0 indicates interrupted support around insert envelope; no strength verification."
+    },
+    {
+      "xz": [
+        27,
+        46
+      ],
+      "stem_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "support_ring_fraction_at_0_to_5mm_depth": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "comment": "Less than 1.0 indicates interrupted support around insert envelope; no strength verification."
+    }
+  ]
+}

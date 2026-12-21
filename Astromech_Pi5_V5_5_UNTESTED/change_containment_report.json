@@ -1,0 +1,8 @@
+{
+  "chassis_added_volume_mm3": 212.070675,
+  "chassis_added_outside_existing_fastener_recesses_mm3": 0,
+  "chassis_removed_volume_mm3": 923.954148,
+  "stand_added_volume_mm3": 0.0,
+  "stand_removed_volume_mm3": 235.242458,
+  "note": "A subset stand cannot reduce the previously measured cable clearance. New chassis material should be restricted to the prior insert pilots and bottom screw recesses; compare the residual volume to zero. Check physical fit."
+}
