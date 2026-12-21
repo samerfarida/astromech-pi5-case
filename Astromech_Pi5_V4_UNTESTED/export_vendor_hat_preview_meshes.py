@@ -5,7 +5,7 @@ sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
 import FreeCAD as App, Part
 ROOT=Path(__file__).resolve().parent
 OUT=Path(sys.argv[1]);OUT.mkdir(parents=True,exist_ok=True)
-D=App.openDocument(str(ROOT/'Actual_Pi5_and_Cables_V4_UNTESTED.FCStd'))
+D=App.openDocument(str(Path(sys.argv[2]) if len(sys.argv)>2 else ROOT/'Actual_Pi5_HAT_and_Cables_V4_UNTESTED.FCStd'))
 V=App.Vector
 
 def leaves(shape):
@@ -46,6 +46,20 @@ for s in leaves(pi):
     buckets.setdefault(mat,[]).append(s)
 for mat,shapes in buckets.items():emit('Actual Pi 5 '+mat,shapes,mat,'electronics',.35)
 
+# Official HAT+ vendor geometry. Its major board and connector shapes are retained,
+# with sub-millimetre display details suppressed using the same criterion as the Pi.
+hat=D.getObject('Actual_Raspberry_Pi_M2_HAT_Standard_vendor_STEP').Shape
+hat_groups={}
+for shape in leaves(hat):
+    b=shape.BoundBox
+    if sorted((b.XLength,b.YLength,b.ZLength))[1]<.8:continue
+    if b.XLength>60 and b.YLength>50 and b.ZLength<3:material='hat'
+    elif max(b.XLength,b.YLength)>10:material='chip'
+    elif b.ZMin<31.6:material='metal'
+    else:material='component'
+    hat_groups.setdefault(material,[]).append(shape)
+for material,shapes in hat_groups.items():emit('Actual M.2 HAT+ '+material,shapes,material,'electronics',.25)
+
 # The rear and left are opened only for visibility, retaining the original floor and mounting posts.
 ch=Part.read(str(ROOT/'Chassis_V4_UNTESTED.step'))
 # Most of each rear/left outer wall is removed in the view, leaving upright internal mounting bosses.
@@ -68,16 +82,17 @@ for obj in D.Objects:
         mat='purple' if 'HDMI' in n else 'amber' if 'Ethernet' in n else 'blue' if 'USB_A' in n else 'power'
         emit(n,[obj.Shape],mat,'common')
     elif n.startswith('Shared_HAT_spacer'):emit(n,[obj.Shape],'brass','electronics')
-    elif n=='M2_HAT_Standard_envelope':emit(n,[obj.Shape],'hat','electronics')
-    elif n=='PCIe_ribbon_clearance':emit(n,[obj.Shape],'ribbon','electronics')
+    elif n=='Trial_PCIe_ribbon_route':emit(n,[obj.Shape],'ribbon','electronics')
 # Visible fin/SSD representations intentionally respect the saved reference envelope.
 def box(cx,cy,z,w,d,h):return Part.makeBox(w,d,h,V(cx-w/2,cy-d/2,z))
 fin=[box(10.75,.75,15.6,63.5,42.5,2)]
 for i in range(12):
     fin.append(box(10.75-63.5/2+63.5/23*(.5+i*2),.75,17.6,63.5/23,42.5,11.7))
 emit('Cooler illustrative fins',fin,'metal','electronics')
-emit('SSD illustrative board',[box(10.5,0,33.2,42,22,1.5)],'pcb','electronics')
-emit('SSD illustrative chips',[box(x,0,34.7,9,14,4) for x in (-1.5,10.5,22.5)],'chip','electronics')
+ssd=D.getObject('SSD_2242_exposed_allowance').Shape.BoundBox
+cx=(ssd.XMin+ssd.XMax)/2;cy=(ssd.YMin+ssd.YMax)/2
+emit('SSD illustrative board',[box(cx,cy,ssd.ZMin,ssd.XLength,ssd.YLength,.8)],'pcb','electronics')
+emit('SSD illustrative chips',[box(cx+dx,cy,ssd.ZMin+.8,9,14,4) for dx in (-12,0,12)],'chip','electronics')
 (OUT/'manifest.json').write_text(json.dumps(meshes,indent=2))
 print('mesh groups:',len(meshes),'vertices:',sum(m['vertices'] for m in meshes),'triangles:',sum(m['triangles'] for m in meshes))
 App.closeDocument(D.Name)

@@ -43,6 +43,15 @@ def render(filename,loc,target,scale,visible):
     cam.location=loc;aim(cam,target);cam_data.ortho_scale=scale
     scene.render.filepath=str(root/filename)
     bpy.ops.render.render(write_still=True)
-render('Actual_Pi_Cutaway_raw.png',(-215,190,145),(-8,12,18),218,{'common','electronics','cutaway'})
-render('Actual_Pi_Stack_raw.png',(-210,-156,95),(-10,5,19),201,{'common','electronics','cutaway'})
-render('Actual_Pi_Exterior_raw.png',(-240,210,177),(-8,11,48),255,{'common','exterior'})
+if len(args)>2 and args[2]=='ribbon-detail':
+    # Separate the illustrative cooler mesh for the diagnostic view. The trial ribbon
+    # intersects the full cooler reservation; suppress the cooler and shell for visibility.
+    cooler=[o for o in groups['electronics'] if o.name.startswith('Cooler illustrative')]
+    groups['electronics']=[o for o in groups['electronics'] if o not in cooler]
+    groups['cooler']=cooler
+    render('Actual_Pi_HAT_Ribbon_Detail_raw.png',(180,70,110),(8,0,24),126,{'electronics'})
+else:
+    render('Actual_Pi_HAT_Cutaway_raw.png',(-215,190,145),(-8,12,18),218,{'common','electronics','cutaway'})
+    render('Actual_Pi_HAT_Stack_raw.png',(-210,-156,95),(-10,5,19),201,{'common','electronics','cutaway'})
+    render('Actual_Pi_HAT_Exterior_raw.png',(-240,210,177),(-8,11,48),255,{'common','exterior'})
+    render('Actual_Pi_HAT_Ribbon_raw.png',(215,160,160),(7,3,22),210,{'common','electronics','cutaway'})

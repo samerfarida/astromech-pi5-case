@@ -1,28 +1,32 @@
-# Astromech Pi 5 Case (prototype)
+# Astromech Pi 5 Case — V4 prototype
 
-An original droid-inspired upright desktop enclosure for Raspberry Pi 5, developed in parametric Text-to-CAD and FreeCAD. The front is cable-free, rear USB-C power and two micro-HDMI ports exit behind the enclosure, four USB-A and Ethernet exit to the left, and power button and microSD are accessible on the right. Separate colors, vented hatch, removable dome and upright dock.
+An original droid-inspired upright enclosure for Raspberry Pi 5, developed in Text-to-CAD and FreeCAD. The front is cable-free. Power and two micro-HDMI connections exit the rear; four USB-A and Ethernet exit the left; microSD and power button are accessible at right. Separate colors, removable vent hatch, dome and dock.
 
-**Untested prototype.** CAD and slicer studies are available for evaluation; physical installation, connector fit, cooling, tipping resistance, and FDM material suitability have not been confirmed.
+**Pre-print prototype. Physical fit and thermal tests are outstanding.** The actual Pi 5 and M.2 HAT+ Standard CAD now fit digitally. The ribbon-to-cooler check is still open because an official Active Cooler STEP was not available.
 
-![Astromech V4 assembled](Astromech_Pi5_V4_UNTESTED/Front_Quarter_V4_UNTESTED.png)
+![Actual Pi and official HAT assembly](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Vendor_Pi_HAT_All_8_Cables_UNTESTED.png)
 
-## Current V4
+## Current files
 
-- [Parametric CAD source](Astromech_Pi5_V4_UNTESTED/astromech_v4.py) — regenerate with installed Text-to-CAD and build123d using `cad run Astromech_Pi5_V4_UNTESTED/astromech_v4.py`.
-- [Design, parameters and experimental limitations](Astromech_Pi5_V4_UNTESTED/README.md)
-- [Printable study meshes](Astromech_Pi5_V4_UNTESTED/study_STLs)
-- [Editable Bambu Studio project](Astromech_Pi5_V4_UNTESTED/Astromech_Pi5_V4_H2C_PREP_UNTESTED.3mf) and [sliced study](Astromech_Pi5_V4_UNTESTED/Astromech_Pi5_V4_H2C_SLICED_UNTESTED.3mf)
-- [Actual vendor Pi installed in the FreeCAD cutaway](Astromech_Pi5_V4_UNTESTED/Actual_Pi5_and_Cables_V4_UNTESTED.FCStd), [simultaneous cable check](Astromech_Pi5_V4_UNTESTED/actual_pi_simultaneous_cable_check.json) and [reproduction script](Astromech_Pi5_V4_UNTESTED/check_actual_pi_and_cables.py).
-- [Post illustrations](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets), based on simplified electronic envelopes.
+- [CAD source and dimensions](Astromech_Pi5_V4_UNTESTED/astromech_v4.py) and [design and validation notes](Astromech_Pi5_V4_UNTESTED/README.md)
+- [Actual Pi and official HAT FreeCAD assembly](Astromech_Pi5_V4_UNTESTED/Actual_Pi5_HAT_and_Cables_V4_UNTESTED.FCStd)
+- [Exact HAT/SSD/ribbon CAD report](Astromech_Pi5_V4_UNTESTED/actual_hat_ssd_ribbon_clearance.json), [eight-cable report](Astromech_Pi5_V4_UNTESTED/actual_pi_simultaneous_cable_check.json)
+- [Printable study STLs](Astromech_Pi5_V4_UNTESTED/study_STLs), [editable Bambu project](Astromech_Pi5_V4_UNTESTED/Astromech_Pi5_V4_H2C_PREP_UNTESTED.3mf), [sliced but untested study](Astromech_Pi5_V4_UNTESTED/Astromech_Pi5_V4_H2C_SLICED_UNTESTED.3mf)
+- [Current preview images](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets)
 
-Eight representative straight cable heads and leads passed the digital interference tests against the actual Pi STEP, chassis, stand and one another. Smallest modeled stand gap 2.35 mm, smallest adjacent plug gap 0.60 mm. These are slender assumed plug profiles. Actual insertion, head geometry and cable bend radii require physical testing. HAT+, Active Cooler, SSD, ribbon, and fasteners use nominal envelopes. Both plates sliced with successful return code and no plate geometry warnings; the G-code analyzer flagged stock machine commands. No print has been started.
+| Digital check | Result |
+|---|---|
+| Actual HAT against case | 1.38 mm minimum clearance |
+| Actual HAT against conservative cooler envelope | 0.8 mm minimum clearance |
+| 2242 exposed SSD allowance | 18.8 mm minimum chassis clearance |
+| Trial ribbon to chassis | 12.65 mm minimum clearance |
+| Trial ribbon versus conservative cooler envelope | Overlap; actual cooler interference unresolved |
+| Eight assumed plug heads versus stand | 2.35 mm minimum clearance |
 
-## Actual Pi 5 assembly previews
+The enclosure geometry and slices have not changed. Do not infer print readiness from the digital checks. Use physical measurements of the cooler, ribbon and selected SSD before printing the full case.
 
-![Actual Pi 5 with all eight cables](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_All_8_Cables_Cutaway_UNTESTED.png)
-
-[Installed cooler and HAT](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_Cooler_HAT_Installed_UNTESTED.png) · [All eight exterior cable exits](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_Exterior_All_8_Cables_UNTESTED.png). Actual Pi CAD, illustrative accessory envelopes and assumed plug geometry.
+![Trial ribbon route](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Vendor_HAT_Ribbon_Route_UNVERIFIED.png)
 
 ## Licensing
 
-The original project materials are MIT-licensed under [LICENSE](LICENSE). The Raspberry Pi Ltd vendor [STEP](vendor/rpi-5b_no_graphics.step) is redistributed under its own [MIT license and guidance disclaimer](vendor/LICENSE.txt), retained verbatim. Raspberry Pi is a third-party trademark; this is an independent case project.
+Original project materials are under [MIT](LICENSE). Raspberry Pi Ltd's two independently licensed vendor STEP models are redistributed with their original guidance disclaimers and MIT notices: [Pi 5](vendor/LICENSE.txt), [M.2 HAT+ Standard](Astromech_Pi5_V4_UNTESTED/vendor_hat/LICENSE.txt). Raspberry Pi is a third-party trademark. This is an independent enclosure project.

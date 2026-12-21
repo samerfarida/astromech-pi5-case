@@ -1,0 +1,239 @@
+{
+  "source": "RP-010916-CA-1 Raspberry Pi M.2 HAT+ 3D STEP, published 4 Dec 2026",
+  "source_url": "https://pip.raspberrypi.com/categories/1000-raspberry-pi-m-2-m-key-hat",
+  "hat_solids": 130,
+  "hat_bounds": [
+    -22.5,
+    -28.5,
+    30.1,
+    42.5,
+    28.0,
+    36.6572
+  ],
+  "pi_hat": {
+    "candidates": 0,
+    "volume_hits": {}
+  },
+  "hat_to_enclosure": {
+    "chassis": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 1.3789
+    },
+    "hatch": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 20.5
+    },
+    "collar": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 23.5981
+    },
+    "dome": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 26.2284
+    },
+    "crown": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 73.3428
+    },
+    "stand": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 13.8671
+    },
+    "badge": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 38.299
+    },
+    "eye": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 34.3597
+    }
+  },
+  "hat_to_spacers": [
+    {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 0.0
+    },
+    {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 0.0
+    },
+    {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 0.0
+    },
+    {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 0.0
+    }
+  ],
+  "hat_to_conservative_cooler": {
+    "intersection_mm3": 0.0,
+    "minimum_gap_mm": 0.8
+  },
+  "hat_cooler_intersections_by_solid": {},
+  "ssd": {
+    "2230": {
+      "bounds": [
+        -6.5,
+        -11.5,
+        34.55,
+        19.4,
+        10.5,
+        41.0
+      ],
+      "to_enclosure": {
+        "chassis": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 20.3329
+        },
+        "hatch": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 37.5
+        },
+        "collar": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 25.8733
+        },
+        "dome": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 27.8285
+        },
+        "crown": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 69.0178
+        },
+        "stand": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 39.55
+        },
+        "badge": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 46.2494
+        },
+        "eye": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 43.5805
+        }
+      },
+      "to_hat": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 0.5558
+      },
+      "to_ribbon": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 16.9324
+      }
+    },
+    "2242": {
+      "bounds": [
+        -18.5,
+        -11.5,
+        34.55,
+        19.4,
+        10.5,
+        41.0
+      ],
+      "to_enclosure": {
+        "chassis": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 18.8
+        },
+        "hatch": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 37.5
+        },
+        "collar": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 24.6868
+        },
+        "dome": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 26.729
+        },
+        "crown": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 69.0178
+        },
+        "stand": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 38.8657
+        },
+        "badge": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 46.2494
+        },
+        "eye": {
+          "intersection_mm3": 0.0,
+          "minimum_gap_mm": 43.5633
+        }
+      },
+      "to_hat": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 0.5558
+      },
+      "to_ribbon": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 16.9324
+      }
+    }
+  },
+  "ribbon": {
+    "bounds": [
+      36.325,
+      -6.5,
+      19.4,
+      40.35,
+      2.5,
+      34.05
+    ],
+    "assumed_bend_radius_mm": 3.0,
+    "width_mm": 9.0,
+    "thickness_mm": 0.3,
+    "to_enclosure": {
+      "chassis": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 12.65
+      },
+      "hatch": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 42.9681
+      },
+      "collar": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 27.3606
+      },
+      "dome": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 29.9639
+      },
+      "crown": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 76.3298
+      },
+      "stand": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 24.1967
+      },
+      "badge": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 55.0673
+      },
+      "eye": {
+        "intersection_mm3": 0.0,
+        "minimum_gap_mm": 64.6815
+      }
+    },
+    "to_hat": {
+      "intersection_mm3": 0.0,
+      "minimum_gap_mm": 0.1
+    },
+    "to_pi": {
+      "candidates": 0,
+      "volume_hits": {}
+    },
+    "to_conservative_cooler": {
+      "intersection_mm3": 26.73,
+      "minimum_gap_mm": 0.0
+    }
+  }
+}
