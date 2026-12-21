@@ -1,0 +1,145 @@
+{
+  "source": "Ruiz Brothers / Adafruit, Pi 5 Case v20.step, Heatsink Fan RPi 5 assembly (2023)",
+  "source_url": "https://learn.adafruit.com/pi-5-case/cad-files",
+  "drawing_url": "https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf",
+  "official_drawing_mm": {
+    "width": 63.5,
+    "depth": 42.5,
+    "height": 13.7,
+    "fan_section_width": 30,
+    "fan_section_depth": 30
+  },
+  "source_heat_sink_bounds": [
+    -32.0004,
+    -22.0004,
+    11.3,
+    31.5014,
+    20.5023,
+    20.6
+  ],
+  "source_fan_cover_bounds": [
+    -4.4945,
+    -10.9936,
+    14.3,
+    25.5055,
+    20.0064,
+    20.3
+  ],
+  "source_complete_bounds": [
+    -32.3775,
+    -22.0004,
+    2.95,
+    32.3775,
+    21.525,
+    22.2
+  ],
+  "source_board_top_z": 6.3,
+  "source_sink_fan_max_height_above_board_mm": 14.3,
+  "source_with_fasteners_max_height_above_board_mm": 15.9,
+  "mounted_bounds": [
+    -22.5142,
+    -21.6223,
+    11.926,
+    42.5142,
+    21.5877,
+    31.176
+  ],
+  "pin_alignment": [
+    {
+      "mapped_centre_mm": [
+        39.13680388059203,
+        18.587271441067333
+      ],
+      "target_mm": [
+        39.0,
+        18.5
+      ],
+      "error_mm": 0.16227016414303763
+    },
+    {
+      "mapped_centre_mm": [
+        -19.136803880592034,
+        -18.587271441067333
+      ],
+      "target_mm": [
+        -19.0,
+        -18.5
+      ],
+      "error_mm": 0.16227016414303763
+    }
+  ],
+  "rotation_deg": -180.4193004567992,
+  "actual_hat_to_cooler": {
+    "overlap_mm3": 0.0,
+    "gap_mm": 0.4562
+  },
+  "body_to_hat": {
+    "overlap_mm3": 0.0,
+    "gap_mm": 0.9587
+  },
+  "cooler_to_case": {
+    "chassis": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.4143
+    },
+    "hatch": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 27.4754
+    },
+    "collar": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 31.8848
+    },
+    "dome": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 34.499
+    },
+    "crown": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 78.9001
+    },
+    "stand": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 16.926
+    },
+    "badge": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 47.4481
+    },
+    "eye": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 44.43
+    }
+  },
+  "cooler_to_pi": {
+    "status": "mounting axes compared; entire physical thermal contact, pins and pad compression not certified"
+  },
+  "cooler_to_shared_spacers": [
+    {
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.3139
+    },
+    {
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.5436
+    },
+    {
+      "overlap_mm3": 0.0,
+      "gap_mm": 11.4113
+    },
+    {
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.3866
+    }
+  ],
+  "initial_ribbon_to_cooler": {
+    "overlap_mm3": 0.0,
+    "gap_mm": 4.541
+  },
+  "initial_ribbon_by_solid": {
+    "0": {
+      "overlap_mm3": 0.0,
+      "gap_mm": 4.541
+    }
+  }
+}

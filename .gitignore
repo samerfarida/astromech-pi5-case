@@ -1,0 +1,7 @@
+# Locally downloaded third-party cooler reference and derived detailed assets
+**/cooler_reference/*.step
+**/cooler_reference/*.zip
+**/*_LOCAL_UNTESTED.*
+**/*_Local_raw.png
+**/*.FCBak
+**/__pycache__/
