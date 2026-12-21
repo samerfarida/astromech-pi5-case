@@ -1,0 +1,169 @@
+"""FreeCAD 1.1 | UNTESTED. Edit parameters below, then rerun into a new document.
+Local coordinates are drawing coordinates: x=SD to USB, y=power/HDMI to GPIO,
+z=back plate to hatch. Assembly is rotated so GPIO edge faces the desk.
+"""
+import FreeCAD as App
+import Part, Mesh, MeshPart
+import os, json, math
+from pathlib import Path
+from itertools import combinations
+
+# Drawing values (approximate, not production tolerances)
+P = dict(board_x=85., board_y=56., hole_x=58., hole_y=49., hole_offset=3.5,
+         hat_x=65., hat_y=56.5, cooler_x=63.5, cooler_y=42.5, cooler_height=13.7,
+         spacer_nominal=16., board_thickness=1.6, back_thickness=3.,
+         board_under=9., hat_thickness=1.6, ssd_height=8., ribbon_depth=9.,
+         hatch_z=45., hatch_thickness=3., side_margin=10., corner_radius=4.,
+         stand_depth=88., stand_width=124., stand_thickness=7.,
+         stand_gap=8., mount_clearance=3.0, mount_boss_radius=4.,
+         hatch_screw_clearance=3.4, insert_pilot=4.2, stand_screw_clearance=3.4,
+         vent_width=4., vent_web=3., chamfer=4.)
+V=App.Vector
+x=P['board_x']; y=P['board_y']; m=P['side_margin']; b=P['back_thickness']; h=P['hatch_z']; t=P['hatch_thickness']; q=P['board_under']; c=P['chamfer']
+left,right,top,bottom=-m,x+m,-m,y+m
+holes=[(P['hole_offset']+i*P['hole_x'],P['hole_offset']+j*P['hole_y']) for i in (0,1) for j in (0,1)]
+# inset corner axes, kept outside the PCB/connector envelopes
+corners=[(left+P['corner_radius'],top+P['corner_radius']),(right-P['corner_radius'],top+P['corner_radius']), (left+P['corner_radius'],bottom-P['corner_radius']),(right-P['corner_radius'],bottom-P['corner_radius'])]
+
+def box(a,d,e, X,Y,Z): return Part.makeBox(a,d,e,V(X,Y,Z))
+def cyl(r,length,X,Y,Z,axis=V(0,0,1)): return Part.makeCylinder(r,length,V(X,Y,Z),axis)
+def panel(X0,X1,Y0,Y1,Z,thick,cut):
+    points=[(X0+cut,Y0),(X1-cut,Y0),(X1,Y0+cut),(X1,Y1-cut),(X1-cut,Y1),(X0+cut,Y1),(X0,Y1-cut),(X0,Y0+cut)]
+    wire=Part.makePolygon([V(a,d,Z) for a,d in points+[points[0]]])
+    return Part.Face(wire).extrude(V(0,0,thick))
+def fuse(shapes): return shapes[0].multiFuse(shapes[1:]).removeSplitter() if len(shapes)>1 else shapes[0]
+def cut(shape,tools): return shape.cut(Part.makeCompound(tools)).removeSplitter() if tools else shape
+
+def upright(shape):
+    s=shape.copy();s.rotate(V(0,0,0),V(1,0,0),-90);s.translate(V(0,0,bottom+P['stand_gap']+P['stand_thickness']));return s
+
+def printable(shape):
+    s=shape.copy();s.translate(V(-s.BoundBox.XMin,-s.BoundBox.YMin,-s.BoundBox.ZMin));return s
+
+# Open spine with bottom rail only: no tunnel around the two connector edges.
+back=panel(left,right,top,bottom,0,b,c)
+# elongated underside cooling/service holes; keep 4 mounting pads intact
+back=cut(back,[box(44,4,b+2,10,yy,-1) for yy in (13,20,27,34,41)])
+back=fuse([back]+[cyl(P['mount_boss_radius'],q-b+.1,a,d,b-.1) for a,d in holes])
+# Four through-holes; underside pockets recess screw head, accessible after unplugging.
+back=cut(back,[tool for a,d in holes for tool in (cyl(P['mount_clearance']/2,q+2,a,d,-1),cyl(3.4,2.4,a,d,-.1))])
+# Corner pillars, with blind pilot bores for hatch inserts. Stiff base rail is vented.
+rail=box(right-left-2*c,5,h-b,left+c,bottom-5,b)
+rail=cut(rail,[box(10,7,12,xx,bottom-6,14) for xx in (1,34,67)])
+# Mount stand through the solid rail at spaced locations, blind pilot holes.
+stand_mount=[(20,10),(65,10),(20,34),(65,34)]
+rail=cut(rail,[cyl(P['insert_pilot']/2,5.2,a,bottom+.1,z,V(0,-1,0)) for a,z in stand_mount])
+posts=[cyl(P['corner_radius'],h-b+.1,a,d,b-.1) for a,d in corners]
+back=fuse([back,rail]+posts)
+back=cut(back,[cyl(P['insert_pilot']/2,7.1,a,d,h-7) for a,d in corners])
+# Vented removable hull side. Outer planar face can go against the bed.
+hatch=panel(left,right,top,bottom,h,t,c)
+vents=[]
+for i in range(10):
+    yy=4+i*(P['vent_width']+P['vent_web'])
+    if yy+P['vent_width']>y-1: break
+    # staggered diagonal-looking grille, straight through holes
+    xx=9+(2 if i%2 else 0)
+    vents.append(box(62-4*(i%2),P['vent_width'],t+2,xx,yy,h-1))
+hatch=cut(hatch,vents+[cyl(P['hatch_screw_clearance']/2,t+2,a,d,h-1) for a,d in corners])
+# Two separate color cheek panels sit on hatch outside the vent field; locate with screws.
+# They are thin, flat strips attached with the same hatch screws (longer screws may be required).
+accents=[]
+for a in (left,right-12):
+    shape=panel(a,a+12,top+1,bottom-1,h+t,2,3)
+    relevant=[(cx,cy) for cx,cy in corners if a<=cx<=a+12]
+    shape=cut(shape,[cyl(P['hatch_screw_clearance']/2,4,cx,cy,h+t-1) for cx,cy in relevant])
+    accents.append(shape)
+# Stand plate has a broad transverse footprint. Two risers leave a gap under case rail.
+stand_y=bottom+P['stand_gap']; sx=(x-P['stand_width'])/2; sz=(h-P['stand_depth'])/2
+base=box(P['stand_width'],P['stand_thickness'],P['stand_depth'],sx,stand_y,sz)
+# Simple four chamfered rectangular risers overlapping plate; no blind tunnel around connectors.
+risers=[box(14,P['stand_gap']+.2,12,a-7,bottom,z-6) for a,z in stand_mount]
+stand=fuse([base]+risers)
+stand=cut(stand,[cyl(P['stand_screw_clearance']/2,P['stand_gap']+P['stand_thickness']+2,a,bottom-1,z,V(0,1,0)) for a,z in stand_mount])
+stand=cut(stand,[cyl(3.6,3.1,a,stand_y+P['stand_thickness']+.1,z,V(0,-1,0)) for a,z in stand_mount])
+
+# Simplified envelopes. Hardware is deliberately not represented as printable components.
+board=cut(box(x,y,P['board_thickness'],0,0,q),[cyl(1.4,4,a,d,q-1) for a,d in holes])
+board_top=q+P['board_thickness']; hat_under=board_top+P['spacer_nominal']; hat_top=hat_under+P['hat_thickness']
+hat=cut(box(P['hat_x'],P['hat_y'],P['hat_thickness'],0,-.25,hat_under),[cyl(1.4,4,a,d,hat_under-1) for a,d in holes])
+# Cooler, SSD and ribbon positions are bounding assumptions, not vendor fit drawings.
+cooler=box(P['cooler_x'],P['cooler_y'],P['cooler_height'],.5,6,board_top)
+ssd=box(42,22,P['ssd_height'],11,17,hat_top)
+ribbon=box(P['ribbon_depth']+2,13,hat_top-board_top+4,-P['ribbon_depth'],22,board_top)
+spacers=[cut(cyl(2.6,P['spacer_nominal'],a,d,board_top),[cyl(1.4,P['spacer_nominal']+2,a,d,board_top-1)]) for a,d in holes]
+# Conservative illustrative connector body/head corridors extending outside the open core.
+# USB/Ethernet centres 10.2,29.1,47; USB-C/HDMI centres 11.2,25.8,39.2.
+plugs={}
+for label,yy,width,height in [('Ethernet',10.2,17,17),('USB lower stack',29.1,16,17),('USB upper stack',47,16,17)]:
+    plugs[label]=box(35,width,height,x-2,yy-width/2,board_top-1)
+for label,xx,width,height in [('USB C',11.2,12,9),('HDMI A',25.8,13,9),('HDMI B',39.2,13,9)]:
+    plugs[label]=box(width,33,height,xx-width/2,-33,board_top-2)
+# Full SD and button service strips, intentionally broad and may overlap reference ribbon externally.
+plugs['SD removal']=box(33,20,6,-31,18,q-5)
+plugs['Power button finger']=box(28,16,12,-28,0,q-1)
+# Reliefs for the two edge-touching service envelopes, with 0.5 mm extra depth.
+back=cut(back,[box(12,34,9,5.2,-33,8.1),box(28.5,16,12,-28,0,q-1)])
+# Four fastener access cylinders and upper SSD tool access from hatch-removed side.
+tool_paths={f'Pi underside screw {i+1}':cyl(3.2,14,a,d,-12) for i,(a,d) in enumerate(holes)}
+tool_paths.update({f'HAT screw {i+1}':cyl(3.2,24,a,d,hat_top) for i,(a,d) in enumerate(holes)})
+
+parts={'CoreSpine':back,'VentedHatch':hatch,'AccentLeft':accents[0],'AccentRight':accents[1],'DockStand':stand}
+refs={'Pi5_PCB':board,'ActiveCoolerEnvelope':cooler,'HAT_StandardEnvelope':hat,'SSD2242Envelope':ssd,'RibbonSweepAssumption':ribbon,'SharedSpacerEnvelope':Part.makeCompound(spacers)}
+colors={'CoreSpine':(.23,.28,.32),'VentedHatch':(.76,.79,.81),'AccentLeft':(.85,.32,.10),'AccentRight':(.85,.32,.10),'DockStand':(.18,.20,.22)}
+
+def shared_volume(a,d): return a.common(d).Volume
+checks={'solids':{},'part_interferences':{},'hardware_vs_shell':{},'plug_corridors_vs_shell':{},'adjacent_head_overlaps':{},'fastener_tool_paths_core_only':{}}
+for name,shape in parts.items():
+    checks['solids'][name]={'valid':shape.isValid(),'solids':len(shape.Solids),'volume_mm3':round(shape.Volume,2)}
+    if not shape.isValid() or len(shape.Solids)!=1: raise RuntimeError(f'Invalid printable solid: {name}')
+for (n,a),(k,d) in combinations(parts.items(),2): checks['part_interferences'][n+' / '+k]=round(shared_volume(a,d),3)
+for n,a in refs.items():
+    checks['hardware_vs_shell'][n]={k:round(shared_volume(a,d),3) for k,d in parts.items()}
+for n,a in plugs.items(): checks['plug_corridors_vs_shell'][n]={k:round(shared_volume(a,d),3) for k,d in parts.items()}
+for (n,a),(k,d) in combinations(plugs.items(),2):
+    v=shared_volume(a,d)
+    if v>1e-3: checks['adjacent_head_overlaps'][n+' / '+k]=round(v,3)
+for n,a in tool_paths.items():checks['fastener_tool_paths_core_only'][n]=round(shared_volume(a,back),3)
+checks['vertical_stack']={'board_bottom':q,'board_top':board_top,'hat_underside':hat_under,'hat_top':hat_top,'ssd_top':hat_top+P['ssd_height'],'hatch_underside':h,'ssd_to_hatch':h-hat_top-P['ssd_height'],'cooler_to_hat_nominal':hat_under-board_top-P['cooler_height']}
+checks['stand_footprint_mm']=[P['stand_width'],P['stand_depth']]
+checks['vent_open_area_mm2']={'hatch':round(sum(v.BoundBox.XLength*v.BoundBox.YLength for v in vents),1),'back':44*4*5,'rail':10*12*3}
+# Equal-density printed parts only: hardware, cables, feet, friction and forces are excluded.
+center=sum((shape.Solids[0].CenterOfMass*shape.Volume for shape in parts.values()),V(0,0,0))/sum(shape.Volume for shape in parts.values())
+checks['stand_static_printed_parts_only']={'cg_local_x':round(center.x,2),'cg_local_z':round(center.z,2),'minimum_footprint_margin_mm':round(min(center.x-sx,sx+P['stand_width']-center.x,center.z-sz,sz+P['stand_depth']-center.z),2)}
+# Distinguish individually clear head boxes from stacked USB combinations; two ports per stack.
+checks['stacked_USB_head_study']={'assumed_vertical_pitch_mm':8,'assumed_head_thickness_mm':10,'overlap_mm':2,'result':'Measure actual stacked USB cables; slim heads may be necessary'}
+
+
+# Every run creates a separate new document; never accesses or modifies active/open documents.
+doc=App.newDocument('StarshipPrototype_UNTESTED')
+doc.Label='Starship prototype - UNTESTED'
+params=doc.addObject('App::FeaturePython','DesignParameters');params.Label='Design dimensions | edit macro P and rebuild'
+for key,value in P.items():
+    params.addProperty('App::PropertyLength',key,'Parameters');setattr(params,key,value);params.setEditorMode(key,1)
+for groupname,objects in [('PrintableParts',parts),('HardwareEnvelopes',refs),('AccessStudies',plugs)]:
+    group=doc.addObject('App::DocumentObjectGroup',groupname)
+    for name,shape in objects.items():
+        obj=doc.addObject('Part::Feature', ''.join(ch if ch.isalnum() else '_' for ch in name)); obj.Label=name+' | UNTESTED'; obj.Shape=upright(shape);group.addObject(obj)
+        if App.GuiUp:
+            obj.ViewObject.ShapeColor=colors.get(name,(.25,.65,.40));obj.ViewObject.Visibility=groupname=='PrintableParts'
+            if groupname!='PrintableParts':obj.ViewObject.Transparency=70
+# Save only when explicitly running the project build (headless runner supplies path).
+doc.recompute()
+if App.GuiUp:
+    import FreeCADGui as Gui
+    Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll()
+if os.environ.get('STARSHIP_BUILD_DIR'):
+    root=Path(os.environ['STARSHIP_BUILD_DIR']);out=root/'study_STLs';out.mkdir(exist_ok=True)
+    doc.saveAs(str(root/'Starship_Prototype_UNTESTED.FCStd'))
+    for name,shape in parts.items():
+        # stand desk side down; core back down; hatch/accents broad face down
+        solid=shape.copy()
+        if name=='DockStand':solid.rotate(V(0,0,0),V(1,0,0),-90)
+        solid=printable(solid)
+        MeshPart.meshFromShape(Shape=solid,LinearDeflection=.08,AngularDeflection=.15,Relative=False).write(str(out/(name+'_UNTESTED.stl')))
+    preview_dir=root/'preview_meshes';preview_dir.mkdir(exist_ok=True)
+    for name,shape in {**parts,**refs}.items():
+        MeshPart.meshFromShape(Shape=upright(shape),LinearDeflection=.15,AngularDeflection=.25,Relative=False).write(str(preview_dir/(name+'.stl')))
+    (root/'geometry_checks.json').write_text(json.dumps(checks,indent=2))
+    print(json.dumps(checks,indent=2))

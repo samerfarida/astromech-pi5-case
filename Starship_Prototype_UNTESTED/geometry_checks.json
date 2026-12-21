@@ -1,0 +1,184 @@
+{
+  "solids": {
+    "CoreSpine": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 46845.74
+    },
+    "VentedHatch": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 18671.05
+    },
+    "AccentLeft": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1703.68
+    },
+    "AccentRight": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1703.68
+    },
+    "DockStand": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80835.62
+    }
+  },
+  "part_interferences": {
+    "CoreSpine / VentedHatch": 0.0,
+    "CoreSpine / AccentLeft": 0.0,
+    "CoreSpine / AccentRight": 0.0,
+    "CoreSpine / DockStand": 0.0,
+    "VentedHatch / AccentLeft": 0.0,
+    "VentedHatch / AccentRight": 0.0,
+    "VentedHatch / DockStand": 0.0,
+    "AccentLeft / AccentRight": 0.0,
+    "AccentLeft / DockStand": 0.0,
+    "AccentRight / DockStand": 0.0
+  },
+  "hardware_vs_shell": {
+    "Pi5_PCB": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "ActiveCoolerEnvelope": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "HAT_StandardEnvelope": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "SSD2242Envelope": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "RibbonSweepAssumption": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "SharedSpacerEnvelope": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    }
+  },
+  "plug_corridors_vs_shell": {
+    "Ethernet": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "USB lower stack": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "USB upper stack": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "USB C": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "HDMI A": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "HDMI B": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "SD removal": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    },
+    "Power button finger": {
+      "CoreSpine": 0.0,
+      "VentedHatch": 0.0,
+      "AccentLeft": 0.0,
+      "AccentRight": 0.0,
+      "DockStand": 0.0
+    }
+  },
+  "adjacent_head_overlaps": {},
+  "fastener_tool_paths_core_only": {
+    "Pi underside screw 1": 0.0,
+    "Pi underside screw 2": 0.0,
+    "Pi underside screw 3": 0.0,
+    "Pi underside screw 4": 0.0,
+    "HAT screw 1": 0.0,
+    "HAT screw 2": 0.0,
+    "HAT screw 3": 0.0,
+    "HAT screw 4": 0.0
+  },
+  "vertical_stack": {
+    "board_bottom": 9.0,
+    "board_top": 10.6,
+    "hat_underside": 26.6,
+    "hat_top": 28.200000000000003,
+    "ssd_top": 36.2,
+    "hatch_underside": 45.0,
+    "ssd_to_hatch": 8.799999999999997,
+    "cooler_to_hat_nominal": 2.3000000000000007
+  },
+  "stand_footprint_mm": [
+    124.0,
+    88.0
+  ],
+  "vent_open_area_mm2": {
+    "hatch": 1688.0,
+    "back": 880,
+    "rail": 360
+  },
+  "stand_static_printed_parts_only": {
+    "cg_local_x": 42.77,
+    "cg_local_z": 23.3,
+    "minimum_footprint_margin_mm": 43.2
+  },
+  "stacked_USB_head_study": {
+    "assumed_vertical_pitch_mm": 8,
+    "assumed_head_thickness_mm": 10,
+    "overlap_mm": 2,
+    "result": "Measure actual stacked USB cables; slim heads may be necessary"
+  }
+}

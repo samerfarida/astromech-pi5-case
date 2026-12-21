@@ -1,0 +1,41 @@
+{
+  "source": "vendor/rpi-5b_no_graphics.step",
+  "source_license": "Raspberry Pi Ltd 2026 MIT, guidance model only",
+  "source_translation_mm": [
+    -42.5,
+    -28,
+    13.97
+  ],
+  "transformed_bounds": [
+    -42.95,
+    -29.63035000000031,
+    12.520000034331998,
+    45.550000000000004,
+    28.0,
+    31.495999992034
+  ],
+  "entire_reference_bbox_within_inner_cavity": true,
+  "conservative_cavity": {
+    "x_inner": [
+      -53,
+      46
+    ],
+    "y_inner": [
+      -35.5,
+      46
+    ],
+    "radius_inner": 57,
+    "z_floor": 3,
+    "z_ceiling": 57
+  },
+  "closed_solids_total": 2689,
+  "candidate_solid_indices": [
+    2688
+  ],
+  "positive_volume_hits": [],
+  "all_shells_total": 2711,
+  "candidate_shell_indices": [
+    2710
+  ],
+  "limitation": "Exact Boolean check performed on all closed solid candidates intersecting bounding boxes of protruding mount bosses or seam posts; outer walls and floor ruled out by whole reference bounds. Surface-only shells have no volume. HAT/cooler/SSD/ribbon still modeled as separate assumed envelopes in Text-to-CAD."
+}
