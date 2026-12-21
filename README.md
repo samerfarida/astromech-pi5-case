@@ -17,6 +17,12 @@ An original droid-inspired upright desktop enclosure for Raspberry Pi 5, develop
 
 Eight representative straight cable heads and leads passed the digital interference tests against the actual Pi STEP, chassis, stand and one another. Smallest modeled stand gap 2.35 mm, smallest adjacent plug gap 0.60 mm. These are slender assumed plug profiles. Actual insertion, head geometry and cable bend radii require physical testing. HAT+, Active Cooler, SSD, ribbon, and fasteners use nominal envelopes. Both plates sliced with successful return code and no plate geometry warnings; the G-code analyzer flagged stock machine commands. No print has been started.
 
+## Actual Pi 5 assembly previews
+
+![Actual Pi 5 with all eight cables](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_All_8_Cables_Cutaway_UNTESTED.png)
+
+[Installed cooler and HAT](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_Cooler_HAT_Installed_UNTESTED.png) · [All eight exterior cable exits](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_Exterior_All_8_Cables_UNTESTED.png). Actual Pi CAD, illustrative accessory envelopes and assumed plug geometry.
+
 ## Earlier concepts
 
 Earlier iterations are included as archived studies in [Starship](Starship_Prototype_UNTESTED), [Astromech](Astromech_Pi5_UNTESTED) and [V3](Astromech_Pi5_V3_UNTESTED). The current generated V4 enclosure is the design to evaluate. Embedded toolpaths live in the sliced Bambu projects.

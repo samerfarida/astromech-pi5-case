@@ -34,3 +34,13 @@ Physical confirmation remains necessary for port seating and simultaneous cable 
 `actual_pi_simultaneous_cable_check.json` reports zero positive volume against the chassis, stand, adjacent sample plugs or candidate vendor Pi closed solids for each of the eight slim straight cable proxies. The minimum stand clearance is 2.3471 mm at USB-A stack B lower, chassis clearance 0.33 mm at the HDMI plug heads and neighboring plug clearance 0.6 mm between vertically stacked slim USB-A heads. This compares assumed rectangular molded plug heads and cylindrical leads, beginning at the vendor socket mating face. It does not model the actual inserted metal tongue, boot, RJ45 latch, cable bends or manufacturing variation; thicker heads may collide. The official cooler/HAT geometry is still represented by envelopes and must be checked with the physical components. The print and thermal tests are outstanding.
 
 The six labeled/post images in `MakerWorld_Post_Assets/` are illustrations saved for future posts. No MakerWorld listing was published.
+
+### Actual vendor CAD previews
+
+Three annotated renders show the actual Pi 5 board and connector CAD in the case with the same eight slender cable models as the clearance report. The cooler fins, HAT board, SSD, and PCIe ribbon allowance remain illustrative envelopes. The cutaway removes shell walls only in the render; the closed case design is unchanged. The render mesh is tessellated from the saved actual-vendor FreeCAD document and suppresses sub-millimetre detail for visibility and rendering efficiency; its underlying 2689-solid vendor shape and exact fit study remain intact.
+
+- [Rear-left cutaway with all eight leads](MakerWorld_Post_Assets/V4_Actual_Pi_All_8_Cables_Cutaway_UNTESTED.png)
+- [Installed cooler and HAT](MakerWorld_Post_Assets/V4_Actual_Pi_Cooler_HAT_Installed_UNTESTED.png)
+- [Assembled exterior and cable exits](MakerWorld_Post_Assets/V4_Actual_Pi_Exterior_All_8_Cables_UNTESTED.png)
+
+Reproduce with the existing FreeCAD Python interpreter, Blender and Pillow: run `export_actual_preview_meshes.py /tmp/astromech_preview_meshes`, then Blender in background with `--python render_actual_previews.py -- /tmp/astromech_preview_meshes <V4-directory>`, then `label_actual_previews.py`. No physical or thermal testing was performed.
