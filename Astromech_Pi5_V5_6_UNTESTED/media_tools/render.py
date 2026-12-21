@@ -5,7 +5,7 @@ project=Path(__file__).resolve().parents[2]
 root=Path(os.environ.get('PI5_MEDIA_WORK',str(Path(tempfile.gettempdir())/'pi5-v56-media')))
 scene=bpy.context.scene
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
-colors={'white':(.83,.86,.88),'black':(.055,.07,.085),'orange':(.97,.25,.045),'pcb':(.055,.35,.13),'metal':(.62,.68,.72),'chip':(.055,.065,.075),'brass':(.92,.58,.13),'ribbon':(.90,.76,.42),'m3':(.24,.46,.70),'stock':(.68,.76,.83)}
+colors={'white':(.7157,.7157,.7157),'gray':(.2502,.2502,.2502),'black':(.0212,.0212,.0212),'orange':(1,.2789,.0080),'pcb':(.055,.35,.13),'metal':(.62,.68,.72),'chip':(.055,.065,.075),'brass':(.92,.58,.13),'ribbon':(.90,.76,.42),'m3':(.24,.46,.70),'stock':(.68,.76,.83)}
 materials={}
 for name,col in colors.items():
  m=bpy.data.materials.new(name);m.diffuse_color=(*col,1);materials[name]=m
@@ -14,7 +14,7 @@ def add_group(name):
  g=bpy.data.objects.new(name,None);scene.collection.objects.link(g);groups[name]=g;return g
 for item in json.loads((root/'manifest.json').read_text()):
  g=item['group'];parent=groups.get(g) or add_group(g)
- bpy.ops.wm.ply_import(filepath=item['file']);ob=bpy.context.object;ob.name=item['name'];ob.data.materials.append(materials[item['material']]);ob.parent=parent
+ bpy.ops.wm.ply_import(filepath=item['file']);ob=bpy.context.object;ob.name=item['name'];ob.data.materials.append(materials['gray' if g in {'Chassis','Long antenna','Short antenna','Face accent'} else item['material']]);ob.parent=parent
  if item['name']=='Dome':
   for poly in ob.data.polygons:poly.use_smooth=True
 N=48
@@ -107,7 +107,7 @@ def pose(ch,p):
  cam.location=target+view;cam.rotation_euler=(-view).to_track_quat('-Z','Y').to_euler();cam_data.ortho_scale=scale
  bpy.context.view_layer.update()
 top=(25,-65,240);bot=(35,-100,-190);frontview=(75,-220,45);side=(135,-220,155)
-m2insert=stage('Heat-set four M2.5 inserts','4 × M2.5 × 4 mm  •  Top-entry blind sockets in the four Pi posts','Candidate Ø3.3 mm pilot; test the coupon. Install all 16 inserts before the electronics.',
+m2insert=stage('Heat-set four M2.5 inserts','4 × M2.5 × 4 mm  •  Top-entry blind sockets in the four Pi posts','Ø3.3 mm M2.5 pilot and Ø4.0 mm M3 pilot passed the user’s coupon fit. Install inserts before electronics.',
  ['Chassis','Pi inserts'],(0,0,27),top,180,motions=[fast('Pi inserts',32)])
 cooler_attach=stage('Fit the official Active Cooler','Seat its two own spring-loaded push pins, then connect the fan lead.','Optional for bare Pi. Remove pad films and follow Raspberry Pi installation instructions.',
  ['Pi','Cooler'],(8,0,26),(70,-145,150),125,motions=[slide('Cooler',(0,0,22))])
@@ -135,7 +135,7 @@ videos={}
 videos['bare']=[m2insert,cooler_attach,lower_pi,bare_mount,closing('bare'),finale('bare')]
 videos['hat']=[m2insert,cooler_attach,lower_pi,hat_mount,seat_hat,hat_screws,ssd_stage,closing('hat'),finale('hat')]
 videos['fasteners']=[
- stage('01 / 12   Heat-set four top M3 inserts','4 × M3 × 5 mm inserts  •  Four upper chassis posts','Calibrate both insert sizes with the coupon, install with electronics removed, cool before assembly.',
+ stage('01 / 12   Heat-set four top M3 inserts','4 × M3 × 5 mm inserts  •  Four upper chassis posts','Coupon fit: Ø4.0 mm M3 and Ø3.3 mm M2.5. Install with electronics removed; cool before assembly.',
  ['Chassis','Top inserts'],(0,0,38),top,185,motions=[fast('Top inserts',24)]),
  stage('02 / 12   Heat-set four bottom M3 inserts','4 × M3 × 5 mm inserts  •  Four underside corner sockets','These receive the stand screws. Fit flush at all four locations.',
  ['Chassis','Top inserts','Bottom inserts'],(0,0,20),bot,210,motions=[fast('Bottom inserts',22)]),
@@ -236,5 +236,7 @@ else:
   media[name]=metadata
  folder=root/'exterior';folder.mkdir(exist_ok=True)
  for i in range(140):exterior_pose(i/139);snap(folder/f'frame_{i:04}.jpg')
- media['exterior']=[dict(title='Exploded enclosure — all 17 printed pieces',desc='Original V5.6 case and optional color-separated exterior details.',note='See the separate Pi-only, HAT and fastener videos for the independent mounting hardware.',duration=14)]
+ media['exterior']=[dict(title='Exploded enclosure — all 17 printed pieces',desc='Four single-color plates: 1 white dome  •  2 black stand and vents  •  3 orange accents  •  4 gray enclosure and antennas.',note='All 17 printable parts. No coupon included. See the Pi-only, HAT and fastener videos for mounting hardware.',duration=14)]
+ for n in ['bare','hat']:
+  pose(overview(n),0);snap(root/f'overview_{n}.jpg')
  (root/'chapters.json').write_text(json.dumps(media,indent=2)+'\n')

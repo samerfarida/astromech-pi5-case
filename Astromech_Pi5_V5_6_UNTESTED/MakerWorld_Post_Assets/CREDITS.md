@@ -12,16 +12,16 @@
 - [Rear I/O](V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
 - [Four single-color print plates](V5_6_Single_Color_Print_Plates.png)
 
-The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. Earlier instructional images use the previous color scheme.
+The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. The four animation guides and the PDF guide (revision 1.1) use the current color scheme, including the four single-color plate layout.
 
 ## Assembly animations
 
-- [Exploded enclosure 360°](V5_6_Exploded_Assembly_360_UNTESTED.mp4) — 14 seconds, all 17 core and optional printable pieces.
-- [Exploded Pi-only installation](V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) — 22 seconds, four new M2.5 blind-socket inserts, optional Active Cooler and four top-entry M2.5 × 6 mm mounting screws.
-- [Exploded M.2 HAT+ Standard installation](V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) — 32.5 seconds, same inserts, 16 mm male-to-female standoffs with 6 mm studs, actual vendor HAT CAD, supplied upper HAT screws, illustrative SSD and PCIe ribbon routing.
-- [Exploded complete fastener guide](V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) — 41.5 seconds, twelve M3 and four M2.5 brass inserts, both board mounting options, four M3 × 12 stand screws, four M3 × 8 hatch screws and four M3 × 10 dome screws. Upper HAT and SSD screw meshes are illustrative; check and use the appropriate supplied hardware.
+- [Exploded enclosure 360°](V5_6_Exploded_Assembly_360_UNTESTED.mp4) — 18 seconds, all 17 core and optional printable pieces.
+- [Exploded Pi-only installation](V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) — 26 seconds, four new M2.5 blind-socket inserts, optional Active Cooler and four top-entry M2.5 × 6 mm mounting screws.
+- [Exploded M.2 HAT+ Standard installation](V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) — 36.5 seconds, same inserts, 16 mm male-to-female standoffs with 6 mm studs, actual vendor HAT CAD, supplied upper HAT screws, illustrative SSD and PCIe ribbon routing.
+- [Exploded complete fastener guide](V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) — 45.5 seconds, twelve M3 and four M2.5 brass inserts, both board mounting options, four M3 × 12 stand screws, four M3 × 8 hatch screws and four M3 × 10 dome screws. Upper HAT and SSD screw meshes are illustrative; check and use the appropriate supplied hardware.
 
-All four are silent H.264 MP4 videos at 1440 × 1080 with labeled stages. Each has a matching poster image. [Complete exploded Pi-only overview](V5_6_Pi_Only_Complete_Exploded_UNTESTED.png) and [complete exploded HAT overview](V5_6_HAT_Complete_Exploded_UNTESTED.png) are the current case-and-hardware gallery images. Other current gallery pictures include [all 16 insert locations](V5_6_All_16_Insert_Locations_UNTESTED.png), [screw directions](V5_6_Screw_Locations_UNTESTED.png), [eight modeled plug heads with the HAT inside](V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png), and [assembled rear/left IO](V5_6_Complete_Rear_IO_UNTESTED.png).
+All four are silent H.264 MP4 videos at 1440 × 1080 with labeled stages. Each has a matching poster image and a four-second final screen with the four sliced plates. [Complete exploded Pi-only overview](V5_6_Pi_Only_Complete_Exploded_UNTESTED.png) and [complete exploded HAT overview](V5_6_HAT_Complete_Exploded_UNTESTED.png) are the current case-and-hardware gallery images. Other current gallery pictures include [all 16 insert locations](V5_6_All_16_Insert_Locations_UNTESTED.png), [screw directions](V5_6_Screw_Locations_UNTESTED.png), [eight modeled plug heads with the HAT inside](V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png), and [assembled rear/left IO](V5_6_Complete_Rear_IO_UNTESTED.png).
 
 ## CAD credits and assumptions
 

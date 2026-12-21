@@ -21,16 +21,16 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 
 The complete H2C project includes all 17 objects arranged on four single-color plates. White dome (2 h 53 min), black stand/hatch/crown (1 h 46 min), orange collar and accents (23 min 37 s), gray lower enclosure, antennas and face stripe (3 h 9 min). Slicing passed for all four plates without geometry warnings and with zero mid-print filament changes. Estimated total 8 h 11 min and approximately 212 g PLA, including supports. The coupon is excluded. Check your own printer and filament assignments when opening the file.
 
-[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png). These are CAD previews. The assembly manual and earlier instructional media may show the previous color arrangement; the physical assembly procedure is unchanged.
+[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png). These are CAD previews. The assembly manual (revision 1.1) and all four animation guides use the current print colors. Each video ends with the four-plate print layout; the physical assembly procedure is unchanged.
 
 ## Assembly videos
 
 | Video | Content |
 |---|---|
-| [Exploded enclosure 360° (14 s)](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) | All 17 printable parts, including optional adhesive details |
-| [Pi-only installation (22 s)](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) | Four M2.5 inserts and four M2.5 × 6 mm screws with optional Active Cooler |
-| [M.2 HAT+ installation (32.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) | Four M2.5 inserts, replacement 16 mm male-to-female spacers, actual Pi and HAT CAD, illustrative SSD/ribbon |
-| [Complete fastener guide (41.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) | All 16 brass inserts, both board mounting options and all twelve M3 external fasteners |
+| [Exploded enclosure 360° (18 s)](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) | All 17 printable parts, including optional adhesive details |
+| [Pi-only installation (26 s)](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) | Four M2.5 inserts and four M2.5 × 6 mm screws with optional Active Cooler |
+| [M.2 HAT+ installation (36.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) | Four M2.5 inserts, replacement 16 mm male-to-female spacers, actual Pi and HAT CAD, illustrative SSD/ribbon |
+| [Complete fastener guide (45.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) | All 16 brass inserts, both board mounting options and all twelve M3 external fasteners |
 
 The animations are staged visualizations using the V5.6 CAD geometry and simplified fastener envelopes. Follow the written assembly guide and calibrate the coupon before installing electronics. The gallery also includes [all sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations_UNTESTED.png), [screw locations](MakerWorld_Post_Assets/V5_6_Screw_Locations_UNTESTED.png), and [the current eight-cable view](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png).
 

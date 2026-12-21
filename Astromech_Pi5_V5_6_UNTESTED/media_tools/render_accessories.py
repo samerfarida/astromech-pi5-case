@@ -6,7 +6,7 @@ out=Path(os.environ.get('PI5_GUIDE_IMAGES',str(Path(__file__).resolve().parents[
 out.mkdir(parents=True,exist_ok=True)
 scene=bpy.context.scene
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
-colors={'white':(.83,.86,.88),'black':(.055,.07,.085),'orange':(.97,.25,.045),'pcb':(.055,.35,.13),'metal':(.62,.68,.72),'chip':(.055,.065,.075),'target':(.08,.92,.57)}
+colors={'white':(.7157,.7157,.7157),'gray':(.2502,.2502,.2502),'black':(.0212,.0212,.0212),'orange':(1,.2789,.0080),'pcb':(.055,.35,.13),'metal':(.62,.68,.72),'chip':(.055,.065,.075),'target':(.08,.92,.57)}
 materials={}
 for name,col in colors.items():
  m=bpy.data.materials.new(name);m.diffuse_color=(*col,1);materials[name]=m
@@ -18,7 +18,7 @@ def group(name):
 for item in json.loads((work/'manifest.json').read_text()):
  name=item['group']
  if name in ['Pi','Cooler','HAT','SSD','Ribbon']:continue
- bpy.ops.wm.ply_import(filepath=item['file']);ob=bpy.context.object;ob.name=item['name'];ob.data.materials.append(materials[item['material']]);ob.parent=group(name)
+ bpy.ops.wm.ply_import(filepath=item['file']);ob=bpy.context.object;ob.name=item['name'];ob.data.materials.append(materials['gray' if name in {'Chassis','Long antenna','Short antenna','Face accent'} else item['material']]);ob.parent=group(name)
  if name=='Dome':
   for poly in ob.data.polygons:poly.use_smooth=True
 def rectangle(name,center,dimensions):

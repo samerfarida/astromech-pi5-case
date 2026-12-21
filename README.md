@@ -14,16 +14,16 @@ V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four 
 
 [Illustrated adhesive placement for all nine optional accessories](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md) covers antenna shoes, face stripe, side utility panels, knee inserts and toe treads, as well as the core eye and badge.
 
-The manual and earlier instructional media may show the previous colors. Assembly and hardware are unchanged.
+The manual (revision 1.1) and four illustrated animations now use the current white/gray/black/orange scheme. Each video ends with the single-color plate layout. Assembly and hardware are unchanged.
 
 ## Assembly videos
 
 | Video | Length | What it shows |
 |---|---:|---|
-| [Exploded enclosure 360°](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) | 14 s | All 17 printable parts |
-| [Pi-only installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) | 22 s | Four new brass inserts and top-entry Pi screws |
-| [M.2 HAT+ Standard installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) | 32.5 s | New standoffs, vendor Pi/HAT hardware, cooler, illustrative SSD and ribbon |
-| [Complete fastener installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) | 41.5 s | All 16 brass inserts, both Pi mounting choices and all twelve M3 enclosure screws |
+| [Exploded enclosure 360°](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) | 18 s | All 17 printable parts |
+| [Pi-only installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) | 26 s | Four new brass inserts and top-entry Pi screws |
+| [M.2 HAT+ Standard installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) | 36.5 s | New standoffs, vendor Pi/HAT hardware, cooler, illustrative SSD and ribbon |
+| [Complete fastener installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) | 45.5 s | All 16 brass inserts, both Pi mounting choices and all twelve M3 enclosure screws |
 
 ![V5.6 Pi-only exploded overview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Pi_Only_Complete_Exploded_UNTESTED.png)
 

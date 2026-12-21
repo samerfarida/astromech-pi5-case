@@ -21,7 +21,7 @@ Attach one antenna shoe to each marked solid crown rim position. The case is ori
 
 ![Upper front and base face details](MakerWorld_Post_Assets/Guide_Illustrations/Front_Face_Bonding.png)
 
-The optional gray or black maintenance strip is 20 × 5 mm with three recessed squares; it is centered above the orange eye and badge on the flat front face (nominal X = 0, Z = 90 mm). Apply adhesive on the flat reverse and place the strip horizontally with its patterned side outward. The orange core eye and badge attach using their flat backs, with eye on case left and badge on case right. Keep the crown and dome screw guide mouths clear.
+The optional gray maintenance strip is 20 × 5 mm with three recessed squares; it is centered above the orange eye and badge on the flat front face (nominal X = 0, Z = 90 mm). Apply adhesive on the flat reverse and place the strip horizontally with its patterned side outward. The orange core eye and badge attach using their flat backs, with eye on case left and badge on case right. Keep the crown and dome screw guide mouths clear.
 
 ## 4–5. Left and right utility panels
 
