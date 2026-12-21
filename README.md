@@ -4,7 +4,7 @@ Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear powe
 
 ![V5.6 enclosure](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Complete_Case_UNTESTED.png)
 
-V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. Calibrate the insert fit using the test coupon before assembling.
+V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. All twelve M3 heat-set insert pilots are Ø4.0 mm after the user’s coupon fit. The [compact M2.5-only coupon](Astromech_Pi5_V5_6_UNTESTED/M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) tests 3.2/3.3/3.4 mm; the final M2.5 diameter is pending.
 
 ## Printable assembly manual
 

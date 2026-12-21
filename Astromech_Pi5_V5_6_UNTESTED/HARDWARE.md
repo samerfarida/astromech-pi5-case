@@ -4,12 +4,14 @@ The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose scr
 
 [Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf) includes the installation sequence, tool list and calibration record.
 
+The twelve M3 enclosure insert pilots are now Ø4.0 mm based on the user’s coupon fit. The M2.5 pilot remains a candidate Ø3.3 mm pending the [three-post calibration coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf).
+
 ## Hardware for both configurations
 
 | Qty | Specification | Location |
 |---:|---|---|
 | 4 | M2.5 × 4 mm-long brass heat-set inserts, assumed Ø3.6 mm body, candidate Ø3.3 mm pilot | Four tall Pi mounting posts. Buy spares to calibrate. Measure the particular insert before printing. |
-| 12 | M3 × 5 mm-long brass heat-set inserts, kit Ø4.2 mm OD, candidate Ø3.9 mm pilot | Four top, four dock and four front chassis sockets |
+| 12 | M3 × 5 mm-long brass heat-set inserts, kit Ø4.2 mm OD, Ø4.0 mm pilot (user coupon fit) | Four top, four dock and four front chassis sockets |
 | 4 | M3 × 10 mm socket-cap machine screws, head ≤Ø6 mm × 3.2 mm | Dome and orange collar, dropped through the four 37 mm screw guides |
 | 4 | M3 × 12 mm socket-cap machine screws, same head envelope | Stand, from underside |
 | 4 | M3 × 8 mm socket-cap machine screws, same head envelope | Front removable hatch |

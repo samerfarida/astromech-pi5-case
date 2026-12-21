@@ -33,11 +33,11 @@ The animations are staged visualizations using the V5.6 CAD geometry and simplif
 | Brass insert candidate | M2.5 × 4 mm long, assumed Ø3.6 mm OD |
 | M2.5 pilot | Ø3.3 mm nominal, calibrate with 3.2/3.3/3.4 mm coupon |
 | Screw tip recess | 5.6 mm depth, Ø2.8 mm below insert |
-| M3 pilot and insert | Ø3.9 mm pilot, Ø4.2 × 5 mm kit insert; coupon 3.8/3.9/4.0 mm |
+| M3 pilot and insert | Ø4.0 mm pilot (user coupon fit), Ø4.2 × 5 mm kit insert; coupon 3.8/3.9/4.0 mm |
 | Direct mounting screw | M2.5 × 6 mm, modeled head max Ø4.5 × 2.5 mm |
 | HAT standoff | M2.5 male-to-female, 16 mm body, 6 mm male stud, max Ø5 mm across corners |
 
-The exact added material (1327.60 mm³) and removed material (5.94 mm³) are confined to the four board posts. Other shell and stand solids compare exactly to the V5.5 reference. Both chassis and coupon are valid single solids. Each new socket has a complete sampled 1.8–2.2 mm-radius support annulus for the specified insert envelope, zero pilot obstruction and 0.876 mm modeled screw-tip clearance using actual vendor CAD PCB thickness (1.276 mm); nominal 1.6 mm PCB gives 1.2 mm tip clearance. The coupon's functional pilot/relief geometry uses the same post helper. One post has 0.141 mm³ local difference above the floor compared with the full surrounding chassis due to neighboring geometry; coupon electronics fit is a physical test.
+The original V5.6 M2.5 mounting audit measured 1327.60 mm³ of added material and 5.94 mm³ of removed material confined to the four board posts. The subsequent M3 calibration enlarges the twelve enclosure pilots from Ø3.9 to Ø4.0 mm, removing 46.980 mm³ in twelve independent regions and adding no material. [M3 geometry check](m3_pilot_check.json). Both chassis and coupon are valid single solids. Each new socket has a complete sampled 1.8–2.2 mm-radius support annulus for the specified insert envelope, zero pilot obstruction and 0.876 mm modeled screw-tip clearance using actual vendor CAD PCB thickness (1.276 mm); nominal 1.6 mm PCB gives 1.2 mm tip clearance. The coupon's functional pilot/relief geometry uses the same post helper. One post has 0.141 mm³ local difference above the floor compared with the full surrounding chassis due to neighboring geometry; coupon electronics fit is a physical test.
 
 | Exact finite-solid study | Minimum distance (mm) | Positive-volume overlap |
 |---|---:|---:|
@@ -62,7 +62,7 @@ The cooler model is the aligned third-party Ruiz Brothers / Adafruit reference, 
 
 Text-to-CAD 0.11.30 general PLA FDM checks on the modified chassis and coupon passed with 13 and 5 warnings, respectively. Chassis warnings include bridge/overhang features; coupon warnings include small label gaps, with no support volume predicted. Twelve M3 enclosure fastener paths (all four dome guides, stand and hatch) carried forward from the [V5.5 exact report](https://github.com/samerfarida/astromech-pi5-case/blob/75c9e415e5949ef0ab43b223fb82df869fdf6bbc/Astromech_Pi5_V5_5_UNTESTED/fastener_geometry_report.json). The stand, cable plug models and port openings remain geometrically unchanged; the earlier [leg/cable audit](leg_fit_report.json) remains applicable to those unchanged parts.
 
-Bambu Studio H2C 0.4 mm, 0.20 mm layers, preserved prior settings/colors, supports on chassis, dome and stand. Both core plates sliced successfully with empty geometry warning messages (approximately 8 h 24 min, 221.45 g). The standalone coupon sliced successfully (34 min 22 s, 11.56 g). Optional details carry forward byte-identically and retain their previous 22 min, 4.62 g slice. CLI retains prior H2C T-command analyzer notices T1001/T65535/T65279; firmware behavior remains unverified. Both core G-code entries and the separate coupon G-code are saved; no print was started.
+Bambu Studio H2C 0.4 mm, 0.20 mm layers, preserved prior settings/colors, supports on chassis, dome and stand. Both core plates sliced successfully with empty geometry warning messages (approximately 8 h 26 min, 221.45 g). The standalone coupon sliced successfully (34 min 22 s, 11.56 g). Optional details carry forward byte-identically and retain their previous 22 min, 4.62 g slice. CLI retains prior H2C T-command analyzer notices T1001/T65535/T65279; firmware behavior remains unverified. Both core G-code entries and the separate coupon G-code are saved; no print was started.
 
 ## Reproduce and sources
 

@@ -235,7 +235,7 @@ begin('Print and prepare the parts','Print setup','Use the current V5.6 files. T
 pair((gal('V5_6_Core_Plate_1_UNTESTED.png'),'Core plate 1: light shell parts and fit coupon.'),(gal('V5_6_Core_Plate_2_UNTESTED.png'),'Core plate 2: stand, hatch, crown and orange accents.'),148)
 table(['Saved project','Prediction','Material / support'],[
  ['Coupon only','34m 22s / 11.56 g','Light PLA, no support generated'],
- ['Core plate 1','6h 19m / 157.76 g','Chassis normal auto, dome tree auto'],
+ ['Core plate 1','6h 22m / 157.75 g','Chassis normal auto, dome tree auto'],
  ['Core plate 2','2h 05m / 63.70 g','Stand normal auto; other parts unsupported'],
  ['Optional details','22m 12s / 4.62 g','Black/orange, no support in existing slice'],
  ],[155,145,CW-300])
@@ -249,7 +249,7 @@ end()
 begin('Hardware and tools','Hardware BOM','Screw lengths are measured from under the head to the tip. Compare the actual components to the nominal envelopes below; buy extra inserts for the coupon.')
 table(['Qty','Fastener / spec','Placement'],[
  ['4','M2.5 x 4 mm heat-set insert; assumed Ø3.6 mm OD','Four Pi posts, candidate Ø3.3 mm pilot'],
- ['12','M3 x 5 mm heat-set insert; kit Ø4.2 mm OD','4 top, 4 underside, 4 front; candidate Ø3.9 mm pilot'],
+ ['12','M3 x 5 mm heat-set insert; kit Ø4.2 mm OD','4 top, 4 underside, 4 front; Ø4.0 mm pilot (coupon fit)'],
  ['4','M3 x 12 mm socket-cap screw','Stand / underside counterbores'],
  ['4','M3 x 8 mm socket-cap screw','Front vent hatch'],
  ['4','M3 x 10 mm socket-cap screw','Dome and collar through guides'],
