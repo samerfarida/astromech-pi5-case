@@ -23,10 +23,6 @@ Eight representative straight cable heads and leads passed the digital interfere
 
 [Installed cooler and HAT](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_Cooler_HAT_Installed_UNTESTED.png) · [All eight exterior cable exits](Astromech_Pi5_V4_UNTESTED/MakerWorld_Post_Assets/V4_Actual_Pi_Exterior_All_8_Cables_UNTESTED.png). Actual Pi CAD, illustrative accessory envelopes and assumed plug geometry.
 
-## Earlier concepts
-
-Earlier iterations are included as archived studies in [Starship](Starship_Prototype_UNTESTED), [Astromech](Astromech_Pi5_UNTESTED) and [V3](Astromech_Pi5_V3_UNTESTED). The current generated V4 enclosure is the design to evaluate. Embedded toolpaths live in the sliced Bambu projects.
-
 ## Licensing
 
 The original project materials are MIT-licensed under [LICENSE](LICENSE). The Raspberry Pi Ltd vendor [STEP](vendor/rpi-5b_no_graphics.step) is redistributed under its own [MIT license and guidance disclaimer](vendor/LICENSE.txt), retained verbatim. Raspberry Pi is a third-party trademark; this is an independent case project.
