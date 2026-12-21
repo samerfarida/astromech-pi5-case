@@ -1,23 +1,26 @@
-# Astromech Pi 5 — V5.1
+# Astromech Pi 5 — V5.2
 
-Original upright droid-inspired Raspberry Pi 5 enclosure with rear power/dual micro-HDMI, left USB/Ethernet, right SD and button access, vented removable hatch and stock M.2 HAT+ Standard and Active Cooler space.
+An original upright droid-inspired Raspberry Pi 5 enclosure with rear power and dual micro-HDMI, left-side USB/Ethernet, right SD and power-button access, removable vent grille and room for an official Active Cooler and M.2 HAT+ Standard.
 
-**Untested prototype.** Current V5.1 corrects rear screw spacing, reinforces the four hatch fasteners, and offers separately printable optional explorer-inspired details.
+**Untested prototype.** V5.2 removes four redundant front wing openings, uses slimmer separately printable antennas and adds optional mechanical leg and dock detailing. The balanced four-corner fastener layout and primary cooling geometry remain.
 
-![Current case with optional accessories](Astromech_Pi5_V5_1_UNTESTED/MakerWorld_Post_Assets/V5_1_Explorer_Accessories_UNTESTED.png)
+![V5.2 with thin antennas, leg actuator panels, and foot treads](Astromech_Pi5_V5_2_UNTESTED/MakerWorld_Post_Assets/V5_2_Explorer_Assembly_UNTESTED.png)
 
-## Build
+## Build files
 
-- [Hardware list and illustrated assembly guide](Astromech_Pi5_V5_1_UNTESTED/ASSEMBLY.md)
-- [Text-to-CAD parametric source](Astromech_Pi5_V5_1_UNTESTED/astromech_v5_1.py), [optional accessory source](Astromech_Pi5_V5_1_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_1_UNTESTED/Astromech_Assembly_V5_1_UNTESTED.step), [FreeCAD hardware fit study](Astromech_Pi5_V5_1_UNTESTED/Actual_Pi5_HAT_HardwareReview_V5_1_UNTESTED.FCStd)
-- [Core printable STLs](Astromech_Pi5_V5_1_UNTESTED/study_STLs) and [two sliced H2C plates](Astromech_Pi5_V5_1_UNTESTED/Astromech_Pi5_V5_1_H2C_SLICED_UNTESTED.3mf)
-- [Optional antenna and panel STLs](Astromech_Pi5_V5_1_UNTESTED/optional_accessory_STLs) and [separately sliced optional plate](Astromech_Pi5_V5_1_UNTESTED/Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
-- [Latest CAD and validation notes](Astromech_Pi5_V5_1_UNTESTED/README.md) and [preview gallery](Astromech_Pi5_V5_1_UNTESTED/MakerWorld_Post_Assets)
+- [Hardware list and illustrated assembly guide](Astromech_Pi5_V5_2_UNTESTED/ASSEMBLY.md)
+- [Parametric CAD source](Astromech_Pi5_V5_2_UNTESTED/astromech_v5_2.py), [accessory source](Astromech_Pi5_V5_2_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_2_UNTESTED/Astromech_Assembly_V5_2_UNTESTED.step), [FreeCAD hardware study](Astromech_Pi5_V5_2_UNTESTED/Actual_Pi5_HAT_HardwareReview_V5_2_UNTESTED.FCStd)
+- [Core STLs](Astromech_Pi5_V5_2_UNTESTED/study_STLs) and [resliced H2C core project](Astromech_Pi5_V5_2_UNTESTED/Astromech_Pi5_V5_2_H2C_SLICED_UNTESTED.3mf)
+- [Optional STLs](Astromech_Pi5_V5_2_UNTESTED/optional_accessory_STLs) and [separate nine-detail H2C plate](Astromech_Pi5_V5_2_UNTESTED/Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
+- [Clearance and validation notes](Astromech_Pi5_V5_2_UNTESTED/README.md), [measured vent sections and collision audit](Astromech_Pi5_V5_2_UNTESTED/v5_2_fit_report.json)
+- [Preview gallery](Astromech_Pi5_V5_2_UNTESTED/MakerWorld_Post_Assets)
 
-![Five accessories are optional; core assembly uses twelve M3 inserts](Astromech_Pi5_V5_1_UNTESTED/MakerWorld_Post_Assets/V5_1_Assembly_Hardware_UNTESTED.png)
+![Front with provisional wing vents removed](Astromech_Pi5_V5_2_UNTESTED/MakerWorld_Post_Assets/V5_2_Closed_Wing_Openings_UNTESTED.png)
 
-The four-corner rear mounting correction has zero tested modeled intersections with the actual board, HAT, detailed reference cooler and eight assumed cable heads. New rear driver-access collars passed PLA FDM geometry checks. Both core plates and the optional accessory plate sliced successfully. Actual fastener threads, insert pullout, cooler fit, ribbon strain, adhesive strength and thermal behavior remain outstanding. No print was started.
+CAD remeasurement confirms that the five primary vent group section areas remain unchanged and the four redundant openings are effectively closed. All nine nominal cosmetic pieces have zero positive-volume intersection with the enclosure, modeled electronics or cable access. Fastener and driver paths still pass the modeled checks. The new chassis and six distinct accessory STLs pass Text-to-CAD PLA FDM geometry checks. Both core plates and the separate nine-piece accessory plate sliced successfully, with no geometry warnings. No print was started.
+
+The prototype still requires physical fit, hardware and adhesive retention, antenna strength and thermal tests.
 
 ## Licensing
 
-Original project materials use the [MIT license](LICENSE). Raspberry Pi vendor models retain their own original [Pi 5](vendor/LICENSE.txt) and [HAT+](Astromech_Pi5_V5_1_UNTESTED/vendor_hat/LICENSE.txt) notices. The detailed third-party cooler CAD is retained locally; the public fit study uses independent drawing-based illustration. Previous versions, including the [V5 cooling baseline](https://github.com/samerfarida/astromech-pi5-case/tree/79d2e89365af28192cf619b007a9d0cfd5c1e4d5), are preserved in Git history.
+Original files are provided under [MIT](LICENSE). Raspberry Pi vendor files retain the official [Pi 5](vendor/LICENSE.txt) and [M.2 HAT+](Astromech_Pi5_V5_2_UNTESTED/vendor_hat/LICENSE.txt) licensing notices and disclaimers. Detailed third-party cooler CAD stays local; public fit model contains an independent drawing-based cooler illustration. Prior versions remain in Git history, including [V5.1 hardware baseline](https://github.com/samerfarida/astromech-pi5-case/tree/b618ff996e79ba51ecbd09117820e3c128fc0eff).
