@@ -1,0 +1,6 @@
+# Preview CAD credits — V5.6 untested
+
+- Pi 5 and M.2 HAT+ Standard: Raspberry Pi Ltd vendor STEP RP-010083-CA-1 and RP-010916-CA-1, under vendor MIT licenses. [Pi 5 documentation](https://pip.raspberrypi.com/categories/892-raspberry-pi-5) and [HAT documentation](https://pip.raspberrypi.com/categories/1000-raspberry-pi-m-2-m-key-hat).
+- Detailed Active Cooler: Ruiz Brothers / Adafruit [Raspberry Pi 5 3D Printed Case CAD source](https://learn.adafruit.com/pi-5-case/cad-files). It is a third-party reference aligned with the vendor Pi model; size/datum differences from the [official drawing](https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf) remain. Original third-party geometry is retained locally; preview images credit the model.
+- Brass insert, cap screw and replacement male-to-female standoff geometry is illustrative and assumes the envelopes in the hardware list. The coupon and enclosure are the current Text-to-CAD geometry.
+- All V5.5 media remain available at the [V5.5 GitHub revision](https://github.com/samerfarida/astromech-pi5-case/tree/75c9e415e5949ef0ab43b223fb82df869fdf6bbc/Astromech_Pi5_V5_5_UNTESTED/MakerWorld_Post_Assets). The prior fastener animation illustrates the previous Pi mount.

@@ -1,0 +1,443 @@
+{
+  "source": {
+    "pi": "Official Raspberry Pi 5 STEP, rotated 180\u00b0 using V5.5 datum",
+    "cooler": "Ruiz Brothers / Adafruit detailed third-party model aligned to Pi; prior 0.162 mm pin residual; not official cooler CAD",
+    "hat": "Official M.2 HAT+ Standard STEP"
+  },
+  "assumptions": {
+    "insert": "M2.5 \u00d7 4 mm long, assumed \u00d83.6 mm body, \u00d83.3 mm pilot. Nominal interference intentional for heat setting.",
+    "screws": "M2.5\u00d76 mm under-head length; conservative \u00d84.5 mm head, 2.5 mm high; 6 mm standoff male thread, 16 mm body, max \u00d85.0 mm across corners. Actual dimensions must be measured."
+  },
+  "board_bottom_mm": 14.0,
+  "board_top_mm": 15.276,
+  "board_thickness_mm": 1.2759999999999998,
+  "nominal_1_6mm_PCB_tip_to_blind_floor_mm": 1.2,
+  "actual_vendor_PCB_tip_to_blind_floor_mm": 0.876,
+  "posts": [
+    {
+      "center_xy_mm": [
+        39,
+        24.5
+      ],
+      "coupon_post_difference_above_floor_mm3": 0.141111,
+      "support_annulus_1_8_to_2_2mm_fraction": 1.0,
+      "pilot_obstruction_mm3": 0.0,
+      "post_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "post_vs_detailed_cooler": {
+        "gap_mm": 1.512729,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 4
+      },
+      "insert_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "insert_vs_detailed_cooler": {
+        "gap_mm": 2.614311,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 4
+      },
+      "bare_screw_shank_vs_chassis": {
+        "gap_mm": 0.15,
+        "overlap_mm3": 0
+      },
+      "bare_screw_shank_vs_actual_pi": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_detailed_cooler": {
+        "gap_mm": 2.164311,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 4
+      },
+      "top_driver_vs_detailed_cooler": {
+        "gap_mm": 0.663871,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "top_driver_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "replacement_spacer_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "replacement_spacer_vs_cooler": {
+        "gap_mm": 0.413871,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "replacement_spacer_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "vertical_spacer_insertion_vs_cooler": {
+        "gap_mm": 0.413871,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      }
+    },
+    {
+      "center_xy_mm": [
+        39,
+        -24.5
+      ],
+      "coupon_post_difference_above_floor_mm3": 0.0,
+      "support_annulus_1_8_to_2_2mm_fraction": 1.0,
+      "pilot_obstruction_mm3": 0.0,
+      "post_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "post_vs_detailed_cooler": {
+        "gap_mm": 6.37935,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "insert_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "insert_vs_detailed_cooler": {
+        "gap_mm": 7.111128,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "bare_screw_shank_vs_chassis": {
+        "gap_mm": 0.15,
+        "overlap_mm3": 0
+      },
+      "bare_screw_shank_vs_actual_pi": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_detailed_cooler": {
+        "gap_mm": 3.824028,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "top_driver_vs_detailed_cooler": {
+        "gap_mm": 2.893646,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "top_driver_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "replacement_spacer_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "replacement_spacer_vs_cooler": {
+        "gap_mm": 2.643646,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "replacement_spacer_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "vertical_spacer_insertion_vs_cooler": {
+        "gap_mm": 2.643646,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      }
+    },
+    {
+      "center_xy_mm": [
+        -19,
+        24.5
+      ],
+      "coupon_post_difference_above_floor_mm3": 0.0,
+      "support_annulus_1_8_to_2_2mm_fraction": 1.0,
+      "pilot_obstruction_mm3": 0.0,
+      "post_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "post_vs_detailed_cooler": {
+        "gap_mm": 11.815858,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "insert_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "insert_vs_detailed_cooler": {
+        "gap_mm": 13.729685,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "bare_screw_shank_vs_chassis": {
+        "gap_mm": 0.15,
+        "overlap_mm3": 0
+      },
+      "bare_screw_shank_vs_actual_pi": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_detailed_cooler": {
+        "gap_mm": 12.024076,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "top_driver_vs_detailed_cooler": {
+        "gap_mm": 11.761309,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "top_driver_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "replacement_spacer_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "replacement_spacer_vs_cooler": {
+        "gap_mm": 11.511309,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      },
+      "replacement_spacer_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "vertical_spacer_insertion_vs_cooler": {
+        "gap_mm": 11.511309,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 0
+      }
+    },
+    {
+      "center_xy_mm": [
+        -19,
+        -24.5
+      ],
+      "coupon_post_difference_above_floor_mm3": 0.0,
+      "support_annulus_1_8_to_2_2mm_fraction": 1.0,
+      "pilot_obstruction_mm3": 0.0,
+      "post_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "post_vs_detailed_cooler": {
+        "gap_mm": 1.512729,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 5
+      },
+      "insert_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "insert_vs_detailed_cooler": {
+        "gap_mm": 2.614311,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 5
+      },
+      "bare_screw_shank_vs_chassis": {
+        "gap_mm": 0.15,
+        "overlap_mm3": 0
+      },
+      "bare_screw_shank_vs_actual_pi": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "bare_screw_head_vs_detailed_cooler": {
+        "gap_mm": 2.164311,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 5
+      },
+      "top_driver_vs_detailed_cooler": {
+        "gap_mm": 0.736569,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 5
+      },
+      "top_driver_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "replacement_spacer_vs_actual_pi": {
+        "gap_mm": 0.0,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 2688
+      },
+      "replacement_spacer_vs_cooler": {
+        "gap_mm": 0.486569,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 5
+      },
+      "replacement_spacer_vs_chassis": {
+        "gap_mm": 1.276,
+        "overlap_mm3": 0
+      },
+      "vertical_spacer_insertion_vs_cooler": {
+        "gap_mm": 0.486569,
+        "overlap_mm3": 0,
+        "hits": [],
+        "nearest_solid": 5
+      }
+    }
+  ],
+  "change_containment": {
+    "added_volume_mm3": 1327.604822,
+    "removed_volume_mm3": 5.93761,
+    "added_outside_four_posts_mm3": 0.0,
+    "removed_outside_four_posts_mm3": 0.0,
+    "chassis_valid": true,
+    "coupon_valid": true,
+    "chassis_solids": 1,
+    "coupon_solids": 1
+  },
+  "added_material_vs_actual_pi": {
+    "gap_mm": 1.0,
+    "overlap_mm3": 0,
+    "hits": [],
+    "nearest_solid": 2688
+  },
+  "added_material_vs_detailed_cooler": {
+    "gap_mm": 1.512729,
+    "overlap_mm3": 0,
+    "hits": [],
+    "nearest_solid": 4
+  },
+  "vendor_pcb_plus_16mm": {
+    "hat_PCB_bottom_mm": 31.276,
+    "hat_vs_cooler": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 8
+    },
+    "hat_vs_chassis": {
+      "gap_mm": 2.013878,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 0
+    },
+    "hat_vs_pi": {
+      "gap_mm": 3.1032,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 1601
+    },
+    "hat_vs_dome": {
+      "gap_mm": 25.875259,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 0
+    }
+  },
+  "nominal_1_6mm_pcb_plus_16mm": {
+    "hat_PCB_bottom_mm": 31.6,
+    "hat_vs_cooler": {
+      "gap_mm": 0.456161,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 6
+    },
+    "hat_vs_chassis": {
+      "gap_mm": 2.013878,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 0
+    },
+    "hat_vs_pi": {
+      "gap_mm": 3.388077,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 1601
+    },
+    "hat_vs_dome": {
+      "gap_mm": 25.579248,
+      "overlap_mm3": 0,
+      "hits": [],
+      "nearest_solid": 0
+    }
+  },
+  "stand_and_shell_geometry_unchanged": true
+}

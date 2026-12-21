@@ -1,0 +1,46 @@
+# V5.6 hardware list — untested prototype
+
+The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose screws for a bare Pi (with or without the Active Cooler), or compatible male-to-female spacers for a HAT+ build. Both use the same four mounting posts and 58 × 49 mm mounting pattern.
+
+## Hardware for both configurations
+
+| Qty | Specification | Location |
+|---:|---|---|
+| 4 | M2.5 × 4 mm-long brass heat-set inserts, assumed Ø3.6 mm body, candidate Ø3.3 mm pilot | Four tall Pi mounting posts. Buy spares to calibrate. Measure the particular insert before printing. |
+| 12 | M3 × 5 mm-long brass heat-set inserts, kit Ø4.2 mm OD, candidate Ø3.9 mm pilot | Four top, four dock and four front chassis sockets |
+| 4 | M3 × 10 mm socket-cap machine screws, head ≤Ø6 mm × 3.2 mm | Dome and orange collar, dropped through the four 37 mm screw guides |
+| 4 | M3 × 12 mm socket-cap machine screws, same head envelope | Stand, from underside |
+| 4 | M3 × 8 mm socket-cap machine screws, same head envelope | Front removable hatch |
+| As needed | Thin removable double-sided adhesive/tape shims | Vent crown, eye, badge, optional antennas, utility panels, knee details and treads |
+| 4 optional | Thin adhesive rubber feet | Under dock, clear of intake |
+
+**Total enclosure inserts: 16** (12 M3 and 4 M2.5). Purchase additional sacrificial inserts to test each candidate diameter. The previously photographed M3 screw assortment and M3 insert kit cover the enclosure hardware. The M2.5 inserts are new hardware and were not established as on hand.
+
+## Option A — Raspberry Pi 5 only or Pi 5 + Active Cooler
+
+| Qty | Specification |
+|---:|---|
+| 4 | M2.5 × 6 mm machine screws (under-head length), head ≤Ø4.5 × 2.5 mm in the checked envelope |
+| 1 | Raspberry Pi 5 |
+| 1 optional | Official Active Cooler, retaining its supplied spring-loaded mounting pins and thermal pads |
+
+Reuse existing 6 mm lower HAT screws only if measured thread, head size and engagement match. Four screws go down through the PCB from above into the flush M2.5 inserts. The pilot depth is 4 mm with a 5.6 mm total blind tip relief. A 6 mm screw through nominal 1.6 mm PCB enters 4.4 mm; the actual vendor CAD PCB thickness measures 1.276 mm, producing 4.724 mm modeled penetration and 0.876 mm bottom clearance. Physical grip and screw travel remain to be verified.
+
+## Option B — Raspberry Pi 5 + official M.2 HAT+ Standard
+
+| Qty | Specification |
+|---:|---|
+| 4 | M2.5 male-to-female threaded standoffs, nominal 16 mm body, 6 mm male threaded stud, maximum Ø5.0 mm across corners (checked envelope) |
+| 4 | Compatible short upper M2.5 HAT screws; use manufacturer's supplied screws only if they match the replacement female thread and usable depth |
+| 1 | Official M.2 HAT+ Standard kit, including supplied 16 mm GPIO stacking header, PCIe ribbon, SSD drive screw |
+| 1 | 2230 or 2242 NVMe M-key SSD |
+
+The official kit provides threaded spacers with separate mounting screws. V5.6 uses male-to-female replacements with studs long enough to pass through the Pi PCB into the brass inserts. A 16 mm body matches the nominal official board spacing. Verify actual part body size, male stud length, thread pitch, upper female depth, tool access and GPIO header seating. The exact reference model has a tight HAT/cooler gap with the vendor PCB thickness, so measure real parts before use. See [official HAT installation](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html).
+
+## Test coupon and tools
+
+Print the [coupon-only sliced Bambu project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf), 34 min 22 s and 11.56 g predicted. Its four tall posts replicate the mounting sockets, including the two reliefs. The front M3 row has 4.0, 3.9 and 3.8 mm pilots. The rear M2.5 row has 3.4, 3.3 and 3.2 mm pilots. Read the raised labels directly. Install inserts only when electronics are removed. Let the plastic cool and clean out debris before fitting the Pi. Test actual screw/insert engagement and standoff alignment in the coupon. The four tall posts use the default Ø3.3 mm M2.5 pilot; change the parametric diameter if the test calls for it.
+
+Tools: calipers, temperature-controlled heat-set insert tool and correctly sized tip; matching M2.5/M3 hand drivers, a long dome driver shaft ≤Ø6.4 mm, and compatible slim tool for standoffs. Avoid forcing fasteners that bottom out or distort the PCB. V5.6 uses no separate moving hinge hardware.
+
+Electronics and supplies: official 27 W USB-C power supply, microSD as needed, straight micro-HDMI/USB/Ethernet cables, light-grey, black and orange filament. Core two-plate H2C project estimates 157.76 g light, 57.33 g black, 6.36 g orange, and optional detail plate 4.62 g combined. Actual spool availability and thermal suitability need verification.

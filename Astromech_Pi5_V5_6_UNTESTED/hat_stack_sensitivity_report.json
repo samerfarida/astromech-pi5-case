@@ -1,0 +1,80 @@
+{
+  "assumptions": "9\u00d70.3 mm ribbon, radius 3.5 mm, connectors excluded; shift HAT ribbon end by PCB datum; SSD exposed allowance; 0.5 mm shim trial requires measuring actual mating depth of GPIO stacking header before considering use.",
+  "results": {
+    "vendor_board_plus_16": {
+      "hat_board_bottom_mm": 31.276,
+      "hat_cooler_minimum_gap_mm": 0.132161,
+      "hat_cooler_overlap_mm3": 0,
+      "ribbon_to_hat": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_cooler": {
+        "gap_mm": 4.336939,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_chassis": {
+        "gap_mm": 12.65,
+        "overlap_mm3": 0
+      },
+      "ssd_allowance_to_chassis": {
+        "gap_mm": 22.567004,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_ssd_allowance": {
+        "gap_mm": 16.832428,
+        "overlap_mm3": 0
+      }
+    },
+    "nominal_1_6_board_plus_16": {
+      "hat_board_bottom_mm": 31.6,
+      "hat_cooler_minimum_gap_mm": 0.456161,
+      "hat_cooler_overlap_mm3": 0,
+      "ribbon_to_hat": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_cooler": {
+        "gap_mm": 4.54104,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_chassis": {
+        "gap_mm": 12.65,
+        "overlap_mm3": 0
+      },
+      "ssd_allowance_to_chassis": {
+        "gap_mm": 22.857845,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_ssd_allowance": {
+        "gap_mm": 16.832428,
+        "overlap_mm3": 0
+      }
+    },
+    "vendor_board_plus_16_and_0_5_shim": {
+      "hat_board_bottom_mm": 31.776,
+      "hat_cooler_minimum_gap_mm": 0.632161,
+      "hat_cooler_overlap_mm3": 0,
+      "ribbon_to_hat": {
+        "gap_mm": 0.1,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_cooler": {
+        "gap_mm": 4.54104,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_chassis": {
+        "gap_mm": 12.65,
+        "overlap_mm3": 0
+      },
+      "ssd_allowance_to_chassis": {
+        "gap_mm": 23.016205,
+        "overlap_mm3": 0
+      },
+      "ribbon_to_ssd_allowance": {
+        "gap_mm": 16.832428,
+        "overlap_mm3": 0
+      }
+    }
+  }
+}
