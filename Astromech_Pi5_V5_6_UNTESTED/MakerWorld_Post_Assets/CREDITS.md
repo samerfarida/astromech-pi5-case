@@ -5,6 +5,15 @@
 - [21-page printable PDF](../V5_6_Assembly_Technical_Guide_UNTESTED.pdf)
 - [Optional accessory bonding instructions](../OPTIONAL_ACCESSORIES.md) and [guide illustrations](Guide_Illustrations/). Green CAD overlays show intended adhesive contact zones; they are illustrative markers. The guide includes stills from the current assembly animations.
 
+## Latest four-color assembly views
+
+- [Front assembled view](V5_6_Single_Color_Assembly_Front_UNTESTED.png)
+- [Left I/O](V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png)
+- [Rear I/O](V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
+- [Four single-color print plates](V5_6_Single_Color_Print_Plates.png)
+
+The three assembled pictures are renders of the existing V5.6 printable CAD parts with white dome, gray lower enclosure and antenna details, black stand and vents, and orange accents. Colors are approximate visual representations of the sliced filament swatches. Earlier instructional images use the previous color scheme.
+
 ## Assembly animations
 
 - [Exploded enclosure 360°](V5_6_Exploded_Assembly_360_UNTESTED.mp4) — 14 seconds, all 17 core and optional printable pieces.

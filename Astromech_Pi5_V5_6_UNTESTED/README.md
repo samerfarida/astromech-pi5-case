@@ -2,7 +2,7 @@
 
 Original upright explorer-droid-inspired enclosure with independently mounted Pi 5, rear power and HDMI, left USB/Ethernet, right microSD/button access, removable vent hatch, and color-separated printed parts. The board still seats at z = 14 mm and uses the same 58 × 49 mm mounting pattern. Four new blind M2.5 insert pockets provide top-entry board fastening without the M.2 HAT. The exterior, dock, hatch, collar, dome, guide tubes, antennas and mechanical details carry forward.
 
-![V5.6 enclosure](MakerWorld_Post_Assets/V5_6_Complete_Case_UNTESTED.png)
+![V5.6 enclosure](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Front_UNTESTED.png)
 
 - **[Download the 21-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
 - [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md)
@@ -10,16 +10,18 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 - [Coupon-only H2C sliced project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) and [coupon STEP](Mounting_coupon_V5_6_UNTESTED.step)
 - [Parametric Text-to-CAD core source](astromech_v5_6.py) and [accessories](astromech_accessories.py)
 - [Core assembly STEP](Astromech_Assembly_V5_6_UNTESTED.step), [decorated assembly STEP](Optional_Explorer_Assembly_V5_6_UNTESTED.step), [STLs](study_STLs/), [optional accessory STLs](optional_accessory_STLs/)
-- **[Complete four-color H2C project, all 17 parts and no coupon](Astromech_Pi5_V5_6_H2C_COMPLETE_4COLOR_SLICED_UNTESTED.3mf)**
+- **[Complete four-color H2C project, all 17 parts and no coupon](Astromech_Pi5_V5_6_H2C_SINGLE_COLOR_PLATES_SLICED_UNTESTED.3mf)**
 - [Two-plate H2C sliced project](Astromech_Pi5_V5_6_H2C_SLICED_UNTESTED.3mf) and [optional detail plate](Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Exact Pi mount audit](pi_mount_clearance_report.json), [HAT and ribbon sensitivity report](hat_stack_sensitivity_report.json), [core part checks](geometry_checks.json), [FDM reports](DFM/), [static stability](stability_report.json), [accessory fit](accessory_fit_report.json)
 - [Current previews, assembly animations and CAD credits](MakerWorld_Post_Assets/)
 
 ## Complete four-color print layout
 
-![Four current print plates](MakerWorld_Post_Assets/V5_6_Complete_4Color_Print_Plates.png)
+![Four current print plates](MakerWorld_Post_Assets/V5_6_Single_Color_Print_Plates.png)
 
-The complete H2C project includes 17 objects on four plates: white chassis and dome, black stand/hatch/crown and orange core details, six orange optional details, and gray antennas/maintenance stripe. All four plates sliced successfully with no geometry warnings. Estimated total 8 h 22 min, 213.52 g of PLA. This layout excludes the already-tested coupon. The old core and optional projects remain available for separately printing the parts. The final user-specific printer mapping was synchronized and separately resliced locally; the public project uses portable color assignments.
+The complete H2C project includes all 17 objects arranged on four single-color plates. White dome (2 h 53 min), black stand/hatch/crown (1 h 46 min), orange collar and accents (23 min 37 s), gray lower enclosure, antennas and face stripe (3 h 9 min). Slicing passed for all four plates without geometry warnings and with zero mid-print filament changes. Estimated total 8 h 11 min and approximately 212 g PLA, including supports. The coupon is excluded. Check your own printer and filament assignments when opening the file.
+
+[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png). These are CAD previews. The assembly manual and earlier instructional media may show the previous color arrangement; the physical assembly procedure is unchanged.
 
 ## Assembly videos
 

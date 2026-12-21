@@ -11,3 +11,5 @@ The installed Blender and FreeCAD Python executables were used with the Text-to-
 6. Run `python3 make_technical_guide.py` from the project folder with ReportLab and Pillow installed to regenerate the PDF from the supplied guide images and stage stills. The generator selects its fonts from the local installed fonts.
 
 The underlying third-party geometry and render meshes remain local, and the video output is a visual study. Source credits are in the MakerWorld media gallery. Render motion, illustrative fastener envelopes, cables and SSD/ribbon allowances require physical validation.
+
+To render the current single-color-plate scheme, run installed Blender with `-b -P media_tools/render_single_color_assembly.py` after the mesh export, using the same `PI5_MEDIA_WORK`. The three assembly views use the exact 17 printable parts and approximate the saved slicer swatches.

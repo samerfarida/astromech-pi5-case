@@ -2,15 +2,19 @@
 
 Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear power and HDMI, left USB/Ethernet, right microSD/button access, a vented removable hatch, separately printable color accents and an angled mechanical stand. **Untested prototype.**
 
-![V5.6 enclosure](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Complete_Case_UNTESTED.png)
+![V5.6 enclosure](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Front_UNTESTED.png)
 
 V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. All twelve M3 heat-set insert pilots are Ø4.0 mm after the user’s coupon fit. The [compact M2.5-only coupon](Astromech_Pi5_V5_6_UNTESTED/M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) tests 3.2/3.3/3.4 mm; the user confirmed Ø3.3 mm, now the selected pilot for all four Pi posts.
+
+[Left I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png)
 
 ## Printable assembly manual
 
 **[Download the 21-page illustrated V5.6 assembly and validation manual (PDF)](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
 
 [Illustrated adhesive placement for all nine optional accessories](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md) covers antenna shoes, face stripe, side utility panels, knee inserts and toe treads, as well as the core eye and badge.
+
+The manual and earlier instructional media may show the previous colors. Assembly and hardware are unchanged.
 
 ## Assembly videos
 
@@ -29,9 +33,9 @@ V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four 
 
 ## Current files
 
-**[Complete four-color print project (H2C, all 17 parts)](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_COMPLETE_4COLOR_SLICED_UNTESTED.3mf)** — four verified plates, coupon excluded. White shell, black stand/hatch/crown, orange accents and gray antennas/stripe. Approximately 8 h 22 min, 213.52 g.
+**[Complete four-color print project (H2C, all 17 parts)](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_SINGLE_COLOR_PLATES_SLICED_UNTESTED.3mf)** — four verified single-color plates, coupon excluded. White dome, gray lower enclosure and antenna details, black stand/hatch/crown, orange collar and accents. Approximately 8 h 11 min, 212 g PLA. Zero mid-print filament changes.
 
-![Four-color print layout](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Complete_4Color_Print_Plates.png)
+![Four-color print layout](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Print_Plates.png)
 
 [Case-only print project](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_CASE_ONLY_SLICED_UNTESTED.3mf) is also available.
 

@@ -6,7 +6,7 @@ The green surfaces in these V5.6 illustrations mark suggested bonding zones insi
 
 ## Prepare all pieces
 
-- Print the [complete four-color project](Astromech_Pi5_V5_6_H2C_COMPLETE_4COLOR_SLICED_UNTESTED.3mf), which includes six orange accessories on Plate 3 and three gray accessories on Plate 4 (about 24 minutes and 3.60 g combined). The older separate optional detail plate is also available. Remove any brim, strings and surface burrs; dry-fit all details before adhesive.
+- Print the [complete four-color project](Astromech_Pi5_V5_6_H2C_SINGLE_COLOR_PLATES_SLICED_UNTESTED.3mf), which includes all nine orange pieces on Plate 3 and the three gray accessories with the gray chassis on Plate 4. The older separate optional detail plate is also available. Remove any brim, strings and surface burrs; dry-fit all details before adhesive.
 - Work on the detached, cooled dome, crown and stand with the Pi, HAT and fan outside the enclosure. Keep solvent and adhesive out of electronics, ventilation slots, screw bores, port openings, intake, SD access and power button.
 - Thin removable double-sided adhesive is preferred for color swaps and service. Cut it slightly smaller than the contact patch, align the part, peel the backing and press per the tape manufacturer's instructions.
 - For permanent cosmetic bonds, a compatible plastic adhesive or a very small dot of compatible gel CA may be used after testing it on scrap of the same filament. Follow its own application and cure instructions, use a ventilated work area and wait for complete curing before reintroducing electronics. Keep crown and hatch removable. Do not rely on decorative bonds to support the Pi or stand weight.
