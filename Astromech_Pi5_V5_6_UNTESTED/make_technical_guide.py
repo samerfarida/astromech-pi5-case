@@ -19,7 +19,7 @@ from reportlab.graphics import renderPDF
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'MakerWorld_Post_Assets'
 ILL = ASSETS / 'Guide_Illustrations'
-OUTPUT = ROOT / 'V5_6_Assembly_Technical_Guide_UNTESTED.pdf'
+OUTPUT = ROOT / 'V5_6_Assembly_Technical_Guide.pdf'
 W, H = A4
 M = 38
 CW = W - 2*M
@@ -53,7 +53,7 @@ for name,size,leading,color,font in [
 c=canvas.Canvas(str(OUTPUT),pagesize=A4,pageCompression=1)
 c.setTitle('Astromech Pi 5 V5.6 Assembly and Validation Guide')
 c.setAuthor('Astromech Pi 5 Open Hardware Project')
-c.setSubject('Technical assembly, fastener and adhesive placement guide - untested prototype')
+c.setSubject('Technical assembly, fastener and adhesive placement guide')
 c.setKeywords('Raspberry Pi 5, V5.6, M.2 HAT+, 3D printing, assembly, heat-set inserts')
 TOTAL=23
 y=0
@@ -73,7 +73,7 @@ def rule():
     c.setStrokeColor(LINE);c.setLineWidth(.6);c.line(M,y,M+CW,y);y-=10
 def foot():
     c.setStrokeColor(LINE);c.setLineWidth(.5);c.line(M,43,W-M,43)
-    c.setFillColor(MUTED);c.setFont(F,8.4);c.drawString(M,27,'V5.6  |  TECHNICAL ASSEMBLY  |  UNTESTED PROTOTYPE')
+    c.setFillColor(MUTED);c.setFont(F,8.4);c.drawString(M,27,'V5.6  |  TECHNICAL ASSEMBLY  |  FIRST BUILD')
     c.setFont(B,8.4);c.drawRightString(W-M,27,f'{page:02d} / {TOTAL}');c.showPage()
 def begin(title,category,subtitle='',bookmark=None):
     global y,page,section_name
@@ -179,11 +179,11 @@ page=1;c.bookmarkPage('p1');c.addOutlineEntry('01  Cover','p1',0,False)
 c.setFillColor(NAVY);c.rect(0,0,W,H,fill=1,stroke=0)
 c.setFillColor(ORANGE);c.rect(M,H-82,5,49,fill=1,stroke=0)
 c.setFillColor(WHITE);c.setFont(B,16);c.drawString(M+15,H-53,'ASTROMECH / PI 5')
-c.setFont(F,11);c.drawRightString(W-M,H-53,'V5.6  |  GUIDE REV 1.3')
+c.setFont(F,11);c.drawRightString(W-M,H-53,'V5.6  |  GUIDE REV 1.4')
 para('Assembly &amp;<br/>validation manual',M,H-108,CW,'cover')
 para('An illustrated technical guide for the Raspberry Pi 5 upright enclosure',M,H-204,CW,'white')
-image(gal('V5_6_Single_Color_Assembly_Front_UNTESTED.png'),M,H-248,CW,343,NAVY)
-c.setFillColor(ORANGE);c.roundRect(M,229,186,28,4,stroke=0,fill=1);c.setFillColor(WHITE);c.setFont(B,11);c.drawCentredString(M+93,239,'UNTESTED PROTOTYPE')
+image(gal('V5_6_Single_Color_Assembly_Front.png'),M,H-248,CW,343,NAVY)
+c.setFillColor(ORANGE);c.roundRect(M,229,186,28,4,stroke=0,fill=1);c.setFillColor(WHITE);c.setFont(B,11);c.drawCentredString(M+93,239,'FIRST BUILD')
 para('Two independent mounting options<br/><b>Pi-only / official M.2 HAT+ Standard</b>',M,209,CW,'white')
 para('Complete fastener inventory, coupon calibration, assembly order, optional accessory bonding, I/O access, and validation checks.',M,155,CW,'white_small')
 c.setStrokeColor(colors.HexColor('#597280'));c.line(M,53,W-M,53)
@@ -192,7 +192,7 @@ c.setFont(B,9);c.drawRightString(W-M,34,'01 / 23');c.showPage()
 
 # 02 quick route + contents
 begin('Start here','Quick reference','Use this sequence as a printable build checklist. Options A and B merge at the stand and shell assembly.')
-callout('READ BEFORE PRINTING','This revision is a CAD-checked and sliced prototype. The selected insert coupon diameters passed the user’s fit check. Actual enclosure assembly, retention, thermal behavior and cable stability still need physical testing. Keep the Pi disconnected from power and remove electronics before heating or gluing the plastic.','warn')
+callout('READ BEFORE PRINTING','The selected insert coupon diameters passed physical fit checks. The first enclosure print run is underway. Complete enclosure assembly, retention, thermal behavior and cable stability checks before powered use. Keep the Pi disconnected from power and remove electronics before heating or gluing the plastic.','warn')
 heading('Assembly sequence')
 for text in [
  'Confirm your own insert fit using the dual-insert coupon (pages 4–6); selected pilots are M3 Ø4.0 mm and M2.5 Ø3.3 mm.',
@@ -216,7 +216,7 @@ end()
 
 # 03
 begin('Know the parts and orientation','Inventory','The front is the decorative eye/badge and vent hatch. Left and right refer to looking at the front of the finished case.')
-pair((gal('V5_6_Single_Color_Assembly_Front_UNTESTED.png'),'Front view. No external cables belong on the decorative face.'),(gal('V5_6_Complete_Rear_IO_UNTESTED.png'),'Rear/left view. USB-C and micro-HDMI are rear; Ethernet and USB-A are left.'),185)
+pair((gal('V5_6_Single_Color_Assembly_Front.png'),'Front view. No external cables belong on the decorative face.'),(gal('V5_6_Complete_Rear_IO.png'),'Rear/left view. USB-C and micro-HDMI are rear; Ethernet and USB-A are left.'),185)
 table(['Core printed piece','Qty / color','Role'],[
  ['Chassis (lower shell)','1 / gray','Board, insert sockets, ports and air openings'],
  ['Dome + collar','1 each / white + orange','Upper shell and clamped seam ring'],
@@ -388,7 +388,7 @@ end()
 
 #18
 begin('I/O access, ventilation and stability','Integration','Check the complete case with actual intended cable heads and the dock attached. Eight assumed straight plug heads were previously modeled and checked against the unchanged stand geometry.')
-figure(gal('V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png'),'HAT configuration with dome removed. Dark = USB-C power; purple = two micro-HDMI; gold = Ethernet; blue = four USB-A. Cable tails are illustrative.',253)
+figure(gal('V5_6_All_8_Cable_Heads_Cutaway.png'),'HAT configuration with dome removed. Dark = USB-C power; purple = two micro-HDMI; gold = Ethernet; blue = four USB-A. Cable tails are illustrative.',253)
 table(['Edge / area','Checks before use'],[
  ['Rear','Power and both micro-HDMI connectors fully seat; no case recess jams plug bodies.'],
  ['Left','Ethernet latch is usable; stacked four USB-A heads can coexist with RJ45 without wedging.'],
@@ -401,7 +401,7 @@ callout('CABLE MANAGEMENT','Route cables clear of the desk and fixed legs with s
 end()
 
 #19
-begin('Inspect, power up and troubleshoot','Final checks','Complete all mechanical and unpowered electrical inspections before connecting the power supply. The following are test gates for an unvalidated prototype.')
+begin('Inspect, power up and troubleshoot','Final checks','Complete all mechanical and unpowered electrical inspections before connecting the power supply. Use the checks below for the first assembled enclosure.')
 heading('Before connecting power')
 for text in [
  'PCB is seated on all four posts. Fasteners start, grip and stop as intended; no loose brass, bottoming or board distortion.',
@@ -472,7 +472,7 @@ qr(project,x,y0,86)
 h=para(f'<b><link href="{project}" color="#007D70">Project repository / latest V5.6</link></b><br/><link href="{ref}" color="#007D70">STLs, STEP, parametric CAD, hardware list, sliced Bambu projects, media and validation reports</link><br/>Scan to access the current downloads, report a reproducible fit issue, and identify your printer/material/hardware dimensions.',M+102,y,CW-102,'body')
 y-=max(86,h)+11
 callout('SERVICE AND MAINTENANCE','Power off and disconnect leads. Remove the crown and four dome screws for service. The front hatch is removable. Remove either the four direct Pi screws or unmount the HAT and replacement standoffs before removing the Pi. Do not pull against a latched ribbon connector. Keep all ventilation openings clear.')
-p('Original enclosure and documentation are released under the project MIT license. Raspberry Pi vendor CAD retains vendor license notices. The credited cooler render reference and illustrative SSD/ribbon/fasteners are used for technical visualization. The project is untested pending the physical procedures in this manual.','small')
+p('Original enclosure and documentation are released under the project MIT license. Raspberry Pi vendor CAD retains vendor license notices. The credited cooler render reference and illustrative SSD/ribbon/fasteners are used for technical visualization. Insert coupon fit checks passed and the first print run has started. Assembly and powered validation remain pending.','small')
 end()
 
 

@@ -1,6 +1,6 @@
 # V5.6 purchasing BOM — Bambu Lab US Maker’s Supply
 
-The sole purchasing source is the [official US Maker’s Supply storefront](https://us.store.bambulab.com/maker-supply). This worksheet covers one complete 17-piece V5.6 enclosure, with either Pi-only or M.2 HAT+ Standard mounting. The model is an untested prototype. Use the quantities below for one build; pack quantities are for purchasing and spare calibration pieces. Product listings were located in the US storefront; verify the selected SKU and actual fit. Items without a confirmed compatible US catalog product are recorded as required equipment or unresolved requirements, with no other retailer links. Store stock, pricing and local availability vary by region. Select the exact SKU and confirm the displayed pack size at checkout.
+The sole purchasing source is the [official US Maker’s Supply storefront](https://us.store.bambulab.com/maker-supply). This worksheet covers one complete 17-piece V5.6 enclosure, with either Pi-only or M.2 HAT+ Standard mounting. The M2.5 and M3 insert coupons passed physical fit checks (3.3 mm and 4.0 mm pilots). The first enclosure print run is underway, with the black and orange jobs accepted by the A2L and H2C. Assembly, screw retention, cable fit and powered thermal validation are still pending. Use the quantities below for one build; pack quantities are for purchasing and spare calibration pieces. Product listings were located in the US storefront; verify the selected SKU and actual fit. Items without a confirmed compatible US catalog product are recorded as required equipment or unresolved requirements, with no other retailer links. Store stock, pricing and local availability vary by region. Select the exact SKU and confirm the displayed pack size at checkout.
 
 ## 1. Filament — Bambu PLA Basic 1.75 mm
 
@@ -14,7 +14,7 @@ Use the [US Bambu PLA Basic catalog](https://us.store.bambulab.com/products/pla-
 | 4 — lower enclosure, antennas and stripe | Gray 10103 | 78.37 g | 100 g |
 | Total | Four single-color plates | 212.14 g | 270 g |
 
-The allowance is a shopping margin for purge, calibration and handling, not a measured consumption. A separate insert coupon uses approximately 11.56 g, plus any additional trial prints. The current H2C file uses Generic PLA for white and gray and PLA Basic for black and orange; the four Bambu colors are purchasing matches (white and gray are approximate visual matches). Select the actual filament preset and reslice when changing materials. PLA thermal suitability for the enclosed Pi/SSD has not been physically established. [Complete sliced project](Astromech_Pi5_V5_6_H2C_SINGLE_COLOR_PLATES_SLICED_UNTESTED.3mf).
+The allowance is a shopping margin for purge, calibration and handling, not a measured consumption. A separate insert coupon uses approximately 11.56 g, plus any additional trial prints. The current H2C file uses Generic PLA for white and gray and PLA Basic for black and orange; the four Bambu colors are purchasing matches (white and gray are approximate visual matches). Select the actual filament preset and reslice when changing materials. PLA thermal suitability for the enclosed Pi/SSD has not been physically established. [Complete sliced project](Astromech_Pi5_V5_6_H2C_4_Color.3mf).
 
 ## 2. Maker's Supply — screws for the existing V5.6 model
 
@@ -39,9 +39,9 @@ The M3 full-thread cap screws have a Ø5.4 × 2.8 mm head and H2.5 hex drive, wi
 
 Source: [Bambu round threaded brass heat-insert nut catalog](https://us.store.bambulab.com/products/round-threaded-brass-heat-insert-nut). **Do not select AB011 or AB012 as compatible V5.6 BOM entries.** They are candidates for a future separately validated Maker's Supply hardware variant. Keep the current 3.3/4.0 mm sockets and original tested hardware for this build. Do not force either catalog insert into the current chassis.
 
-The calibrated hardware already owned by the prototype builder is the current fit basis. No matching M2.5 Ø3.6 × 4 mm or M3 Ø4.2 × 5 mm insert was found in the official US insert listing. For a Bambu-only hardware release, revise the sockets for AB011 and AB012, then validate new coupons and hardware engagement.
+The calibrated hardware already owned by the builder is the current fit basis. No matching M2.5 Ø3.6 × 4 mm or M3 Ø4.2 × 5 mm insert was found in the official US insert listing. For a Bambu-only hardware release, revise the sockets for AB011 and AB012, then validate new coupons and hardware engagement.
 
-The prototype owner's own insert sets passed the individual 3.3 and 4.0 mm pilot coupons. Other suppliers, knurls, materials and printers may alter fit. [Hardware list](HARDWARE.md) and [calibration project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf).
+The builder's own insert sets passed the individual 3.3 and 4.0 mm pilot coupons. Other suppliers, knurls, materials and printers may alter fit. [Hardware list](HARDWARE.md) and [calibration project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf).
 
 ## 4. Required equipment without a confirmed Bambu US purchase match
 
@@ -81,7 +81,7 @@ Use the [US Maker’s Supply catalog](https://us.store.bambulab.com/maker-supply
 - If showcasing Pi-only mounting as the default, add AA029 four required pieces (one 20-piece pack). Describe the alternative HAT hardware separately.
 - Select Bambu PLA Basic colors 10100, 10101, 10301 and 10103 in Filaments & Materials. Record plate weights from section 1; use the displayed unit of the MakerWorld input.
 - List the Pi hardware and unresolved requirements in the assembly instructions without purchase links. AB011 and AB012 require a new hardware variant before they can be added to the compatible BOM.
-- Attach the [assembly PDF](V5_6_Assembly_Technical_Guide_UNTESTED.pdf), [assembly guide](ASSEMBLY.md), [hardware list](HARDWARE.md), and [optional detail guide](OPTIONAL_ACCESSORIES.md). Include the current project, pictures and four videos.
-- Label the release as an untested prototype until physical assembly, cable fit, retention and thermal tests pass.
+- Attach the [assembly PDF](V5_6_Assembly_Technical_Guide.pdf), [assembly guide](ASSEMBLY.md), [hardware list](HARDWARE.md), and [optional detail guide](OPTIONAL_ACCESSORIES.md). Include the current project, pictures and four videos.
+- Record completed coupon and print checks; complete assembly, cable fit, retention and thermal tests before public release.
 
 This worksheet prepares the listing and shopping list. It is not a live MakerWorld upload, checkout or claim of tested Bambu insert compatibility.

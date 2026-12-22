@@ -1,17 +1,19 @@
-# Astromech Pi 5 V5.6 — untested prototype
+# Astromech Pi 5 V5.6
+
+**Build status.** The M2.5 and M3 insert coupons passed physical fit checks (3.3 mm and 4.0 mm pilots). The first enclosure print run is underway, with the black and orange jobs accepted by the A2L and H2C. Assembly, screw retention, cable fit and powered thermal validation are still pending.
 
 Original upright explorer-droid-inspired enclosure with independently mounted Pi 5, rear power and HDMI, left USB/Ethernet, right microSD/button access, removable vent hatch, and color-separated printed parts. The board still seats at z = 14 mm and uses the same 58 × 49 mm mounting pattern. Four new blind M2.5 insert pockets provide top-entry board fastening without the M.2 HAT. The exterior, dock, hatch, collar, dome, guide tubes, antennas and mechanical details carry forward.
 
-![V5.6 enclosure](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Front_UNTESTED.png)
+![V5.6 enclosure](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Front.png)
 
-- **[Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf)**
+- **[Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide.pdf)**
 - [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md)
 - **[US Bambu Maker’s Supply purchasing BOM](MAKERWORLD_BOM.md)** and [CSV worksheet](MAKERWORLD_BOM.csv) — exact screw and filament IDs, tools, unresolved requirements and insert compatibility exceptions.
 - [Hardware shopping list](HARDWARE.md) and [assembly instructions for both mounting options](ASSEMBLY.md)
 - [Coupon-only H2C sliced project](Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) and [coupon STEP](Mounting_coupon_V5_6_UNTESTED.step)
 - [Parametric Text-to-CAD core source](astromech_v5_6.py) and [accessories](astromech_accessories.py)
 - [Core assembly STEP](Astromech_Assembly_V5_6_UNTESTED.step), [decorated assembly STEP](Optional_Explorer_Assembly_V5_6_UNTESTED.step), [STLs](study_STLs/), [optional accessory STLs](optional_accessory_STLs/)
-- **[Complete four-color H2C project, all 17 parts and no coupon](Astromech_Pi5_V5_6_H2C_SINGLE_COLOR_PLATES_SLICED_UNTESTED.3mf)**
+- **[Complete four-color H2C project, all 17 parts and no coupon](Astromech_Pi5_V5_6_H2C_4_Color.3mf)**
 - [Two-plate H2C sliced project](Astromech_Pi5_V5_6_H2C_SLICED_UNTESTED.3mf) and [optional detail plate](Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
 - [Exact Pi mount audit](pi_mount_clearance_report.json), [HAT and ribbon sensitivity report](hat_stack_sensitivity_report.json), [core part checks](geometry_checks.json), [FDM reports](DFM/), [static stability](stability_report.json), [accessory fit](accessory_fit_report.json)
 - [Current previews, assembly animations and CAD credits](MakerWorld_Post_Assets/)
@@ -22,18 +24,18 @@ Original upright explorer-droid-inspired enclosure with independently mounted Pi
 
 The complete H2C project includes all 17 objects arranged on four single-color plates. White dome (2 h 53 min), black stand/hatch/crown (1 h 46 min), orange collar and accents (23 min 37 s), gray lower enclosure, antennas and face stripe (3 h 9 min). Slicing passed for all four plates without geometry warnings and with zero mid-print filament changes. Estimated total 8 h 11 min and approximately 212 g PLA, including supports. The coupon is excluded. Check your own printer and filament assignments when opening the file.
 
-[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO_UNTESTED.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO_UNTESTED.png). These are CAD previews. The assembly manual (revision 1.3) and all four animation guides use the current print colors. Each video ends with the four-plate print layout; the physical assembly procedure is unchanged.
+[Left I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO.png) · [Rear I/O assembly view](MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO.png). These are CAD previews. The assembly manual (revision 1.4) and all four animation guides use the current print colors. Each video ends with the four-plate print layout; the physical assembly procedure is unchanged.
 
 ## Assembly videos
 
 | Video | Content |
 |---|---|
-| [Exploded enclosure 360° (18 s)](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) | All 17 printable parts, including optional adhesive details |
-| [Pi-only installation (26 s)](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4) | Four M2.5 inserts and four M2.5 × 6 mm screws with optional Active Cooler |
-| [M.2 HAT+ installation (36.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) | Four M2.5 inserts, replacement 16 mm male-to-female spacers, actual Pi and HAT CAD, illustrative SSD/ribbon |
-| [Complete fastener guide (45.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) | All 16 brass inserts, both board mounting options and all twelve M3 external fasteners |
+| [Exploded enclosure 360° (18 s)](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360.mp4) | All 17 printable parts, including optional adhesive details |
+| [Pi-only installation (26 s)](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly.mp4) | Four M2.5 inserts and four M2.5 × 6 mm screws with optional Active Cooler |
+| [M.2 HAT+ installation (36.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly.mp4) | Four M2.5 inserts, replacement 16 mm male-to-female spacers, actual Pi and HAT CAD, illustrative SSD/ribbon |
+| [Complete fastener guide (45.5 s)](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly.mp4) | All 16 brass inserts, both board mounting options and all twelve M3 external fasteners |
 
-The animations are staged visualizations using the V5.6 CAD geometry and simplified fastener envelopes. Follow the written assembly guide and calibrate the coupon before installing electronics. The gallery also includes [all sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations_UNTESTED.png), [screw locations](MakerWorld_Post_Assets/V5_6_Screw_Locations_UNTESTED.png), and [the current eight-cable view](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png).
+The animations are staged visualizations using the V5.6 CAD geometry and simplified fastener envelopes. Follow the written assembly guide and calibrate the coupon before installing electronics. The gallery also includes [all sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations.png), [screw locations](MakerWorld_Post_Assets/V5_6_Screw_Locations.png), and [the current eight-cable view](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway.png).
 
 ## V5.6 mounting parameters and exact model checks
 
@@ -74,7 +76,7 @@ The cooler model is the aligned third-party Ruiz Brothers / Adafruit reference, 
 
 Text-to-CAD 0.11.30 general PLA FDM checks on the modified chassis and coupon passed with 13 and 5 warnings, respectively. Chassis warnings include bridge/overhang features; coupon warnings include small label gaps, with no support volume predicted. Twelve M3 enclosure fastener paths (all four dome guides, stand and hatch) carried forward from the [V5.5 exact report](https://github.com/samerfarida/astromech-pi5-case/blob/75c9e415e5949ef0ab43b223fb82df869fdf6bbc/Astromech_Pi5_V5_5_UNTESTED/fastener_geometry_report.json). The stand, cable plug models and port openings remain geometrically unchanged; the earlier [leg/cable audit](leg_fit_report.json) remains applicable to those unchanged parts.
 
-Bambu Studio H2C 0.4 mm, 0.20 mm layers, preserved prior settings/colors, supports on chassis, dome and stand. Both core plates sliced successfully with empty geometry warning messages (approximately 8 h 26 min, 221.45 g). The standalone coupon sliced successfully (34 min 22 s, 11.56 g). Optional details carry forward byte-identically and retain their previous 22 min, 4.62 g slice. CLI retains prior H2C T-command analyzer notices T1001/T65535/T65279; firmware behavior remains unverified. Both core G-code entries and the separate coupon G-code are saved; no print was started.
+Bambu Studio H2C 0.4 mm, 0.20 mm layers, preserved prior settings/colors, supports on chassis, dome and stand. Both core plates sliced successfully with empty geometry warning messages (approximately 8 h 26 min, 221.45 g). The standalone coupon sliced successfully (34 min 22 s, 11.56 g). Optional details carry forward byte-identically and retain their previous 22 min, 4.62 g slice. CLI retains prior H2C T-command analyzer notices T1001/T65535/T65279; firmware behavior remains unverified. The initial sliced files and coupon G-code were saved. First-build print jobs have since been launched.
 
 ## Reproduce and sources
 

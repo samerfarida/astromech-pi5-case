@@ -1,10 +1,12 @@
-# V5.6 assembly guide — untested prototype
+# V5.6 assembly guide
+
+**Build status.** The M2.5 and M3 insert coupons passed physical fit checks (3.3 mm and 4.0 mm pilots). The first enclosure print run is underway, with the black and orange jobs accepted by the A2L and H2C. Assembly, screw retention, cable fit and powered thermal validation are still pending.
 
 V5.6 mounts the Pi independently of a HAT+. The dome, collar, hatch, dock, IO layout and optional cosmetic parts retain the V5.5 geometry. See the [hardware list](HARDWARE.md) for the two mounting options.
 
-**Printable manual:** [Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf). See [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md) for exact bonding surfaces, including the eye and badge.
+**Printable manual:** [Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide.pdf). See [Illustrated adhesive placement for all nine optional accessories](OPTIONAL_ACCESSORIES.md) for exact bonding surfaces, including the eye and badge.
 
-**Watch before assembly:** [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4), [Pi-only video](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [M.2 HAT+ video](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4) and [360° printed-part overview](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4).
+**Watch before assembly:** [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly.mp4), [Pi-only video](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly.mp4), [M.2 HAT+ video](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly.mp4) and [360° printed-part overview](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360.mp4).
 
 ## Preparation
 
@@ -19,13 +21,13 @@ The latest production chassis has twelve Ø4.0 mm M3 heat-set insert pilots. The
 
 ![Dual thread calibration coupon](MakerWorld_Post_Assets/V5_6_M2_5_M3_Coupon_UNTESTED.png)
 
-![All sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations_UNTESTED.png)
+![All sixteen insert locations](MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations.png)
 
 ## Option A — Pi-only or Pi + Active Cooler
 
-![V5.6 complete bare Pi assembly](MakerWorld_Post_Assets/V5_6_Pi_Only_Complete_Exploded_UNTESTED.png)
+![V5.6 complete bare Pi assembly](MakerWorld_Post_Assets/V5_6_Pi_Only_Complete_Exploded.png)
 
-[Close-up of the four screw positions](MakerWorld_Post_Assets/V5_6_Bare_Pi_Mount_Exploded_UNTESTED.png).
+[Close-up of the four screw positions](MakerWorld_Post_Assets/V5_6_Bare_Pi_Mount_Exploded.png).
 
 1. Fit the official Active Cooler if desired, according to Raspberry Pi's instructions, including removal of thermal pad films and connecting the fan lead. Its own two pins locate the cooler; the notches under two board posts preserve pin clearance.
 2. Lower the board into the open chassis. USB-C and micro-HDMI face the rear, USB/Ethernet left, microSD and power button right.
@@ -35,9 +37,9 @@ The latest production chassis has twelve Ø4.0 mm M3 heat-set insert pilots. The
 
 ## Option B — Pi + Active Cooler + M.2 HAT+ Standard
 
-![V5.6 complete HAT assembly](MakerWorld_Post_Assets/V5_6_HAT_Complete_Exploded_UNTESTED.png)
+![V5.6 complete HAT assembly](MakerWorld_Post_Assets/V5_6_HAT_Complete_Exploded.png)
 
-[Close-up of the four replacement standoffs](MakerWorld_Post_Assets/V5_6_HAT_Mount_Exploded_UNTESTED.png).
+[Close-up of the four replacement standoffs](MakerWorld_Post_Assets/V5_6_HAT_Mount_Exploded.png).
 
 1. With the Pi powered off, fit the cooler and connect its fan. Fit the supplied GPIO stacking header and ribbon to the Pi as directed in [Raspberry Pi's HAT+ instructions](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html).
 2. Lower the Pi onto the four insert posts. Fit four M2.5 male-to-female standoffs from above; nominal 16 mm body, 6 mm male stud, maximum Ø5 mm body envelope. The studs clamp the Pi PCB into the inserts. Verify actual thread, length, clearance, usable female thread depth and tip clearance. The stock kit's female-threaded spacers require compatible replacement hardware for this mounting scheme.
@@ -52,10 +54,10 @@ The latest production chassis has twelve Ø4.0 mm M3 heat-set insert pilots. The
 4. Confirm Pi and HAT (if used) are secure, no metal contacts exposed circuitry, all connectors are fully seated, and the enclosure stands steadily on a level non-slip surface.
 5. Test actual cable access, SSD detection, fan response, and sustained Pi/SSD temperatures before ordinary use. Compare open-bench and enclosed temperature performance.
 
-The [current V5.6 360° video](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360_UNTESTED.mp4) shows every printed part. The [fastener video](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) shows each of the twelve enclosure M3 insert locations and four top-entry M2.5 sockets, the direct-screw option, the replacement-standoff option, and the M3 stand/hatch/dome screw paths.
+The [current V5.6 360° video](MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360.mp4) shows every printed part. The [fastener video](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly.mp4) shows each of the twelve enclosure M3 insert locations and four top-entry M2.5 sockets, the direct-screw option, the replacement-standoff option, and the M3 stand/hatch/dome screw paths.
 
-![Screw locations and installation directions](MakerWorld_Post_Assets/V5_6_Screw_Locations_UNTESTED.png)
+![Screw locations and installation directions](MakerWorld_Post_Assets/V5_6_Screw_Locations.png)
 
-![Eight modeled plug heads with the electronics inside](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png)
+![Eight modeled plug heads with the electronics inside](MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway.png)
 
 All hardware studies and renders are illustrative CAD studies. The model has not been physically fitted or thermally validated.

@@ -6,14 +6,14 @@ from pathlib import Path
 
 work = Path(os.environ.get("PI5_MEDIA_WORK", str(Path(tempfile.gettempdir()) / "pi5-v56-media")))
 out = Path(__file__).resolve().parents[1] / "MakerWorld_Post_Assets"
-video = out / "V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4"
+video = out / "V5_6_Exploded_Fastener_Assembly.mp4"
 
 def ffmpeg(*args):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, args)], check=True)
 
 for name, times in [
-    ("V5_6_All_16_Insert_Locations_UNTESTED.png", [.3, 3.8, 7.3, 10.8]),
-    ("V5_6_Screw_Locations_UNTESTED.png", [14.3, 28.3, 31.8, 35.3]),
+    ("V5_6_All_16_Insert_Locations.png", [.3, 3.8, 7.3, 10.8]),
+    ("V5_6_Screw_Locations.png", [14.3, 28.3, 31.8, 35.3]),
 ]:
     images = []
     for index, timestamp in enumerate(times):
@@ -28,15 +28,15 @@ regular = "/System/Library/Fonts/Supplemental/Arial.ttf"
 title = work / "io_title.txt"
 note = work / "io_note.txt"
 for image, name, title_line in [
-    ("io_overview.jpg", "V5_6_All_8_Cable_Heads_Cutaway_UNTESTED.png", "V5.6 • Actual Pi / HAT inside the case"),
-    ("io_assembled.jpg", "V5_6_Complete_Rear_IO_UNTESTED.png", "V5.6 • Rear and left IO access"),
+    ("io_overview.jpg", "V5_6_All_8_Cable_Heads_Cutaway.png", "V5.6 • Actual Pi / HAT inside the case"),
+    ("io_assembled.jpg", "V5_6_Complete_Rear_IO.png", "V5.6 • Rear and left IO access"),
 ]:
     if not (work / image).exists():
         continue
     title.write_text(title_line)
     note.write_text("Rear: USB-C power (dark), 2 micro-HDMI (purple)   •   Left: Ethernet (gold), 4 USB-A (blue)")
     disclaimer = work / "io_disclaimer.txt"
-    disclaimer.write_text("Nominal plug-head envelopes; cable tails illustrative. Physical plug fit, latches and cable load remain untested.")
+    disclaimer.write_text("Nominal plug-head envelopes; cable tails illustrative. Physical plug fit, latches and cable load require confirmation.")
     filters = [
         "scale=1200:900", "pad=1440:1080:120:95:color=0x646A73",
         "drawbox=x=0:y=0:w=iw:h=95:color=0x121A23:t=fill",

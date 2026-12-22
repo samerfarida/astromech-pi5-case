@@ -182,7 +182,7 @@ def overview(mode):
       slide('SSD',(0,0,126),1,2),slide('SSD screw',(0,0,144),1,2)]
  show=case_names+elec+['Pi inserts','Top inserts','Bottom inserts','Front inserts']
  if mode=='hat':show=[n for n in show if n!='Ribbon']
- return stage('Complete exploded assembly','V5.6 new M2.5 inserts and mounting hardware','CAD illustration, untested.',show,(28,0,81),(220,-380,240),405,motions=motions)
+ return stage('Complete exploded assembly','V5.6 new M2.5 inserts and mounting hardware','CAD illustration; check actual fit.',show,(28,0,81),(220,-380,240),405,motions=motions)
 def cable_overview():
  source=project/'Hardware_References_LOCAL'/'Preview_Meshes_LOCAL'/'Plug_Heads_LOCAL'
  items=json.loads((source/'manifest.json').read_text())

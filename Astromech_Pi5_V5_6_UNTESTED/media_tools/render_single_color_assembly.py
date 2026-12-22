@@ -86,5 +86,5 @@ for name, view in [
     camera.location = target + Vector(view)
     camera.rotation_euler = (-Vector(view)).to_track_quat("-Z", "Y").to_euler()
     camera_data.ortho_scale = 255
-    scene.render.filepath = str(output / f"V5_6_Single_Color_Assembly_{name}_UNTESTED.png")
+    scene.render.filepath = str(output / f"V5_6_Single_Color_Assembly_{name}.png")
     bpy.ops.render.render(write_still=True)

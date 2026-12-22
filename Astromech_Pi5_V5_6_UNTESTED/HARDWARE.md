@@ -1,8 +1,10 @@
-# V5.6 hardware list — untested prototype
+# V5.6 hardware list
 
-The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose screws for a bare Pi (with or without the Active Cooler), or compatible male-to-female spacers for a HAT+ build. Both use the same four mounting posts and 58 × 49 mm mounting pattern. Watch the [Pi-only installation](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly_UNTESTED.mp4), [HAT installation](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly_UNTESTED.mp4), and [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly_UNTESTED.mp4) for the mounting locations and installation directions.
+**Build status.** The M2.5 and M3 insert coupons passed physical fit checks (3.3 mm and 4.0 mm pilots). The first enclosure print run is underway, with the black and orange jobs accepted by the A2L and H2C. Assembly, screw retention, cable fit and powered thermal validation are still pending.
 
-[Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide_UNTESTED.pdf) includes the installation sequence, tool list and calibration record.
+The Pi board mounts to four independent top-entry M2.5 brass inserts. Choose screws for a bare Pi (with or without the Active Cooler), or compatible male-to-female spacers for a HAT+ build. Both use the same four mounting posts and 58 × 49 mm mounting pattern. Watch the [Pi-only installation](MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly.mp4), [HAT installation](MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly.mp4), and [complete fastener guide](MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly.mp4) for the mounting locations and installation directions.
+
+[Download the 23-page illustrated assembly and validation manual (PDF)](V5_6_Assembly_Technical_Guide.pdf) includes the installation sequence, tool list and calibration record.
 
 The twelve M3 enclosure insert pilots are now Ø4.0 mm based on the user’s coupon fit. All four M2.5 Pi-post pilots are Ø3.3 mm based on the user’s [three-post calibration coupon](M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) fit. Confirm personal insert retention and thread depth after cooling.
 

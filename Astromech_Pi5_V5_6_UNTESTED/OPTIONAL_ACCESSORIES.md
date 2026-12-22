@@ -6,7 +6,7 @@ The green surfaces in these V5.6 illustrations mark suggested bonding zones insi
 
 ## Prepare all pieces
 
-- Print the [complete four-color project](Astromech_Pi5_V5_6_H2C_SINGLE_COLOR_PLATES_SLICED_UNTESTED.3mf), which includes all nine orange pieces on Plate 3 and the three gray accessories with the gray chassis on Plate 4. The older separate optional detail plate is also available. Remove any brim, strings and surface burrs; dry-fit all details before adhesive.
+- Print the [complete four-color project](Astromech_Pi5_V5_6_H2C_4_Color.3mf), which includes all nine orange pieces on Plate 3 and the three gray accessories with the gray chassis on Plate 4. The older separate optional detail plate is also available. Remove any brim, strings and surface burrs; dry-fit all details before adhesive.
 - Work on the detached, cooled dome, crown and stand with the Pi, HAT and fan outside the enclosure. Keep solvent and adhesive out of electronics, ventilation slots, screw bores, port openings, intake, SD access and power button.
 - Thin removable double-sided adhesive is preferred for color swaps and service. See the [MakerWorld purchase BOM](MAKERWORLD_BOM.md) for tape and finishing tools. Bambu NB001 is 1.1 mm strong foam tape; use only where it clears flat cosmetic pieces. For antenna shoes, knee recesses, stripe and crown lip, leave parts unbonded until a thin removable adhesive is validated. No matching US catalog product is confirmed; verify fit and bond on scrap. Cut it slightly smaller than the contact patch, align the part, peel the backing and press per the tape manufacturer's instructions.
 - For permanent cosmetic bonds, a compatible plastic adhesive or a very small dot of compatible gel CA may be used after testing it on scrap of the same filament. Follow its own application and cure instructions, use a ventilated work area and wait for complete curing before reintroducing electronics. Keep crown and hatch removable. Do not rely on decorative bonds to support the Pi or stand weight.
@@ -47,4 +47,4 @@ Each tread sits on the upper flat dock foot pod, one left and one right, nominal
 
 The circular vent crown rests on the dome rim using its integral friction lip. Try a dry fit first and use very small, thin removable tape shims only where needed around the solid lip. Keep all cutouts open and ensure the crown can be lifted for service; never permanently glue it to the dome. Check all accessories are secure, flush where intended, and clear of cooling or access paths. Physically validate adhesive bond strength and material temperature suitability prior to normal use.
 
-See the [technical PDF](V5_6_Assembly_Technical_Guide_UNTESTED.pdf) and [assembly guide](ASSEMBLY.md). All rendered placement guides are untested CAD visualization. 
+See the [technical PDF](V5_6_Assembly_Technical_Guide.pdf) and [assembly guide](ASSEMBLY.md). All rendered placement guides are CAD visualizations of intended installation.

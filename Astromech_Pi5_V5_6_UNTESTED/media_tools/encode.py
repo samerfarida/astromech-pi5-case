@@ -7,10 +7,10 @@ meta=json.loads((root/'chapters.json').read_text())
 font="/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 regular="/System/Library/Fonts/Supplemental/Arial.ttf"
 files={
- 'bare':('V5_6_Exploded_Pi_Only_Assembly_UNTESTED','PI-ONLY INSTALLATION',10.9),
- 'hat':('V5_6_Exploded_HAT_Assembly_UNTESTED','M.2 HAT+ STANDARD INSTALLATION',10.9),
- 'fasteners':('V5_6_Exploded_Fastener_Assembly_UNTESTED','ALL 16 INSERTS AND FASTENERS',10.9),
- 'exterior':('V5_6_Exploded_Assembly_360_UNTESTED','360° PRINTABLE PARTS',11.1),
+ 'bare':('V5_6_Exploded_Pi_Only_Assembly','PI-ONLY INSTALLATION',10.9),
+ 'hat':('V5_6_Exploded_HAT_Assembly','M.2 HAT+ STANDARD INSTALLATION',10.9),
+ 'fasteners':('V5_6_Exploded_Fastener_Assembly','ALL 16 INSERTS AND FASTENERS',10.9),
+ 'exterior':('V5_6_Exploded_Assembly_360','360° PRINTABLE PARTS',11.1),
 }
 textdir=root/'titles';textdir.mkdir(exist_ok=True)
 def draw(label,stem,x,y,size,color='white',bold=False,enable=None):
@@ -24,7 +24,7 @@ for name,(stem,subhead,cover_time) in files.items():
  filters=['scale=1200:900','pad=1440:1080:120:95:color=0x646A73',
   'drawbox=x=0:y=0:w=iw:h=95:color=0x121A23:t=fill','drawbox=x=0:y=ih-85:w=iw:h=85:color=0x121A23:t=fill',
   draw('ASTROMECH / PI 5  •  V5.6',f'{name}_project','35','14',24,'0xF5A341',True),
-  draw(subhead+'  |  UNTESTED',f'{name}_subhead','w-tw-35','16',18)]
+  draw(subhead+'  |  ASSEMBLY GUIDE',f'{name}_subhead','w-tw-35','16',18)]
  start=0
  for i,ch in enumerate(chapters):
   end=start+ch['duration'];enable=f'gte(t,{start})*lt(t,{end})'
@@ -42,9 +42,9 @@ plate_card = root / "single_color_plate_card.mp4"
 card_filters = [
     "scale=850:850", "pad=1440:1080:(ow-iw)/2:115:color=0x121A23",
     draw("ASTROMECH / PI 5  •  V5.6", "plate_card_project", "35", "14", 24, "0xF5A341", True),
-    draw("FOUR SINGLE-COLOR PRINT PLATES  |  UNTESTED", "plate_card_title", "35", "47", 30, bold=True),
+    draw("FOUR SINGLE-COLOR PRINT PLATES", "plate_card_title", "35", "47", 30, bold=True),
     draw("All 17 parts  •  8h 11m  •  ~212 g PLA  •  Zero mid-print color changes", "plate_card_footer", "(w-tw)/2", "h-65", 25, bold=True),
-    draw("Fit and thermal testing still pending. Coupon supplied separately.", "plate_card_note", "(w-tw)/2", "h-31", 18, "0xC2CAD2"),
+    draw("Insert coupons passed. Physical assembly and powered checks pending.", "plate_card_note", "(w-tw)/2", "h-31", 18, "0xC2CAD2"),
 ]
 ffmpeg("-loop", "1", "-i", str(out / "V5_6_Single_Color_Print_Plates.png"),
        "-vf", ",".join(card_filters), "-t", "4", "-r", "24", "-c:v", "libx264",
@@ -64,9 +64,9 @@ for mode,title,desc in [
  ('hat','M.2 HAT+ exploded assembly','Four M2.5 heat-set inserts, four 16 mm male-to-female standoffs, HAT, SSD and upper screws.')]:
  filters=['scale=1200:900','pad=1440:1080:120:95:color=0x646A73','drawbox=x=0:y=0:w=iw:h=95:color=0x121A23:t=fill','drawbox=x=0:y=ih-85:w=iw:h=85:color=0x121A23:t=fill',
   draw('ASTROMECH / PI 5  •  V5.6',f'{mode}_overview_project','35','14',24,'0xF5A341',True),
-  draw('CAD VISUALIZATION  |  UNTESTED',f'{mode}_overview_right','w-tw-35','16',18),
+  draw('CAD VISUALIZATION',f'{mode}_overview_right','w-tw-35','16',18),
   draw(title,f'{mode}_overview_title','35','46',30,bold=True),
   draw(desc,f'{mode}_overview_desc','35','h-69',20,bold=True),
   draw('Pi / HAT: Raspberry Pi vendor CAD  •  Active Cooler: Ruiz Brothers / Adafruit reference  •  Fasteners illustrative',f'{mode}_overview_note','35','h-36',18,'0xC2CAD2')]
- filename='V5_6_Pi_Only_Complete_Exploded_UNTESTED.png' if mode=='bare' else 'V5_6_HAT_Complete_Exploded_UNTESTED.png'
+ filename='V5_6_Pi_Only_Complete_Exploded.png' if mode=='bare' else 'V5_6_HAT_Complete_Exploded.png'
  ffmpeg('-i',str(root/f'overview_{mode}.jpg'),'-vf',','.join(filters),'-frames:v','1',str(out/filename))
