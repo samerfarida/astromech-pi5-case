@@ -1,66 +1,82 @@
-# Astromech Pi 5 — V5.6 independent Pi mounting
+# ASTROMECH | Raspberry Pi 5 Explorer Droid Case
 
-Original upright explorer-droid-inspired Raspberry Pi 5 enclosure with rear power and HDMI, left USB/Ethernet, right microSD/button access, a vented removable hatch, separately printable color accents and an angled mechanical stand. **First physical build.** Both insert coupon sizes passed. Assembly and powered validation are pending.
+**Give your Raspberry Pi 5 a personality.**
 
-![V5.6 enclosure](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Front.png)
+An open-source, modular mini desktop inspired by industrial sci-fi explorer droids. Designed around the Raspberry Pi 5, its official Active Cooler and optional M.2 HAT+ Standard, ASTROMECH brings a little mechanical character to your workspace.
 
-V5.6 uses four independent top-entry M2.5 brass inserts for the Pi. Choose four M2.5 × 6 mm screws for a standalone Pi (with or without the Active Cooler), or four compatible 16 mm male-to-female M2.5 standoffs for the official M.2 HAT+ Standard. The two cooler pin reliefs remain. All twelve M3 heat-set insert pilots are Ø4.0 mm after the user’s coupon fit. The [compact M2.5-only coupon](Astromech_Pi5_V5_6_UNTESTED/M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf) tests 3.2/3.3/3.4 mm; the user confirmed Ø3.3 mm, now the selected pilot for all four Pi posts.
+![ASTROMECH Pi 5 — V5.6 CAD visualization](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Launch/01_ASTROMECH_Hero.png)
 
-[Left I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Left_IO.png) · [Rear I/O assembled preview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Assembly_Rear_IO.png)
+[**Print project (3MF)**](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_4_Color.3mf) · [**Assembly guide (PDF)**](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide.pdf) · [**Hardware & BOM**](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md) · [**Watch the launch teaser (23s)**](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Launch/ASTROMECH_Launch_Teaser.mp4)
 
-## US Maker’s Supply purchasing BOM
+## Designed for your desk
 
-**[US Bambu purchasing BOM with official catalog links](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md)** · [CSV shopping worksheet](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.csv)
+- **Clean front, accessible connections.** Rear USB-C power and dual micro-HDMI, side USB and Ethernet, plus microSD and power-button access.
+- **Two build configurations.** Designed around the bare Pi 5 with optional Active Cooler, or the official M.2 HAT+ Standard and 2230/2242 NVMe SSD.
+- **Serviceable construction.** Removable vented hatch and dome, threaded brass inserts, and individually printable mechanical accents.
+- **Customizable colors.** Four independent color plates with white dome, gray chassis, black stand and vents, and orange accents.
 
-Bambu Maker’s Supply screws and PLA Basic colors are identified by product ID. Catalog AB011 and AB012 inserts differ from the calibrated V5.6 dimensions and require a separate geometry revision and coupon checks before use. The linked purchasing BOM uses the official US Bambu storefront exclusively. Equipment without a confirmed compatible SKU is documented without purchase links.
+![Rear I/O layout — CAD visualization](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Launch/02_ASTROMECH_IO.png)
+
+## Get printing
+
+| What | V5.6 |
+|---|---|
+| Complete design | 17 printable parts on four single-color plates |
+| Reference profile | Bambu H2C, 0.4 mm nozzle, 0.20 mm layers |
+| Slicer estimate | 8 h 11 min · approximately 212 g PLA |
+| Mid-print color changes | Zero |
+| Supports | Included in the supplied profile where required |
+
+1. Download the [complete 3MF](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_4_Color.3mf), select your actual printer and filament, and reslice as needed.
+2. Check your inserts using the [M2.5/M3 coupon](Astromech_Pi5_V5_6_UNTESTED/Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) or the [quick M2.5-only coupon](Astromech_Pi5_V5_6_UNTESTED/M2_5_Quick_Coupon_V5_6_H2C_SLICED.3mf).
+3. Follow the [23-page illustrated guide](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide.pdf) for your chosen mounting configuration, optional accents and final checks.
+
+![Four independently printed colors — CAD visualization](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Launch/03_ASTROMECH_Customize.png)
+
+## Assembly and hardware
+
+| Choose your build | Pi mounting | Electronics |
+|---|---|---|
+| Pi-only | Four M2.5 × 6 mm screws into brass inserts | Pi 5, optional Active Cooler |
+| M.2 expansion | Four compatible 16 mm male-to-female M2.5 standoffs into the same inserts, plus HAT upper screws | Pi 5, optional Active Cooler, official M.2 HAT+ Standard, SSD and ribbon |
+
+Both configurations use twelve M3 inserts for enclosure fasteners and four M2.5 inserts for the Pi. The calibrated pilot diameters are 4.0 mm and 3.3 mm respectively. Bambu AB011/AB012 brass inserts have larger bodies and require revised sockets and coupon testing.
+
+[Detailed hardware specifications](Astromech_Pi5_V5_6_UNTESTED/HARDWARE.md) · [Bambu US shopping BOM](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.md) · [CSV BOM](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_BOM.csv) · [Optional accessory installation](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md)
+
+## Watch the assembly
+
+| Video | What you'll see |
+|---|---|
+| [Launch teaser](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Launch/ASTROMECH_Launch_Teaser.mp4) | 23-second product overview |
+| [Exploded enclosure 360°](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360.mp4) | All 17 printable parts |
+| [Pi-only installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly.mp4) | Independent Pi mounting |
+| [M.2 HAT+ installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly.mp4) | Pi, HAT, cooler, SSD and ribbon |
+| [Fastener installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly.mp4) | All 16 insert and screw locations |
+
+![Pi-only exploded assembly — CAD visualization](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Pi_Only_Complete_Exploded.png)
+
+[HAT exploded overview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_HAT_Complete_Exploded.png) · [All eight modeled cable heads](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway.png) · [Four-color print layout](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Print_Plates.png)
 
 ## Build status
 
-[First-build validation record](Astromech_Pi5_V5_6_UNTESTED/BUILD_STATUS.md) · [MakerWorld draft description](Astromech_Pi5_V5_6_UNTESTED/MAKERWORLD_DRAFT.md)
+V5.6 is in its first physical build. Both heat-set insert coupon sizes passed with the creator's hardware and all four plates sliced successfully. Complete assembly, actual cable fit, fastener retention, stability and powered thermal validation are pending. The images and videos currently show CAD visualizations. Real build photographs will be added when available.
 
-## Printable assembly manual
+[Build status and test record](Astromech_Pi5_V5_6_UNTESTED/BUILD_STATUS.md) · [Detailed engineering documentation](Astromech_Pi5_V5_6_UNTESTED/README.md) · [Pi/cooler/HAT clearance report](Astromech_Pi5_V5_6_UNTESTED/pi_mount_clearance_report.json) · [HAT and ribbon sensitivity](Astromech_Pi5_V5_6_UNTESTED/hat_stack_sensitivity_report.json)
 
-**[Download the 23-page illustrated V5.6 assembly and validation manual (PDF)](Astromech_Pi5_V5_6_UNTESTED/V5_6_Assembly_Technical_Guide.pdf)**
+## Open design
 
-[Illustrated adhesive placement for all nine optional accessories](Astromech_Pi5_V5_6_UNTESTED/OPTIONAL_ACCESSORIES.md) covers antenna shoes, face stripe, side utility panels, knee inserts and toe treads, as well as the core eye and badge.
+The parametric geometry, editable STEP and printable STLs are available for makers who want to customize the design. Share your color combinations, build experiences and improvements through [GitHub Issues](https://github.com/samerfarida/astromech-pi5-case/issues).
 
-The manual (revision 1.4) and four illustrated animations now use the current white/gray/black/orange scheme. Each video ends with the single-color plate layout. The revised manual includes the sourced buying list, filament quantities, tools and insert compatibility notes.
+- [Parametric enclosure source](Astromech_Pi5_V5_6_UNTESTED/astromech_v5_6.py) · [Accessory source](Astromech_Pi5_V5_6_UNTESTED/astromech_accessories.py)
+- [Assembly STEP](Astromech_Pi5_V5_6_UNTESTED/Astromech_Assembly_V5_6_UNTESTED.step) · [Core STLs](Astromech_Pi5_V5_6_UNTESTED/study_STLs/) · [Accessory STLs](Astromech_Pi5_V5_6_UNTESTED/optional_accessory_STLs/)
+- [Full assembly documentation](Astromech_Pi5_V5_6_UNTESTED/ASSEMBLY.md) · [Case-only print project](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_CASE_ONLY_SLICED_UNTESTED.3mf)
+- [Media gallery](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/) · [Launch assets and strategy](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Launch/LAUNCH_PLAN.md)
 
-## Assembly videos
+MakerWorld listing is currently being prepared as a draft.
 
-| Video | Length | What it shows |
-|---|---:|---|
-| [Exploded enclosure 360°](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Assembly_360.mp4) | 18 s | All 17 printable parts |
-| [Pi-only installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Pi_Only_Assembly.mp4) | 26 s | Four new brass inserts and top-entry Pi screws |
-| [M.2 HAT+ Standard installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_HAT_Assembly.mp4) | 36.5 s | New standoffs, vendor Pi/HAT hardware, cooler, illustrative SSD and ribbon |
-| [Complete fastener installation](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Exploded_Fastener_Assembly.mp4) | 45.5 s | All 16 brass inserts, both Pi mounting choices and all twelve M3 enclosure screws |
+## License and credits
 
-![V5.6 Pi-only exploded overview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Pi_Only_Complete_Exploded.png)
+Original enclosure, source and documentation are licensed under [MIT](LICENSE). Raspberry Pi vendor STEP files retain their original [Pi 5](vendor/LICENSE.txt) and [M.2 HAT+](Astromech_Pi5_V5_6_UNTESTED/vendor_hat/LICENSE.txt) notices. The aligned Ruiz Brothers / Adafruit cooler CAD appears in attributed illustrations; its underlying source remains local. See [media credits](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/CREDITS.md) and [project history](https://github.com/samerfarida/astromech-pi5-case/commits/main/).
 
-![V5.6 HAT exploded overview](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_HAT_Complete_Exploded.png)
-
-[View all 16 insert locations](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_All_16_Insert_Locations.png) · [Screw placement](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Screw_Locations.png) · [All eight modeled cable heads](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_All_8_Cable_Heads_Cutaway.png)
-
-## Current files
-
-**[Complete four-color print project (H2C, all 17 parts)](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_4_Color.3mf)** — four verified single-color plates, coupon excluded. White dome, gray lower enclosure and antenna details, black stand/hatch/crown, orange collar and accents. Approximately 8 h 11 min, 212 g PLA. Zero mid-print filament changes.
-
-![Four-color print layout](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/V5_6_Single_Color_Print_Plates.png)
-
-[Case-only print project](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_CASE_ONLY_SLICED_UNTESTED.3mf) is also available.
-
-- [Hardware shopping list](Astromech_Pi5_V5_6_UNTESTED/HARDWARE.md) and [assembly guide](Astromech_Pi5_V5_6_UNTESTED/ASSEMBLY.md)
-- [Coupon-only sliced H2C project](Astromech_Pi5_V5_6_UNTESTED/Fastener_Test_Coupon_H2C_SLICED_UNTESTED.3mf) (34 min 22 s, 11.56 g)
-- [Text-to-CAD source](Astromech_Pi5_V5_6_UNTESTED/astromech_v5_6.py), [accessory source](Astromech_Pi5_V5_6_UNTESTED/astromech_accessories.py), [assembly STEP](Astromech_Pi5_V5_6_UNTESTED/Astromech_Assembly_V5_6_UNTESTED.step), [core STLs](Astromech_Pi5_V5_6_UNTESTED/study_STLs/)
-- [Two-plate sliced H2C project](Astromech_Pi5_V5_6_UNTESTED/Astromech_Pi5_V5_6_H2C_SLICED_UNTESTED.3mf) and [optional nine-piece detail plate](Astromech_Pi5_V5_6_UNTESTED/Optional_Explorer_H2C_SLICED_UNTESTED.3mf)
-- [Validation and source notes](Astromech_Pi5_V5_6_UNTESTED/README.md), [Pi/cooler/HAT fit report](Astromech_Pi5_V5_6_UNTESTED/pi_mount_clearance_report.json), [HAT/ribbon sensitivity](Astromech_Pi5_V5_6_UNTESTED/hat_stack_sensitivity_report.json), [current MakerWorld gallery](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets)
-
-The changed chassis and coupon passed Text-to-CAD general PLA FDM checks with warnings. Exact CAD found zero positive-volume interference for the new posts, M2.5 inserts, direct screw and replacement spacer envelopes with the Raspberry Pi vendor geometry and aligned detailed cooler reference. Refined HAT clearance is 0.132 mm at the thinner vendor-board datum and 0.456 mm at the nominal 1.6 mm PCB datum. The modeled ribbon clears the detailed cooler by at least 4.337 mm. Confirm actual component dimensions, header/ribbon engagement, fastener retention, plug fit, stability and thermals before full use.
-
-The V5.6 two core plates were freshly resliced in Bambu Studio after both insert coupon fits were reported. See the [calibrated M2.5 socket audit](Astromech_Pi5_V5_6_UNTESTED/calibrated_pi_posts.json) and [M3 socket audit](Astromech_Pi5_V5_6_UNTESTED/m3_pilot_check.json). The standalone coupons remain available. First-build print jobs have since started; see the validation record.
-
-## Licensing and project history
-
-Original materials under [MIT](LICENSE). Raspberry Pi vendor STEP files retain original [Pi 5](vendor/LICENSE.txt) and [M.2 HAT+](Astromech_Pi5_V5_6_UNTESTED/vendor_hat/LICENSE.txt) notices. The aligned Ruiz Brothers / Adafruit cooler CAD appears in the attributed rendered previews; its underlying source remains local. [Media credits](Astromech_Pi5_V5_6_UNTESTED/MakerWorld_Post_Assets/CREDITS.md).
-
-Older versions and historical media remain available through [Git history](https://github.com/samerfarida/astromech-pi5-case/commits/main/).
+ASTROMECH is an independent, original explorer-droid-inspired enclosure. Raspberry Pi and associated hardware are separate products.

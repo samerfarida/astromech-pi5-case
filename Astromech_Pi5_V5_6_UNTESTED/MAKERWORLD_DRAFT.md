@@ -1,29 +1,46 @@
-# Astromech Pi 5 — Explorer Droid Case V5.6
+# ASTROMECH | Raspberry Pi 5 Explorer Droid Case
 
-An original upright Raspberry Pi 5 enclosure inspired by industrial explorer droids. Designed for a tidy desktop with rear USB-C power and dual micro-HDMI, side USB/Ethernet, and accessible microSD and power button. The removable vented hatch and crown, angling mechanical legs, antennas and individually printed accents give the case its character.
+## Meet ASTROMECH Pi 5
 
-## Features
+**Give your Raspberry Pi 5 a personality.** An explorer-droid-inspired mini desktop for makers who love hardware, sci-fi and a clean workspace.
 
-- Two mounting options: Pi 5 alone (with optional official Active Cooler), or Pi 5 with official M.2 HAT+ Standard and 2230/2242 NVMe SSD using compatible 16 mm male-to-female standoffs.
-- Four independent M2.5 heat-set inserts hold the Raspberry Pi. Twelve M3 inserts hold the stand, dome and service hatch.
-- Four single-color plates with 17 printable parts. Print white dome, black stand and vents, orange collar and accents, gray lower enclosure and antenna details.
-- Serviceable design: remove the decorative crown and dome to access electronics. Printed accents can be attached after dry-fitting.
+I wanted a Pi case that felt like a miniature machine from a distant galaxy, but still worked like a real desktop. After several design revisions, I built a modular enclosure around the Pi 5 itself, with practical cable routing, removable access panels and customizable mechanical details.
 
-## Printing
+![Product overview — CAD visualization](MakerWorld_Launch/01_ASTROMECH_Hero.png)
 
-The supplied Bambu H2C 0.4 mm project uses 0.20 mm layers and supports where required. The four plates are individually colored, with no mid-print color changes. Estimated total is 8 h 11 min / 212 g PLA; actual estimates vary by printer and settings. Select the correct printer and filament preset and reslice when changing printer or material.
+## Designed for your desk
 
-## Assembly and hardware
+- **A clean front.** USB-C power and both micro-HDMI ports face the rear. The four USB-A ports and Ethernet are accessible from the side.
+- **Room to grow.** Designed for the bare Pi 5 or an official Active Cooler and M.2 HAT+ Standard, with space for the SSD and PCIe ribbon.
+- **Serviceable by design.** A removable vented hatch, accessible microSD and power button, plus threaded fasteners for repeated assembly.
+- **Make it yours.** A contrasting dome, mechanical legs, crown, antennas and optional decorative panels print separately.
 
-Download the 23-page assembly manual and use the included hardware list and illustrated adhesive instructions. Test inserts before committing to the enclosure. The M2.5 Ø3.3 mm and M3 Ø4.0 mm pilot coupons passed physical checks with the author's hardware. The official Bambu US catalog AB011 and AB012 brass insert bodies are larger than the calibrated sockets. They need revised geometry and fit coupons before use with this case. The Bambu-only purchase list links the compatible candidate screws, filament, tools and adhesive. Raspberry Pi electronics and compatible spacers are required equipment.
+![Cable access — CAD visualization](MakerWorld_Launch/02_ASTROMECH_IO.png)
 
-## Build and validation status
+## Four colors. Four plates.
 
-The first physical enclosure build is underway. Both brass insert sizes have passed coupon fit; all four color layouts were sliced, and the black and orange print jobs have been accepted. Final assembly, screw engagement, cable fit, stability and powered thermal tests are pending. CAD renders and exploded views show intended geometry and installation. Check the real hardware before applying power.
+White dome, gray chassis, black stand and ventilation pieces, orange accents. Each plate uses a single filament color, with no mid-print color changes.
 
-## Downloads and open source
+**17 parts • approximately 212 g PLA • 8 h 11 min estimated on H2C**
 
-Full CAD source, STLs, STEP files, assembly instructions, videos, bill of materials and validation notes are available on GitHub:
-https://github.com/samerfarida/astromech-pi5-case
+The included 0.4 mm nozzle profile uses 0.20 mm layers and supports where required. Select the correct printer and filament before slicing. Use the calibration coupons when changing insert type or material.
 
-The original project is MIT licensed. Raspberry Pi hardware CAD and the attributed Active Cooler reference are credited in the project documentation. This independent explorer-droid-inspired design is intended as a functional enclosure.
+![Customization — CAD visualization](MakerWorld_Launch/03_ASTROMECH_Customize.png)
+
+## Build your own explorer
+
+Choose either the Pi-only configuration or the M.2 expansion configuration. The [23-page illustrated PDF](V5_6_Assembly_Technical_Guide.pdf) walks through heat-set inserts, screws, electronics installation, ribbon routing, ventilation and optional adhesive details. Four exploded animations and editable CAD are included.
+
+**Hardware at a glance:** four M2.5 and twelve M3 inserts; four each of M3×8, M3×10 and M3×12 screws; and four M2.5×6 screws for the Pi-only setup. The HAT option uses compatible 16 mm male-to-female M2.5 standoffs and upper screws. A heat-set iron and hex drivers are needed. The [BOM](MAKERWORLD_BOM.md) lists dimensions, quantities and Bambu Maker's Supply links. Choose inserts matching the tested Ø3.3 mm and Ø4.0 mm pilots; Bambu AB011 and AB012 require revised sockets.
+
+## Open design. Built to evolve.
+
+I'm sharing the editable source and printable files so other makers can adapt the design, experiment with colors and contribute ideas. The enclosure and documentation are MIT licensed.
+
+[Explore ASTROMECH on GitHub](https://github.com/samerfarida/astromech-pi5-case).
+
+## Build status
+
+V5.6 insert coupons passed physical fit checks with my hardware and all four plates sliced successfully. My first full assembly is underway. Actual cable fit, retention and powered thermal checks remain pending. CAD previews and animations illustrate the intended configuration.
+
+**What color would your explorer be?** Share your build and ideas in the comments.
